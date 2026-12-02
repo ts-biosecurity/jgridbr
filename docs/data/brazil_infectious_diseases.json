@@ -1,40 +1,42 @@
 {
-  "generated_at": "2026-12-02T00:34:37.787970+00:00",
+  "generated_at": "2026-12-02T08:15:20.374020+00:00",
   "date_range": {
-    "start": "2026-11-30T00:34:37.787970+00:00",
-    "end": "2026-12-02T00:34:37.787970+00:00"
+    "start": "2026-11-30T08:15:20.374020+00:00",
+    "end": "2026-12-02T08:15:20.374020+00:00"
   },
-  "total_articles": 95,
+  "total_articles": 99,
   "state_summary": {
-    "Brasil (estado não identificado)": 34,
-    "Mato Grosso": 2,
-    "Mato Grosso do Sul": 7,
-    "Acre": 6,
-    "Santa Catarina": 2,
-    "Pará": 26,
+    "Brasil (estado não identificado)": 39,
+    "Paraná": 1,
+    "Mato Grosso do Sul": 9,
+    "Mato Grosso": 3,
+    "Ceará": 3,
+    "Acre": 4,
+    "Pará": 21,
     "Goiás": 9,
     "Piauí": 1,
     "Distrito Federal": 1,
     "Rondônia": 2,
-    "Bahia": 4,
-    "Amazonas": 6,
-    "Ceará": 2,
-    "Sergipe": 1,
-    "São Paulo": 2,
+    "Bahia": 2,
+    "Santa Catarina": 2,
+    "Amazonas": 4,
+    "Sergipe": 2,
     "Minas Gerais": 1,
+    "São Paulo": 2,
+    "Rio Grande do Sul": 3,
     "Rio de Janeiro": 2,
-    "Rio Grande do Sul": 2,
+    "Rio Grande do Norte": 1,
     "Pernambuco": 1
   },
   "disease_summary": {
-    "Dengue": 74,
+    "Dengue": 77,
+    "Zika": 5,
+    "Influenza": 2,
+    "Avian Influenza": 2,
     "Doença infecciosa (não especificada)": 17,
-    "Meningitis": 1,
     "Measles": 3,
-    "Chikungunya": 6,
-    "Zika": 4,
-    "Avian Influenza": 1,
-    "Influenza": 1
+    "Meningitis": 1,
+    "Chikungunya": 6
   },
   "articles": [
     {
@@ -43,7 +45,7 @@
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T23:44:05+00:00",
+      "publishedTimestamp": "2026-12-02T05:44:05+00:00",
       "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNXzAtOTU0TzZNNE4tLU90WWNnc21wc3lISnRsdnNCdW8yQlE0em9STE5UNEVONG5neVo4bkhIbU5WOTU5NVViVjVaVXI4VGU5Rk1xOGlxZmN3dUhYaGNKY3UwbXdwazBkbjZnWEJpaEwtc1NQcmRDdEVSVDdGSUtmMExIQjlDYnlIaFY0UTVkMm8tZTh2NHgzV2hCTUJja2lna2swUjRVWVpuTVNia28zdUI2bi1XWXVKV3Y5Z29kcFRrcWgzSGNrMzM0dXU?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
@@ -57,12 +59,31 @@
       "sourceName": "MS Todo dia"
     },
     {
+      "articleId": "gnews_6eb19017bbd07145",
+      "headline": "Dengue cresce mais de 12 vezes desde 1990 e Brasil tem quase metade dos casos - Folha de Curitiba",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-02T05:30:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORnlnRHJkWjZXVVVQdUxBdWtOcnhDdGlwVUh6Zm9KbWtRSVlTX3BWdndlZVp3SnFyMEJCS0lDSnFGRURRTFY1S0JqZUxvUi0zMTVsUVE1STNqM0Nxcnp3anhndkJ0cVZ4dS1nZXY0ZXlzMk4za1g1aFhFLTBJQ2lCX0M5Q2pSZENRdmxINWMyRGlTZVhmY2o0X0NDS0NMbzNsaDVFc3hBWUsyNm5zZ0E?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Paraná"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Folha de Curitiba"
+    },
+    {
       "articleId": "gnews_a5f8c1e2b41c83d7",
       "headline": "Suspensão da vacina da dengue do Butantan no Brasil se arrasta por quase seis meses, sem conclusão - Jornal do Comércio",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T23:29:27+00:00",
+      "publishedTimestamp": "2026-12-02T05:03:09+00:00",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaFpEUUFlbVJUZXo2ekk2bWNhMjU0SFZyTF95dXRjWVRiYTQwS2cxdzZiVnVEMm9hbnp0U2ZIelFGMDNlY052Wjc1VHJtWHFlejRWU3g5ZWo1MGV3T1BSQWQzWXVqRDJBcXpZbWk1N0x2cHJRWVNlT1pYUy1GSk0tY1pQMmNmU09jNVJydXA4NDR0VnI4Yjg1ZUs1OG1FMVdRcVFzTkVnR1NjNGdHRjNOZGxXeXdWd0hUWVdQR3BBanBZdk5Tb1hpNDh5QTJiNDU0SDhZQkJiWFJjelVwb0RQSHAyaVhoOXlyaFk5R3B3?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
@@ -74,6 +95,84 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Jornal do Comércio"
+    },
+    {
+      "articleId": "gnews_a877e8fc79acff22",
+      "headline": "Brasil, Austrália e a dengue - Jornal do Comércio",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-02T03:36:35+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYTZreWtkd0FxcGFqdjY5SnFvblVBd3lfVlBFQnRzdGh4QWtvV1hTczVRZDRMNWc5VUtneGRUQWdRTTI3ZDdCQVQtWlktSGlPYWcyUklXM0VXdXFnUXlWZGhvcU01bDQ0UzZ0MkVBblgxSlZLM1RWYm9HczNLYXNWVER0aWdZS21xSEl6N2JwOVBadmc3eVB6TDVfVEE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Jornal do Comércio"
+    },
+    {
+      "articleId": "gnews_97f0feb3c79d0e7c",
+      "headline": "Casos de dengue aumentaram mais de 12 vezes desde 1990; Brasil concentra quase metade das infecções no mundo - G1",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-02T03:00:01+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQ25fcG1QN2ViQ3lfOEtlS0t0bVZDXzlXU0s0cXRpNExsMGZMVTJZSDlvU0RuLUVpbnVnY0hGLXRMUXFwZjc0T01qVS04X2xiYS02TTZMUzc4LTB5WGlxajRLTUF2cVAzNVFPWURadkY4Wl82SGpncUxBVUVxa1lxLWoyQnNoVHJ6QUt1czRGUEh0ZEgzWklUYjFlT1IyU1lfSVRVZlJzdU9wMlY5dlgtOEhnd1V1YzZvSlFqQURmUGFNSGNSdzJ6ZGhVV3ZXcER1R1VIQWFzMWNCNTNSQzdHYTFpOC1Odi1GeHZYM1lTdXbSAf8BQVVfeXFMTlhwSl9mZVp5bERMa0diREhuTGZFZ096cGNHUl9PTXhYMDFlUVNjSmN5SmFrZk1HaW1PVElseU0ya2Fyc29PVGpvWXNwUkY3eFFVcmRIRklnVnB2UEtBNm5kc0U3RUEyZGVUQmltSFMtc1hIMFc3U2M4Rnl2U2Mtb2pIVEhVUWdpTVJYQ3JsUklaUFRoQ0lsSzhfMlBqVU82SzhfQkcwUGptVk5OUjhCczN6cGlpYS1VY21rcmM1Q2c5bzBPU2RVRVRCZmNJdGVyVm1nVDZmUFprTDh6Z2V5bUhCaDQyYTZFN2NNUjVaSVJRMXJ1VGdXS3htLTUwa0U4?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1"
+    },
+    {
+      "articleId": "gnews_c3ac68cd058f7be4",
+      "headline": "Oito cidades têm alto risco de epidemias de dengue e zika em Mato Grosso do Sul - Capital News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-02T00:55:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOXlKTlJjTmNHTzJ0b3BlRHZWU3N0U1ZIVURnQXpaTGhsTXVxOFp2Y3NrWnJQOFBYak85MzZKZzRLVmlDNlFNSkFzeVpBbjR4RWJaN05UN2pxRXh5b1U4TlVhTEVqUktmMzl1dDJUQjZTazF0Y1BKVklvbEJ2WHpwU0hVc3NVdFZDYnA3dDJjQTd1d1RlaEJlZFNFWjctNjNDUkp5NnZDVU5YNV80WXpFRnQzOVZLVjhkbEpGeUFySTZjbjMwUVIwRENSamg3NDRJc01hX195OWxUUzB0eFE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue",
+        "Zika"
+      ],
+      "locations": [],
+      "states": [
+        "Mato Grosso do Sul",
+        "Mato Grosso"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Capital News"
+    },
+    {
+      "articleId": "gnews_9309be6ec8268323",
+      "headline": "Oito municípios de MS apresentam alto risco de infestação pelo mosquito da dengue - MS Notícias",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T23:19:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSHU2VUdidDZ4NTBMWnFndW1yWU9Qa19DeU1mbzU3QU1Bam1KYnk4Nm1OWlM5N2pQRG9xZmZuUzlGY3hlcWpZel9hQW03MUhJcHFYOTJqS1NubV9Ya2M1eFFwQS1kR05CYUtrME1TT3lfbW1GUXpxZDB3eTJ5U2ttbXBtSk1SaEFOMUZQUlRpSmpCS1hrekhzRWNmbWtHWTNrWWFnaFI4Mnk4RHlDaVFfZ3h2NDFBenhNc0FtaEtwR1JsVlJyM0ctN1FHY1p6ODlJUGo3dXVUQ2Rzd0o1Nmc?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "MS Notícias"
     },
     {
       "articleId": "gnews_7e3458fa31fe4cf9",
@@ -95,6 +194,45 @@
       "sourceName": "band.com.br"
     },
     {
+      "articleId": "gnews_124ab712ede8fbcb",
+      "headline": "Gripe aviária: é seguro consumir produtos de aves do ES? Veja o que o governo diz - A Gazeta",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T22:26:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjRHSHVMN04zOGpCdW9yR0V6aTg0a1h1QWg2amUxY3B1WmpTbWVNSHhrcFFIdHlZUFRIYk1sWF82em9FM0xzZHlaOXF4ZmdKOFpCcG5hX1lPSjJidURtdEUtMUkybTBQQUVsUzl2LXFpWkg5V1JuOEFWRGdNN1VGc0VGcjRNTWtNdURnMmRCWnF4UUVuZGNNMXA2NWtyQ1ZueEQzTlUtYTA5WGttQUtTVDFiTDVvbjROSmNN?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Influenza",
+        "Avian Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "A Gazeta"
+    },
+    {
+      "articleId": "gnews_d021f6f934bbc208",
+      "headline": "Escolas e creches concentram 8 em cada 10 surtos de sarna humana em MS - Fátima News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T22:03:24+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNHdfaFcxeWFpa2ktaWpXaHBHQlJtNVpSbE9MY1NXR2tpNlR3bmw2TUNway1DYlEwY2Z4UTBzMkZodm5Ib0Nid3l4bldDZ19GY28tZ2RXVWhiTkh4SDAyVnBuSkV0SU5pbUZ6QXNOaC1wYTJZanZsLWgxVHlsSXd0WXhUSXBLdU9ha2doOVh3VDlPb0VzRnFtZnZDbnMtcGd4ZnpYM2RCSDVhTkpGMlVFSTR5Y3c4Zw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Fátima News"
+    },
+    {
       "articleId": "gnews_244eaa299cbf8b15",
       "headline": "Escolas e creches concentram 84% dos surtos de sarna humana em Mato Grosso do Sul - Capital News",
       "headlineTranslated": "",
@@ -108,30 +246,11 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso",
-        "Mato Grosso do Sul"
+        "Mato Grosso do Sul",
+        "Mato Grosso"
       ],
       "dataSource": "Google News",
       "sourceName": "Capital News"
-    },
-    {
-      "articleId": "gnews_2f5507ea6edf726e",
-      "headline": "Jaguaré registra 31 casos de dengue em novembro, e Secretaria de Saúde faz alerta - TC Online",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T21:56:26+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZzdzV2c0VGhkUjliRzIzQjNSLVVIRTJzZFlIR2RnaHJwRVFiWGt6cDRxZGhUWGNCR2EyTkxxUms0OU5NS2xUOE9MZUp3eGtuYkhRUlZZUzhmU05COVNiQ2EtQ1hOUUlUQjRkUFBnMHppWEpobG03ekg0M0pYYUl2REhUczhrV2NGTXRFQWE2eHE4RWFGTkNYS19WZm9CdTJDajRncVlxQ0Y?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "TC Online"
     },
     {
       "articleId": "gnews_9b419460f99f4b45",
@@ -143,8 +262,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUEUzQS1PV21iVkVMR1RSMm9QUWtlb253UUxtaTY4V25MR2dMMWNOYTdkTVpSM2dfczRmbFlIOG0yR3BhTnpMT1NLZHh2TkkxTW93elRZbWFiLWpxUFExSXZXeEJ5WWZNVzNtTk9pUnZXd3BsYVN4U2Q1WS14cUVvS0lmOER5Rjdsc3MtMWxjQS12Wk5KNzAyQ2N4WTdnYUkxSkVXQXd4NTJEbkFralJJckExcWhuM190YVROaF9ZSkRLQQ?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Meningitis",
-        "Measles"
+        "Measles",
+        "Meningitis"
       ],
       "locations": [],
       "states": [
@@ -173,6 +292,63 @@
       "sourceName": "Agência Brasil"
     },
     {
+      "articleId": "gnews_ace91f0dd4acbe7c",
+      "headline": "Fortaleza reduz em 68% a infestação do mosquito da dengue e zera número de bairros com alto risco - programa do rubão",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T20:49:30+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGhVMllvbkhoVnRYZ1BfTl9ZdlB4dExzN2EtTzNYb0xBZFM5a3Bwc25uWWlFU01VRkFHUkpRa09qT1ZWdk05Q3ZLN2xqRmZOUjQxcHhJZnFUSXZoNlJfUjd1RDl2Y3gwaHBmQWlmNm5xM3E5bzRyajhkNU5FX3JqMnBCTjJQXzdFN3lzd1pxRWF1T3VETzRITW9CNEE1SFd3LVZaaldFS2loTEZXWWZrUDJWaVZtelNYSUgtZFJXLUw0NllzWmlmSElka0o?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Ceará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "programa do rubão"
+    },
+    {
+      "articleId": "gnews_50199e4f970c403a",
+      "headline": "Queda de raio mata 13 vacas e pecuarista estima prejuízo de R$ 100 mil em Nova Alvorada - Midiamax",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T20:41:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa3B3TVZEVU9XTmRsdXhzR0NSMkJVNnNvRmhFS3VZUDFQa2IyTUtDTWR4MGIyNEw2LTJOQm5sZ0VsMUpCbFBPTGxIZU54SHJRby1HY1M0WUpPRzUycjRnbEtYSE9RMTN3dFBjUEhCX2xqdk12ZnRQa3pMd3BzalJrWHE3MFU4M2g0VU1CUTY1WXM1UC1qY0hqWHVrTlNVZWZzRTFnVlZ1ZGZSYTU4VTEyWVhkMkRYUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Midiamax"
+    },
+    {
+      "articleId": "gnews_094a20c33352b3dd",
+      "headline": "Demora na investigação da vacina do Butantan preocupa especialistas - TV Sim Brasil",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T20:27:32+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZE42OGwwYTktdjJoaDFjNWVSUnlmcVdhV0JOZ19mcHg5MVFQVS10Zm9DeFBhWklKVS1pMmx0Ym9TNXdNY3FWcjFFNHJXTktER3RadXJ3ZjMySVktMHdSUG1GcTJfS2oyd1BEekFuSnM1WUtJRWNjSTdlbk5XNG04MzNjZlNscUJZTkxsMHQzUElLYU5waTBsS0RDSzNWQ0JreUt4SHh1dzRQbU9ab0FkVHhpeS02Nnkw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TV Sim Brasil"
+    },
+    {
       "articleId": "gnews_f96c26f2fde16501",
       "headline": "Campo Grande intensifica combate à dengue com nova etapa do programa Meu Bairro Limpo - Midiamax",
       "headlineTranslated": "",
@@ -190,6 +366,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Midiamax"
+    },
+    {
+      "articleId": "gnews_f085505070507088",
+      "headline": "Campo Grande inicia nova etapa do Meu Bairro Limpo contra a dengue - MRNews",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T20:07:24+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMnlSV1k3T0dhcm5qRkRZTkVNMTFYZFUyUVJxWldVLV9OWGF2ZG5ZSUhBY25yX1dTWWlQeko0ZDd5YVVnYnB3N2Vxb0dJd295bVNGWWVmR2dWU2NLNGhtSHB1OE02aEw3aklWNVhGNzk1RmZjck9uZzRULVlWTlNaeVpzM3ZxRV9vMU5KdGN6T1BVRDlxeUxxaDZ1WGFSbzYtdUxiWGhhMGRXcG5velZ3?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Mato Grosso do Sul"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "MRNews"
     },
     {
       "articleId": "gnews_140c96854a307d5e",
@@ -211,45 +406,6 @@
       "sourceName": "Acre Agora"
     },
     {
-      "articleId": "gnews_02366ab9a28614e4",
-      "headline": "VEJA O VÍDEO | Mulher com surto psicótico toma faca e faz estagiária de refém em delegacia - Imediato Online",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T19:42:51+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2FRWEhtWHhSbW4yUi1CV19XMEFXaS1CT2VsOXVnYUppOVFTZ2UwQXV3c0UyNXJRX19pMFc5SDBFV1dwUml1aTdvemNBM0hQOWExMmxmU2ctN184Rmx2YWRYRVk4eWplazRFYVJzbEh6cGR3YW12UEZXWnh3U2F0SGo4VFM0WWpIaHI4Ny1Pc1l5V2RXdG5JQk01bjQzQ0JKekdhMTZoUXM?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Imediato Online"
-    },
-    {
-      "articleId": "gnews_0fff51c2756dee04",
-      "headline": "Verão e El Niño aumentam alerta para a dengue em Santa Catarina - ND Mais",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T18:50:47+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHg0VFpiZGhwQ3BRdS1RX2E3SVIybWNvWm5xVmNTNS01dktOeW12MjRLRDBUZUZocGRQNFhfdHdXUU1RMGVrNzF4TEVaZWlpazJuOS1Hb3RRdW92QnVuWGNySld3RVFacGc4NWhVNXI1MXFTNjJnOVFOcjhLc0xSMnJmVnFTYlEwWC1LSFF6aEZNTWJuamVn?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Santa Catarina",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "ND Mais"
-    },
-    {
       "articleId": "gnews_13b578d285f971db",
       "headline": "Suspensão da vacina da dengue do Butantan no Brasil se arrasta por quase seis meses, sem conclusão - redeutv.com.br",
       "headlineTranslated": "",
@@ -269,6 +425,25 @@
       "sourceName": "redeutv.com.br"
     },
     {
+      "articleId": "gnews_d7982f0a2c990b3b",
+      "headline": "Agência de Comunicação - El Niño acende alerta para dengue no Brasil - Estadão Blue Studio",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T18:27:48+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmtidzhWRXc0OFhfd0tuaTlWUXpJY1R0SXJsWjNaaG10ZWZlQ01vbHltWHh0VkRwQllucWE3UmpwaVFBUktQSUVXNm52V1ktMGMzckFmbW91eHphUkJOZFZwaWROVVpJR1JIZUFfQ2JKOWhka1BraTcwai15a1c5N1lhdTZpSHo4NnJPZTVzbDFUalUzbnk3QnBhUVpBM0xOa20xN3hJME84VnRaYllmZmRIZw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Estadão Blue Studio"
+    },
+    {
       "articleId": "gnews_3fb0ed6ea94cec8f",
       "headline": "Goiânia amplia atendimento sem agendamento para casos de dengue - Diário da Manhã",
       "headlineTranslated": "",
@@ -282,8 +457,8 @@
       ],
       "locations": [],
       "states": [
-        "Goiás",
-        "Pará"
+        "Pará",
+        "Goiás"
       ],
       "dataSource": "Google News",
       "sourceName": "Diário da Manhã"
@@ -298,9 +473,9 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNDdmSnlCeVc2Sy1HcG5xYzRpMzNvQlpXTFl3UVNYXzI4clM3NkNMQUNUblZQQjh5MmVLYXdyRzU5RmdjTE54UWNHTDQyenFSN1FyRWxmZDNsRXdscEdYU0J0bzBzcXR3TW9EMkZ5WTM2aGFNN2R0N0tLa0ljYVFrcmJ1emFtdG5QWmNhZk1US3BoNjhKc1NZVFBRQzdHODItckVlb3N6ejFSaDBBck1vLUQyZjBmaXVKRDhKTjc2azdVMl9LbVdiSmE1RGx4U3N0WjRMdkpZeUNTbDZMdm9POFF4UVBVY05abUNYc1QzVEtlODlHcm9sZTlmR0cwVVk?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
         "Dengue",
-        "Zika"
+        "Zika",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -405,6 +580,25 @@
       "sourceName": "Cidades em Foco"
     },
     {
+      "articleId": "gnews_643599e9681d2711",
+      "headline": "El Niño acende alerta para dengue no Brasil - Portal do Val",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T17:31:08+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYTVXVE9BWExmWHhEbHNOS1I4TDF1eEVVTUlVQ3FpNlo4c3RoLVZpREdSMWN2RVc3Z1AzbURHdHpTZE1nT2FvajFMU19DLV9NU2NoQnI1SElfUE9UYmhPNHRwb185SGl3ZlRBcjRiVTFkTDNtdzM0UlVYQ3V4WUpYbXFQOHJWOFpRNTlZSw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal do Val"
+    },
+    {
       "articleId": "gnews_8b669a187b3bf973",
       "headline": "El Niño acende alerta para dengue no Brasil - Portal VV8",
       "headlineTranslated": "",
@@ -422,25 +616,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Portal VV8"
-    },
-    {
-      "articleId": "gnews_a63352b63e02bc1b",
-      "headline": "El Niño acende alerta para dengue no Brasil - Portal Chapada Grande",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T17:30:13+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOajg4UDd3QkxRdE9RWUZfTkpBMDRxSnoyTVZjTDg1UE1vQ2tZUFl6OWRBSWJIZGg3dHBCRHhybFJ6YWczNVhGazJMZ19yajR1bjlneEQ3eURlcUNVelNoZlhTZnpOUUpsRGY1MVdLMV96ZUg0Q3J6RkdCUjJuMFY1OFJvX01yU1UtMnFMODhiTXl6dw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal Chapada Grande"
     },
     {
       "articleId": "gnews_217642bc463d6a3f",
@@ -482,25 +657,6 @@
       "sourceName": "RADAR DIGITAL BRASÍLIA"
     },
     {
-      "articleId": "gnews_335eb8b6dfb2beb4",
-      "headline": "El Niño acende alerta para dengue no Brasil - O GLOBO",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T17:24:46+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMU56MUw1NEhzVkVJLTVpbFZQUk9MWW81Q0hSZ25KU0JlQWxVX3R4VGlnR2tUMzhuQ3ZNLTFiUEY1azBSRkJ1Tk5rRXhtQ2IwdFl5WDJLWFlKU3BUMXNRNG1BaVVSY19uWXhSdWVrM0VDcnFBM0FQV1VtUDNSLXRXb2xGZzZoWV9WZ3dBbEZ4eFJPdnpRUTJwVWZaWjFXWTIteV9CbXJvUjhHV194Tl9SOTJR0gHAAUFVX3lxTE9uV1JLdXZXeFJmMXk1dnNWelVCdkRwWlltbnZEbmNBOU42YVJ1WUdubWF2YjBnT1pFR09ha1NfUTZoYS1RSngzQkNwekJVbzdfcjd6ZUVQdlJRS2t5NkUtQ1NUQnlBYV9YQm1pUTYwWmI5WWtnaS1DamxRbER6Q3RPb3U4VE96WFlmZk1RTU5wYjFmYWQxaHIwUU9aMHVzNER2ZTYxY2NDWDVocExXdTFfeG9QdGRDSEdhYzNfak4wTA?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "O GLOBO"
-    },
-    {
       "articleId": "gnews_0690f72163cc1663",
       "headline": "Levantamento aponta alta de focos de dengue em Governador Valadares - n3news.com.br",
       "headlineTranslated": "",
@@ -520,25 +676,23 @@
       "sourceName": "n3news.com.br"
     },
     {
-      "articleId": "gnews_40193aeb450b907d",
-      "headline": "Jornal Midiamax. . Mato Grosso do Sul já contabiliza 69 surtos de sarna humana em 27 municípios desde outubro, a maioria em escolas e creches. \n\nCom o fim do ano letivo se aproximando, o secretário estadual de Educação, Hélio Daher, avalia que a redução das atividades escolares deve facilitar o controle da doença e frear novos surtos.\n\nO secretário explicou que a suspensão das aulas não ocorre de forma generalizada. A decisão é tomada individualmente, conforme a quantidade de crianças infectadas em cada unidade e a dimensão do surto.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms - Facebook",
+      "articleId": "gnews_7d9cf628ac69eaa0",
+      "headline": "Com maioria em escolas, surtos de sarna humana chegam a 114 em 42 municípios de MS - Midiamax",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T16:00:51+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUkk5V2xndGFqZ3BfdGdYbExabFRxaHl1eDJmV1ltMXdQMlRReEpyX25ZWVk0cldhUVZWYndGdkZlZjYyMW9WdlR4S3B6MEg4cDFEM2xMb0Y2NHdNVWJUaE1UOTRNXzVER0hMSkNFRjRaZXEybjZwT0E4T3RoVmlDMkN4RGppM2Q1by1SdmtIU21jYnRmV243bjFuREN5VE5YN3I0N0VmVE1hTVdSRTc5X3NZOTNnM21LdnpxV3lOVHpwNlRjN29MSk5XLWg5NlhfSU5CZFNUNHo2dlAzQmgyVkdqQQ?oc=5",
+      "publishedTimestamp": "2026-12-01T16:13:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZlZlLWNmM0Y4b0ZUWktwYlo0U0tTaGs2ME5VWDhsVnNBd2U3MTdLREl0UjF0Q2VPVHNNei1kXzAyMC1uSUdaMnJCN0VQdDVoV1FTSGxHZmQ1STl0bWJxUWl3NlY5YXd0ZXVzWmF2bFpBNlpBWXkycEdFRFhWbjRxNlpTOGd4aUdZbHU1OXlJRFNMQlF4MVdTbUlsdTNUQ2h5QnRxU3Z3?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Doença infecciosa (não especificada)"
       ],
       "locations": [],
       "states": [
-        "Mato Grosso",
-        "Mato Grosso do Sul",
-        "Pará"
+        "Brasil (estado não identificado)"
       ],
       "dataSource": "Google News",
-      "sourceName": "Facebook"
+      "sourceName": "Midiamax"
     },
     {
       "articleId": "gnews_f4cbbfc7a96dbee2",
@@ -588,9 +742,9 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQklhSzM1VG0yMHRKNUMwcnZKdTh4OHMxMmJVaXhrN2s1WE04cGFETnBLZkk2LVNvWWNJSnlvYW1qZTFWM2pGT0p6R0d5bFhFVTNxM0NSLURVYVFmSkRIVU1sUVpFSUFBc3daM3JPSWhGazRyVDAxT0RMeGFhZXBPaml1WGpXM3pyeDhlOUYzVWdNY21EdFRKSGZWWG02OS16ZHRYOUhyODJOOWh2T3FFX1ZWWFBZdw?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
         "Dengue",
-        "Zika"
+        "Zika",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -647,9 +801,9 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXMtVXBQSk56X3U3ekp1UXdaTDgxVlNhTzV1aEZPM0huME4yUnNNazUtT2VyNmY4LWdqTzBmb0syLWJEMmV6UXh6Z3ZlUEJsbUNsOHlPQ0E5dzdzbzNlZFdkSEswZ0sydFlRZmNROVRPODJkMkVValFtcGE4SUk3UQ?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
         "Dengue",
-        "Zika"
+        "Zika",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -691,8 +845,8 @@
       ],
       "locations": [],
       "states": [
-        "Pará",
-        "Bahia"
+        "Bahia",
+        "Pará"
       ],
       "dataSource": "Google News",
       "sourceName": "Rádio Metrópole"
@@ -717,6 +871,25 @@
       "sourceName": "Acre in Foco"
     },
     {
+      "articleId": "gnews_e8ab92433303d9dc",
+      "headline": "LIRAa: 8 cidades registram alta infestação do mosquito da dengue em MS - Diário Corumbaense",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T13:12:30+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJNzQxeTFwN3BkRXMxeGZVSUFyNzc4em9JMkp2RHlWejNzSU9wNE9feHNvZWFtbEp1bkRPbWdQNi1yamxoM2F4UnAyb1JlQWdPeFZ4OTB0d1h5R3Y4RUdxbg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Diário Corumbaense"
+    },
+    {
       "articleId": "gnews_e73c93e103bb1aad",
       "headline": "Oito cidades de MS atingem nível de alto risco para epidemias de dengue e chikungunya - Folha MS",
       "headlineTranslated": "",
@@ -737,23 +910,24 @@
       "sourceName": "Folha MS"
     },
     {
-      "articleId": "gnews_b6ff54383a6c2fc5",
-      "headline": "Inverno amazônico: chuvas aumentam a população de mosquitos e acendem alerta para dengue e outras arboviroses no Pará - Jornal Folha do Progresso",
+      "articleId": "gnews_0fff51c2756dee04",
+      "headline": "Verão e El Niño aumentam alerta para a dengue em Santa Catarina - ND Mais",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T12:11:54+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ2hZOE03UGdWMTNXS1BZQ1J3UHdXeWQ1ZzR5cDEyOHRLY0ExVWJsd2R3czVHNTZCRDBCT0xrdDMzeGhKZ3J1OW5RYjRpaTRuc2RwdFFXRTFNQTJRUUlTTlpmVTYtTUg4dG9HeW1rRC1wdXNNbnMzLU5GeEo2MGVDZVFJUUU0OUlhX0xfc1FmUzJxdHhaRXdfY2RYM3hJNUstQ2gtbXVWVUpoTDc2R1ZKaENSLTV2a2phSk9XTkdMLWh3N2dEa1JhMzFXOWp0cVNJOGNTdk0xYXRIbkxlWGZjVVRHNV9MdDZhZ0E?oc=5",
+      "publishedTimestamp": "2026-12-01T12:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHg0VFpiZGhwQ3BRdS1RX2E3SVIybWNvWm5xVmNTNS01dktOeW12MjRLRDBUZUZocGRQNFhfdHdXUU1RMGVrNzF4TEVaZWlpazJuOS1Hb3RRdW92QnVuWGNySld3RVFacGc4NWhVNXI1MXFTNjJnOVFOcjhLc0xSMnJmVnFTYlEwWC1LSFF6aEZNTWJuamVn?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue"
       ],
       "locations": [],
       "states": [
-        "Pará"
+        "Pará",
+        "Santa Catarina"
       ],
       "dataSource": "Google News",
-      "sourceName": "Jornal Folha do Progresso"
+      "sourceName": "ND Mais"
     },
     {
       "articleId": "gnews_32de4abe682ba05f",
@@ -813,25 +987,6 @@
       "sourceName": "ES Brasil"
     },
     {
-      "articleId": "gnews_e759d071754cf2e9",
-      "headline": "Dengue: veja 10 cuidados para evitar a proliferação do mosquito em casa - D24AM",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T11:00:54+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3Z0cktROFgyc1ZIUktZaUV6d3NwT2xuai1VRERQQ3NzMFZUck1NT1A3anM1ZDN3dmV6SnNHdUpnSXhUVk1iVmdvSkZEeW9pSFNVYnhXUW51RDdmUWhDbF9zMk9mNmNtdExWVExxODZjTEpNdmFDNlgxR0RJLVhkZEhSVlpwQ2p4VDJXMmJOX0s3WnlTWjRlR2pGOEtNd0E?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "D24AM"
-    },
-    {
       "articleId": "gnews_9786279a7cb611ac",
       "headline": "SESAB intensifica combate à dengue na Bahia e prepara rede de saúde para possível epidemia em 2026 e 2027 - Jornal Grande Bahia",
       "headlineTranslated": "",
@@ -845,8 +1000,8 @@
       ],
       "locations": [],
       "states": [
-        "Pará",
-        "Bahia"
+        "Bahia",
+        "Pará"
       ],
       "dataSource": "Google News",
       "sourceName": "Jornal Grande Bahia"
@@ -909,25 +1064,6 @@
       "sourceName": "Ceará Agora"
     },
     {
-      "articleId": "gnews_3e9ed27da9ad1ca2",
-      "headline": "Levantamento: alta infestação do mosquito da dengue em oito cidades - TáNaMídia Naviraí",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T07:16:15+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS0h2aGVUSU12UVNmanJ3RHN4M2RPbFdSeFgwQ01mODJLajhLSDVYT0dXOTV0U3RWUkRrUWt2d29BNklTeGlBdVFzakU0UHBkeWZ5SlI4ZGo4SVNoSExsSlNrOEpqd3ZqZTQzRXlERU9JQWhsZXg5OE4tUVF4Q0ZyMjBqQUtJbHZfNzN0THgxc25LWlp4azRCcWFkRHRIU1M5ZDZTeV9SVkwteUJHbEk0cjlYNjhqNUU?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "TáNaMídia Naviraí"
-    },
-    {
       "articleId": "gnews_792d264558ca0e6f",
       "headline": "MPMS firma TAC para reforçar combate à dengue e controle de terrenos baldios em Ivinhema - Nova News",
       "headlineTranslated": "",
@@ -966,13 +1102,34 @@
       "sourceName": "Portal do Holanda"
     },
     {
-      "articleId": "gnews_89307e8169902797",
-      "headline": "Acordo prevê recuperação de área degradada por loteamento em Ribas do Rio Pardo - Midiamax",
+      "articleId": "gnews_e770e21b03e07f80",
+      "headline": "Oito cidades de Mato Grosso do Sul estão em alto risco para dengue - MRNews",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T01:38:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONkNDOXA2ZFBwRDBQMHB1d3NvZTlZdEZ3TVFpUHZoTEUwZXl4TTBkQjVqR0lEVWo1RDBmMzBZdXMzTXgxakM3c1BTNTlmMnM1NzVJZ1UwbHoyUzZXQVVoSnZnQW5EWXVrQnU0aXlQUHN1cFE5b2h0RGs1WXVJWHV1UVozU1NCYllIZTAyUVF4YW1PeG94TDl6ZEh5UEt4b3ZZQlV3Vnk4bG1MUQ?oc=5",
+      "publishedTimestamp": "2026-12-01T02:05:57+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDE0cS12QVpLYTlaRFFkRTdIUmRFV2tWYVFUXzljLXpQbW5GMDhZRG8tSUQ1ekNrZ1ZKM2Zrd3RjMFFqdXZnMjA5d2FFdW1uMzZkUkR0YV9RUjdiZkplSTZEeHpfYVVuM1ozaHVoWXpkcENfZm9kY1U3VE9WZTJFdDlFVVdiaFlXNjllOVBsc3Y0QWQ0a0xwLVRiOEhZZ2YwYVRmSWJaSUpsRlF0Wk5j?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Mato Grosso do Sul",
+        "Pará",
+        "Mato Grosso"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "MRNews"
+    },
+    {
+      "articleId": "gnews_05d7577916977f1e",
+      "headline": "Brasil vence o México no Ibirapuera pelas Eliminatórias da Copa do Mundo - Surto Olímpico",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T02:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXE5cDVjaE9CRVB4N0xMREdHenpvNDVobjJrT2dsR3BmQVpfUlFhVzVIT1VFNGgxUlN4ODdraXBETUtjYU1TZTYtNW9NMkNPSXVETVV4TXNiMm9SakxvbDM3WnRjZDRWZm1GSEJvbFBfUm9pb0NTeWIwZjR3V2lxOFVjUXl2QXpCWXVvcHl3aW1uM0lPMk9LY0N6MnJmM254aDNQdG5UYXRLMnpq?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Doença infecciosa (não especificada)"
@@ -982,7 +1139,7 @@
         "Brasil (estado não identificado)"
       ],
       "dataSource": "Google News",
-      "sourceName": "Midiamax"
+      "sourceName": "Surto Olímpico"
     },
     {
       "articleId": "gnews_ea5f863cb97e8cc4",
@@ -1036,8 +1193,8 @@
       ],
       "locations": [],
       "states": [
-        "Goiás",
-        "Pará"
+        "Pará",
+        "Goiás"
       ],
       "dataSource": "Google News",
       "sourceName": "CBN Goiânia"
@@ -1081,26 +1238,6 @@
       "sourceName": "Midiamax"
     },
     {
-      "articleId": "gnews_217b55316937f09b",
-      "headline": "Casos de dengue caem 51% em Manaus, e Prefeitura alerta para riscos com a chegada do período chuvoso - No Amazonas é Assim",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T21:25:57+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdkV3WnEtaVVNVDMzMmQtSzZjS19vQ1d4XzRQcER2N0NXOFFJbUhyNGdGWjhZeEVKOWlPeHFzV0I5VzhNYmp1ckttWFZudHNwVmh6ejZKWDltdnBmdEFKeWQwVng2YklwQTZhTWtadTkydW1qdXBqQVREdDdNRHoyejJiQUU1M3FLbFpIU0dNYzFrME1PV1NFQ2hkNnpLV2FNMnZNQmJwcGc0cVBPUmtMWHJZOXlxX2s0d2lDTTFoS05PbkRvMVM0?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "No Amazonas é Assim"
-    },
-    {
       "articleId": "gnews_de4f56eefba35737",
       "headline": "Capital Limpa e Ordenada: ações de limpeza urbana fortalecem combate à dengue em Fortaleza, que reduz em 68% a infestação do mosquito - Prefeitura de Fortaleza",
       "headlineTranslated": "",
@@ -1120,13 +1257,13 @@
       "sourceName": "Prefeitura de Fortaleza"
     },
     {
-      "articleId": "gnews_20ab94aed57455c3",
+      "articleId": "gnews_54ac2bc3020148a5",
       "headline": "Sesab intensifica combate à dengue e prepara a rede para possível cenário epidêmico - ba.gov.br",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
       "publishedTimestamp": "2026-11-30T20:57:07+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSktqc0RPbXF6YVlidUxYbVZycTFrUW1IMVc1Q2tDTjZockxOT1c5SlZ3aS1TbFFvaW9GMkVyUFFOVVVpVE8xU0N4VmhRTlRxclNnQ1NxbUpzU3VEckNTYVpjZHdBcDN1OUVvUkZQejZXYXRDR21zalVENVppQ255UGd1MGVxWU1Od0o4QVU5ZDI2T1hoU29GUE84VnV0THBNMXpFVXg0bnlMLVQ3OXlKeElvelo2NGpJUDFSTGtzQWJiRzcyOGc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX25DU0pQdFdQWGQ1N09aVlROWXlSWDhTMF9LZ3N0MEFnaWhNQjhJekFrWElwcUFEYUpVblVEVEJpRlZmaW1QVEFvNGNQLURTNkFpV0YyLTZ2aGhYRXFsNGdiMmQwNzg5aFYycHZVQlRQSmJubGd2ZzB4aVdoR0pOYjRIeXNhOUJIbDhTSW1rekdzVDdVeHdHa3RfVG5ZZGU5dzNZSVZLdGp0YWtyd2hWWktnVlozdEdmcFdBZ3ctZ3NXbVVD?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue"
@@ -1139,42 +1276,23 @@
       "sourceName": "ba.gov.br"
     },
     {
-      "articleId": "gnews_89eb3f44d262e5ac",
-      "headline": "Especialistas alertam sobre desconfiança nas vacinas e riscos à imunização - Tribuna do Agreste",
+      "articleId": "gnews_57dae40a41e74455",
+      "headline": "Governo lança painel para identificar áreas com maior risco de dengue no Brasil - Rede Onda Digital",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T20:50:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVlJPaEEwSU9TQ1NFQzBuNjN2cWNpMzh3SzZhUVpQZlptRXJEWFU0STVfSmw5X3NCQzM5cjJkSkhNRnN5WURHTUZDUGxLeTJWUVNBTG95WXBIOUxGSC1EeXh6SnRRb2xDMkt4QmdTTm1ub0pBbC04NlVsRHkzNU1ZYmhzRnk3VzlTZ3RYSVcyQXNuNUprMWRnTXpWT25UTmVoU21DZWNUTzZxSmZYQWx5SmVrWHZEYjBfeW9KT2RPMVZFRVFRUjRObGJwaGJwZ0R2?oc=5",
+      "publishedTimestamp": "2026-11-30T20:10:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUnBhSnhzbFl4eFV4QkFBb2dxMWFIT2hka19pRlJOY3lJdjdJYTlCY0IwTzZWdlJPel9fX2NRUWVVYlktZEFLSDFja200cTlfSlVleVloUF9uRHNnVFdqc0J5SWhLUzV5WWgxSEF6ajlreUQ3VXZMT0hqZFdocDdUR0lEM0xoWFU0VUp4LWVaUlRLdEo2aWg0OThnRUJBU1hoNk1MMXZLaF9hTWtNdzh5V25OY2JoRF9G?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Doença infecciosa (não especificada)"
+        "Dengue"
       ],
       "locations": [],
       "states": [
-        "Brasil (estado não identificado)"
+        "Pará"
       ],
       "dataSource": "Google News",
-      "sourceName": "Tribuna do Agreste"
-    },
-    {
-      "articleId": "gnews_6f9622ef872767eb",
-      "headline": "A desconfiança em relação às vacinas foi produzida politicamente, dizem médicos à Sputnik Brasil - Tribuna do Sertão",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T20:36:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON3BiSFlBcHBCdks1VHEtZ3hnM1BpUS1sdjRvcE1lazVLYlJpRlVZUkVTbVZCSlpDZDNveFA0S2w5aEN6amxyRFRCbTUxYk5kZGs2Rkl1RGJfSzVsaG52R0lfc0JxRDFUZUl6bm16cmstakVPOHMydXE0dGE2bmpqZGg2VlZCS2kxUWtzQ1AyT1g0OG9HRklUR2xpNVNYLUgwaE02WlBiU3YxRnRkM2c3NkVxdTkwTEVaRHBBa1N3NDFEUmwtNjFNTGkxUWhfNDNHZzVzRVBiUWtRNWc5TXNPMUY3ODZnS1otTC1J?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Tribuna do Sertão"
+      "sourceName": "Rede Onda Digital"
     },
     {
       "articleId": "gnews_85e589b4238c956d",
@@ -1194,6 +1312,63 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Francês News"
+    },
+    {
+      "articleId": "gnews_afbb3c14a99c1ac2",
+      "headline": "Ciclone extratropical pode provocar temporais e ventos de até 100 km/h em MS durante a semana - Midiamax",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T19:40:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbjA4Y1RPbnoyQkNzbEl1NFFBRXhtRmxER09NZ2VyY2ZIUkxLRDU5M1FscGZQalF2cWxsdndkQVkxb2N3ZG1TbU96MmowVXVEckFkOUNSbTBzQTJqZmpqWU9DbkFLVWxOOEl6aV83Wk5Za1lMMEQ0d0paMVg2Z09oSGJtRm1zZWhPZXFvSG9OUkZIeGFkeEJ4MmZxMjhva2cwMlhFRVBtSVFIaFpTaUZ0SHdYTEJsRFNleTB2dWM1N24?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Midiamax"
+    },
+    {
+      "articleId": "gnews_33e338a606c00bf1",
+      "headline": "Em prova que marcou aposentadoria de Reinaldo Colucci, Miguel Hidalgo vence prova de triatlo em Sergipe - Surto Olímpico",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T19:30:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRnA4a3Mta0ZFejJGRU9jQVNCUXlCS1c3ZFNtZUFZRTNpOHR4eE0ydWtzLXNHTldIY2lqN2t0VkVaQWx1VnR2OU5zbmtqNTBzWk1sMzNMMFo2aVhBa0ZwMm9rREZkTVhUOFBQRjd2Z0NaaVVLdHUyeTNyOWpRM0JXUFB3UmViTG5RbmRjdTNrdERSX2toUEVlRXVlSGZYb3J4VUpnSVJtZVJkWFh0aVp5enY3dVhSM3pHcVM2dmxwajhpM3E0UDlvM08yaWczS05CMy05Zg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Sergipe"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Surto Olímpico"
+    },
+    {
+      "articleId": "gnews_41901895d0d35dcc",
+      "headline": "Surtos de sarna humana são registrados em 49 cidades de Minas Gerais em 2026 - G1",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T19:02:03+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVXJtZGxEY0NCQmVvcFNNTDlWUENZZmxfSVdRQVg4MjdzdXJva1JCLUFocWpZMXZFUy0tbU9aSVRWRGdmeVVfYXJXQzNhaVViNUdiLUhkakdsVmZpcm5zek1DWjdpSGY4bHNoOHdFUEtkZ3JoMFMza3R4RjRJdDJ6NlBPbWZpX2dhQ1NoVFlUOXY1OVB1UVBJYnA2OUZDZmVlMS11X3VHLWI4N2hxenRvQjNocXVvd1BMeWhIX0x6SDNhOVhaLVc0cXgzZzdpRFV0dmJrZtIB4wFBVV95cUxNUXNUSWV2eUJPZERZSkhGYURBdnBzNTRReGVXSVRPTUVCUVg0VGZSYi13NW1qNTNYcVJiZDRTN2tnZ2dNelJDRW5oY3F6NW1feWlWVXJINlFaaExkUEVtQ1JqM1h2OXpwVkJOejIwZ29UMG95R3JIVEp5YU00RHJEbHNvMzJxazVCYld2WGVrNTRXajdqQlJ5LW9DYmRZMjhoNlhoXzFQNWplVXdQTklJeC1Hbkw4NFlPYUZYc3B1dVh3SG15VFNLSDBsMmdpRFZRSnZwRWQ1d2E4UHVzRUVidDRRNA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Minas Gerais"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1"
     },
     {
       "articleId": "gnews_6b0327a52cf33652",
@@ -1253,28 +1428,8 @@
       "sourceName": "Afya | Home"
     },
     {
-      "articleId": "gnews_9e57684ba85650e9",
-      "headline": "Clima para amanhã em Belo Horizonte: nebulosidade aumenta e trovoadas chegam à noite - Portal do Holanda",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T18:10:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaWFuWXVoZDJPVWJ5V0Vycm9UOUJWX3A3RkNSZm9NOUZFZ3pPVTZhanNBWVltNllyVU9hbURGOU1UQ3haNnA4Wk05VzhKemQtaTNoRjdlQkhZcTV6OEJicUszTU5DNzNZdzhFV01INVV5YTFKcjZIXy1ET0JnOFNWOWFDQ2xtTDB0bEZKYW4xQXpoQ2FEZjUzQ1FHaW5rOWktRlpTLTdqQnA1SEZJQzNlS0lPb1NEZmNQWk1FOERQNDIzVEU3akNqN214LWRkOW1IU0NZRg?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Minas Gerais",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal do Holanda"
-    },
-    {
-      "articleId": "gnews_e65e2084eaa0e76d",
-      "headline": "Jornal Midiamax. . O número de surtos de sarna humana em Campo Grande mais que triplicou em cinco dias. Segundo a Sesau (Secretaria Municipal de Saúde), o total passou de três na quarta-feira (25) para dez nesta segunda-feira (30). \n\nA doença, também conhecida como escabiose, atinge presídios e Emeis (Escolas Municipais de Educação Infantil) da Capital.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms - Facebook",
+      "articleId": "gnews_25af21baf65d6539",
+      "headline": "Jornal Midiamax. . O número de surtos de sarna humana em Campo Grande mais que triplicou em cinco dias. Segundo a Sesau (Secretaria Municipal de Saúde), o total passou de três na quarta-feira (25) para dez nesta segunda-feira (30). A doença, també - Facebook",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
@@ -1370,26 +1525,6 @@
       "sourceName": "Acre in Foco"
     },
     {
-      "articleId": "gnews_f28feb654c820b33",
-      "headline": "Dia D contra a dengue alerta para prevenção durante todo o ano no Amazonas - Amazônia Sem Fronteira",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T15:36:46+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSko1eFB0REZaVGVZZXg0S28tbmI3S2ppaldsYThzdVZJWEd1TWRXSFFJTFVSc3RxWHhvaFQzdjFRdUx0ZzJtajBHZlB1bml3SWUzVURhYkVLMHQyRDFGU2JlMGFHS2FkREFLc1R5UU9MQjFNQUVtYnk5WkplUDVWRGg3UXRqT1BGbVZnNTZBYm05S0dnWDVZVEN1Y1YwNlpTNHVjemFHSGQyUElQR0F3Tg?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Amazônia Sem Fronteira"
-    },
-    {
       "articleId": "gnews_28360b019f98b1a2",
       "headline": "Dia D de Combate à Dengue promoveu grande ação no centro da cidade - Rádio Santa Cruz FM",
       "headlineTranslated": "",
@@ -1460,8 +1595,8 @@
       ],
       "locations": [],
       "states": [
-        "Goiás",
-        "Pará"
+        "Pará",
+        "Goiás"
       ],
       "dataSource": "Google News",
       "sourceName": "Jornal Metropolitan"
@@ -1582,6 +1717,25 @@
       "sourceName": "A Redação"
     },
     {
+      "articleId": "gnews_e92bac885858ad0c",
+      "headline": "Dengue avança rumo ao Sul do Brasil a 56,6 km por ano e atinge Porto Alegre (RS), aponta pesquisa - Mix Vale",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T13:24:28+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbkVtZk9YWlpmTHBTM09HOGNjOWRxSm9BVE5NbzNnTnpNdk5rNWxzQjF4N3A4ejk1SGdOQmdsYkp6a0R1T3FSaVFDNWNIMzM0YnB2ZFN5c1ItZ3AtX1VLbFI3Y3F6alRMbVotTjFSY1NyZnVIb0lJQ2RFNmRaX0Z5OHJpOW13Q19BU284eU5MV1ZnZm8zYlgzRVd6MEtUWk12aDhnOWlTV3ZORnFfandLT2p0U00zLTFkSWtkX0JPRjVYRVFlMV8zeGVaUHI?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Rio Grande do Sul"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Mix Vale"
+    },
+    {
       "articleId": "gnews_64e3074e83a9f835",
       "headline": "Casos prováveis de dengue aumentam pelo segundo mês seguido no Acre - Juruá Online",
       "headlineTranslated": "",
@@ -1610,14 +1764,14 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR3dlckc5V2VPTjlTWEE1bWxiT1VfV3ROU0JTdFd3NWxrZG05anJGdzZzak5ET2lPWW1xRXc0eTR4MGlnNTdGN010OGtuRFBkS3doUUdHa0I0S1dXMExnbzY1MzYxQ3FoM2NRQ2JQLWVIVXJVVm1UWUNBYmV2bDlGcjNuZzhyeTZXQzJodzhkdm55NmRWR3g0ZGdLcnRybVBDSFZ0OFItdWNKZFBtaU5DZEFyMVlnQnR2Q0Fz?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
         "Dengue",
-        "Zika"
+        "Zika",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
-        "Rondônia",
-        "Rio de Janeiro"
+        "Rio de Janeiro",
+        "Rondônia"
       ],
       "dataSource": "Google News",
       "sourceName": "Agência Fiocruz de Notícias"
@@ -1699,6 +1853,25 @@
       "sourceName": "Prefeitura de Anápolis"
     },
     {
+      "articleId": "gnews_c18108a382345456",
+      "headline": "Rio Grande do Norte tem quase 15 mil casos notificados de dengue este ano; 4 óbitos confirmados - Blog do Ismael Medeiros",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T12:15:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWVp3QmhLSGg0eEtHRlFoOFMzalJDc0RrdEFyWHlxc2sxamRqSkZuV0kxMmRZS25GY0dIY0hDaVpXYndvT3g0QUZOSTE3eVBxTGNYa2dQaFU2Y1RBeXlCR3U2dkhxY1oxckJXX0VHSmdUR0NIU05NbHM1R3YtTEpvMUpxRW1HNUxPVm96SWc0ZGlOYWdablUyM3MzVW5nRFBqQWtBNEY3cWZxU3dWelZWbS1DM2V5MExIa29GRnRVWHF2Q1k?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Rio Grande do Norte"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Blog do Ismael Medeiros"
+    },
+    {
       "articleId": "gnews_b09cdde2fd7e5476",
       "headline": "Método Wolbachia: estudo aponta queda de 70% nas infecções por dengue - Agência Brasil",
       "headlineTranslated": "",
@@ -1718,23 +1891,23 @@
       "sourceName": "Agência Brasil"
     },
     {
-      "articleId": "gnews_2b0fdc519b604d0a",
-      "headline": "Casos prováveis de dengue aumentam pelo segundo mês seguido no Acre, aponta Painel do Ministério da Saúde - ContilNet",
+      "articleId": "gnews_5ba331df526030c6",
+      "headline": "Ministério da Saúde lança painel de risco da dengue; Pernambuco tem alta nos casos - Portal CBN Recife",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T11:50:44+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHg1c3ZodEZJR2Y1SXpzblZScjRQV0M4T19Oa2hrZnNDWG5oc0hyNGlBdVlsUk5SU2dTajlrVDFfN2J0NVpqS3U3aG5LQ2RRLWJscXNFOVg0M1hJZGdFOG9WaTBGZUVieFgta19DXzNfTWc1SF91TjZKNjJneXdlMVFKS085VU1GMGp6VkJMdTFwbm53eDlHWDRwY21ObENMY2JzRUR0TGZWTjZhSDF3?oc=5",
+      "publishedTimestamp": "2026-11-30T11:47:16+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRVoyaUdjSzRSdU9lbW9ZUnp2ektnbEVlaFlQazY2MWlQNk42YzA4bDJUUGVkVGhKbDFOQVJrWFZNeVdWWktkV2QzdTNPeF8tdHBLRF9YSjhieTlCV0RpS0dwUU11QXJna2NocUhTZzJabmZBck1DdVlJUGhCSElYYzAtMHlkNGZrMFNJcWFadzZHSTZfQThGamo3VlF3eUxyck4zcGhMQV9FUWo3eE1UR2I0c0lPUFQxSklFSVdxSW85WmNweldoQVJiTGNoT2RmSVNnTEVmSVo0b3AxSUNsLWxjRmV5dV8zcV80?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue"
       ],
       "locations": [],
       "states": [
-        "Acre"
+        "Pernambuco"
       ],
       "dataSource": "Google News",
-      "sourceName": "ContilNet"
+      "sourceName": "Portal CBN Recife"
     },
     {
       "articleId": "gnews_6d5fbb3b4270c268",
@@ -1746,8 +1919,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNU9ROGpnZGYwdEplOEItN1lQbGZkNENyRktpeXVpdVB3TkMyT0ZuRHNiWXhyVkNDR2ItWFZTZEdvYlo0YkpMQTJPMGhsSExYSWhaUXNTanpNNFhkVU9rSUdYU3ZwWkpvX0lkeVJRTjgyMklZNkZqQ2R4LUlBeFBvRUNHTnlLTFBhYkFzOU84WUJoakxWMkxLNEo3Q0FLMTdobzBfblc5ZWYtRFU2QzIzSEZyUnM5SG9rem5NS3VQMzlXLUNLSnpqc1g1T29RaXlQU3JLODBLTGpqSDl6cTUwUEtHYjVCUjlTYlpGMjhTMGlhUQ?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Avian Influenza",
-        "Influenza"
+        "Influenza",
+        "Avian Influenza"
       ],
       "locations": [],
       "states": [
@@ -1774,101 +1947,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Jornal Metropolitan"
-    },
-    {
-      "articleId": "gnews_57ed801442931337",
-      "headline": "Ministério da Saúde lança painel de risco da dengue; Pernambuco tem alta nos casos - CBN Recife",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSFcyRDhxOVI2MEUxalBaNmV6X1Vmb0dNRXVYLTB6cFpGZDRiODZONzdXb24wa2hFam9lMURnUG5RUl85WHlrblQwemhYbmFBRGVmcV9iN241azFjSnpGUVBzdXpGeHc0OGFTaTVmcHJfLTJ4TE1RanBoUkRneUQ3bUc1ZFROVFVYN2otRE10T1Y1NEVHYzBVeFZpUFhQZmNUOEFzZVlQUWpZRWR4emEyTUt5TW9RVnNiQmZCaHAwTXI1OFU?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pernambuco"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "CBN Recife"
-    },
-    {
-      "articleId": "gnews_9721784ab3d0db8b",
-      "headline": "Sespa Participa De ‘Dia D’ De Combate à Dengue Na Praça Da República, Em Belém - Portal & TV Gurupi",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T06:22:16+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEhKRThFdV9wT2NSWGxkYW8ydVlkcmRKU0hUSU1GeU02WGFwSEZzeXFodzBKbjBZOGpaeGhVbWhEYUI4Ymg2WHlPWlZTVXdCc3VaeHNvT09GRXlpLWxIYmkyZUtmU3VpN0RFVEF0TlVhMGNXT3JGVGtidUppbWVVUVU5WjQyU0RwZVJmSTA5dVVsck4zS0x5TkNtcDdLYUZxNXV1aDh3NA?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal & TV Gurupi"
-    },
-    {
-      "articleId": "gnews_62eff05e13b92c85",
-      "headline": "Acre soma 1.877 casos prováveis de dengue - Acre Agora - Acre Agora",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T05:35:36+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQODYyQzU0NG96TVVDbzlrb3U4SVdwVE93R2NWX054WHMyaGhDc1YtNGVOa2ZJeHo2eWIyMVNlR3dsTzdQdEc2YV9CTE5wZTNzRDZRcXc1RVpGYl8yWUlGTHJETHJCeEJiR2JqYUNmUmNwVnl2LVBaT3RWMlpsWDdiNEt6NFlNaXdZ0gGIAUFVX3lxTFA4NjJDNTQ0b3pNVUNvOWtvdThJV3BUT3dHY1ZfTnhYczJoaENzVi00ZU5rZkl4ejZ5YjIxU2VHd2xPN1B0RzZhX0JMTnBlM3NENlFxdzVFWkZiXzJZSUZMckRMckJ4QmJHYmphQ2ZSY3BWeXYtUFpPdFYyWmxYN2I0S3o0WU1pd1k?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Acre"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Acre Agora"
-    },
-    {
-      "articleId": "gnews_40fc21f937757b29",
-      "headline": "Pedro Quintas é campeão do Pro Tour STU Salvador 2026 - Surto Olímpico",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T02:16:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSF9LS21IUkRmREplekZqWWRKNjcySkdlTkF5VmFpaFdnaTJEMFJCY0tNZXFWalFHdDRTeXA1MF9QQkJ5WTFsYndMQTFxNXQ3U3pEYjY2d3JFQWE1X2I2TDhhQWNxTUxyT2tXdkRrRy04WEZtVFNIVjFmcTA2dTZJOW5mWlh3NmdFWUNha0VBV0tZcGc?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Bahia"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Surto Olímpico"
-    },
-    {
-      "articleId": "gnews_d25f9a9604486e58",
-      "headline": "Donnians Oliveira fica com o título do Internacional de El Salvador de Badminton - Surto Olímpico",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-30T01:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdDdlNjRGV29ha0hQM21zdFdFTWZjd3V4QkQ0cVFOTThXcFdtUjVpUEdTSkZjN0t2ZmhVcl9DMm1kamhiWFZ2eVE2Qm9vTmJCbl9LcFpQTjBCN0lBMDRmbWNNLWozeDBaZ2htd1AtR29EWXJTcGphd3lOUG93VUlfd3o4dFBzdFVwbHdKTHZVSVhFS0tIUjRwRnplRGRySGNOUVNsVTZjV0JkRHpIMFo4OEY0bjg2RFk?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Bahia"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Surto Olímpico"
     }
   ]
 }
