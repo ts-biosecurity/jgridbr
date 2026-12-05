@@ -1,40 +1,80 @@
 {
-  "generated_at": "2026-12-05T00:27:00.643604+00:00",
+  "generated_at": "2026-12-05T08:10:46.033744+00:00",
   "date_range": {
-    "start": "2026-12-03T00:27:00.643604+00:00",
-    "end": "2026-12-05T00:27:00.643604+00:00"
+    "start": "2026-12-03T08:10:46.033744+00:00",
+    "end": "2026-12-05T08:10:46.033744+00:00"
   },
   "total_articles": 64,
   "state_summary": {
-    "Pará": 10,
+    "Amazonas": 8,
+    "São Paulo": 1,
+    "Pará": 7,
     "Brasil (estado não identificado)": 28,
     "Rondônia": 1,
-    "Amazonas": 5,
-    "Goiás": 4,
+    "Goiás": 6,
     "Distrito Federal": 1,
     "Paraná": 1,
     "Paraíba": 2,
     "Santa Catarina": 2,
     "Espírito Santo": 2,
     "Ceará": 1,
-    "Mato Grosso do Sul": 4,
-    "Mato Grosso": 3,
+    "Mato Grosso do Sul": 2,
+    "Mato Grosso": 2,
     "Bahia": 1,
-    "Pernambuco": 6,
-    "Sergipe": 4
+    "Pernambuco": 5,
+    "Sergipe": 3
   },
   "disease_summary": {
-    "Dengue": 31,
-    "Leptospirosis": 10,
-    "Measles": 13,
-    "Doença infecciosa (não especificada)": 7,
-    "Meningitis": 3,
-    "Chikungunya": 3,
-    "Avian Influenza": 1,
-    "Influenza": 1,
+    "Measles": 16,
+    "Dengue": 27,
+    "Leptospirosis": 12,
+    "Avian Influenza": 3,
+    "Influenza": 3,
+    "Meningitis": 2,
+    "Doença infecciosa (não especificada)": 6,
+    "Chikungunya": 1,
     "COVID-19": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_f5a937ee8fc00ec1",
+      "headline": "Surto de sarampo na tríplice fronteira deixa Amazonas em alerta; veja sintomas e quem deve se vacinar - Portal Você Online",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-05T04:21:23+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3VCVE10SnBwOVBNeEpWcUJKTTdsRXZIaGlZZTJGRm92d2JoTFNVd3NEWW9pMndZdHBFMEtEaDNrYVJScFJqdWhERFZIa1F0dnNITDNJZG5tTTJBb0hURGRFeFpXRVZDaTdzQ2dhTk5CdHEzNzhkY2pycWtkcHphZTFqMWNuN0stdnNHa3NmVF9UTVVBZEI1NkNRRVdHWlJEV3FZMlk2V1VaTVMwNU9jUi16VktVSHdwaDExcTNmZXNjdw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal Você Online"
+    },
+    {
+      "articleId": "gnews_aee14007aecb8dfa",
+      "headline": "Estratégias de prevenção do sarampo são apresentadas em encontro sobre imunização infantil em Manaus - Portal do Marcos Santos",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-04T23:54:33+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYTRMUy0zXzFoRDVFbXJiQk1BVjZUWTBJUGs0ZkRieEtmalhCQVRNbEdHY0owQUdyVDdZSFZkV3NqY1NDMGxKWTZCd2tzdjBJQ3VDYjJBWHJIZk9LZTN2bmtLeUsxbENUQmhDaFdrX01QY2FTYkh1SkFNMERBSjNZU0dQVV9IZUdUcEtLWkppTWJUSkNpLTFud0VVTkE3RWRnbmRsdDlMV3kxNkZqNlFMdVY5SDZqUjVsTzJGSUVWMl8yeVQ5TUl0VDZMLS11UHh3MlU5WGhBc1BTejUxZzN0WXhPSmI?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "São Paulo",
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal do Marcos Santos"
+    },
     {
       "articleId": "gnews_7813e9806a384650",
       "headline": "UFRGS desenvolve aplicativo que usa inteligência artificial para detectar mosquito da dengue pelo barulho das asas - Terra",
@@ -72,44 +112,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "tmc.com.br"
-    },
-    {
-      "articleId": "gnews_a0022de5deb44e13",
-      "headline": "Rondônia realiza simulação de resposta rápida contra casos suspeitos de sarampo em Porto Velho - REDE BRASIL DE TELEVISÃO",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-04T21:17:21+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYXhiQXlGd2VocF90UlZEQlJpQm1VVEVCRjdzcFVnWHMxUG9NczBjX2tFd29nLVkyUVJfcWV5QWtjQk5mSlFIT2VrWGFHUUVGWTg1Qk9FVXI2VEx2RzlnSEp4UE9BajBsNG04NDFIcmN4WldYNzBsemlZbGZLRlgzUXA5aXFpOWJ4b3JZcDZoLV9aSE52cW9ka01WcGR5OHFia29wTlNnNlFrZkJRcGZZT1lqRXQ4ejZEMlBKRGVVQmN1ZXJER1Bz?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Rondônia"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "REDE BRASIL DE TELEVISÃO"
-    },
-    {
-      "articleId": "gnews_9fce86f61fc3184c",
-      "headline": "FVS-RCP apresenta estratégias de prevenção do sarampo em encontro sobre imunização infantil - REDE BRASIL DE TELEVISÃO",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-04T21:17:15+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZzVjSlJSc3c1WDJDX3QySEt0NHJJbmdGUjlOUUVwWG5YNmlvaUh2aWR4eEhmZk5YaUUxOVRNbnJndDV1WnI4UXV1TDdNUE1ZREpXXzBIYlZJbVVya3k3Ry1zckU5dG56SnJnZmk5TnlyS0c5RzMwSHlEZ2pyOGlPd1BPT19UUURPaHRvOXFSTmlwQnJwQ2ZGQ25xLWhQZHRfb25EVHFnVi14ZHBXa1NjZ240MU5GbGU3S1N1S3ZVd2dOREk?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "REDE BRASIL DE TELEVISÃO"
     },
     {
       "articleId": "gnews_43b6624393a6a1ce",
@@ -150,13 +152,90 @@
       "sourceName": "D24AM"
     },
     {
-      "articleId": "gnews_07e5c10b21b116f0",
+      "articleId": "gnews_dafe3d0397befe1e",
+      "headline": "Autoridades confirmam foco de Gripe Aviária em Trancoso - oRegiões",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-04T19:20:50+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE80dmdqdzE1VmxYMlRrYXk5NmJ0VUI0blo4TUFrMlhveUN6Zmp0SkluNmxsYUZhV0c5WDVURHNzSC1sWEhUQldIM251bWtleDdibWFwYUNzdlZXZkprUWpiSzdlMDJFb2pmbHM4S3NqR3RMUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Avian Influenza",
+        "Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "oRegiões"
+    },
+    {
+      "articleId": "gnews_aa94d4961945c594",
+      "headline": "Mais de 20 participantes de corrida de obstáculos passam mal após contato com lama e água em Atibaia; caso de leptospirose é investigado - Caderno de Notícias",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-04T19:10:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNa1ZScEpPZWpkeEZENjlqbzBmVUw4RzVtSDdUS2JxTUYza1BLeEQ2dW1PLWMyNEY1cGVmbXU3UVNMSGRjYjZwSW00LUJDQ1NibzVhMWF6eWJHOU9jU3c5VWNUREgtX1FMYXBZWHFOLWFPYVIwOUdyVXNqcVR2M1VoZ2kzdVFTQ0Q5em5YMjVIVUg3d1dvbjc1TUYwSHlJNXVRM3QyUDl6SlE5UWowNFBkN1ZPSlpUNGN3clpRRzBJNWQyNms1OUpiZU50Zk9LdUFqMU1pNW4zeExLTHUyWkFOcXZGS1dWcVAyTDZadmFmT1M1eFpCMzJVRlNxX2w1VmFlVDF3WG5iVDhXdw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Leptospirosis"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Caderno de Notícias"
+    },
+    {
+      "articleId": "gnews_fde4e37006054430",
+      "headline": "Rondônia realiza simulação de resposta rápida contra casos suspeitos de sarampo em Porto Velho - ro.gov.br",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-04T18:52:05+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSk5wRDJVTTFuMS1tVXlYMXNNSG52a2l2VTh2bWlmUHpucThRNGtTbURwSzBRV3dXc3E2N2tickZHWmFQZ1BqSFVIMHg3OVVrX29fOGQ4Q3FxMms3YXRrb1Q0QjZpc3doUXBHYzVqY25DRnV0QnhXaDJHdDVPWWMtMnYtc25OVFRUR2wyMy1CYURxZDJ1aGNxdU9CS1VXbzV5Ym5sWlZ4cFdmd1RaQkJvcTZndVJsWjNtUk5FS1hVcw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Rondônia"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ro.gov.br"
+    },
+    {
+      "articleId": "gnews_c6e82a1a31905b88",
+      "headline": "Lama, cheiro de esgoto e febre: o que se sabe sobre a corrida de Atibaia com suspeita de leptospirose - Enquanto isso em Goias",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-04T18:43:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVnpSYmkwRXFPc3V6MUpaSkIzUkc5Z3ZfbENBZG9SalZid2RHMGRvMUpJRUlwU1VwREFRWFhjSTRzSTBneWIxS2lzaFBpaEk3Yl9hVU9IZEx4YXpsRXdrRTYwOEVPOHNORk5IaDhIRWZVdmlKUGZrTF9ZTUQtdFNXU0FBTlBza2J4YV9hRVdlLUxWbDBhZ1NrY0N0SEdma3RPbEYtaHJxR3JZMFIyQk1PR09iOTJISllrU0tBVmlMVGQxX3pnZTJiM1d2Rm5hbU9raHZDYlktNGl3R1FFY0pleW5ibi1NRDVrTE1VV3dHRXc2RkMzNHNpZExLMi1rN3ZXdEE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Leptospirosis"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Enquanto isso em Goias"
+    },
+    {
+      "articleId": "gnews_f7f6838a0e7dbeb3",
       "headline": "Casos de Sarampo no Amazonas: 31 casos foram confirmados na tríplice fronteira - G1",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
       "publishedTimestamp": "2026-12-04T18:30:49+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOWtZSWJuc2sweWFKNkstalpfdlhBQTlmZDhqLXUxQk5OVzZxbTZkVzc4TXo2S1RrdUVIZmpoZ040RGV4OF8yRFBhTTFYc19BV1Z4VTVzR2JjaXR2UmFNdlRkWDZqalg3cVpSVjhwdHBQcFpSRFp2OEZEbXY0SkZzcjFiZUNRcHhvTWVuN1FNVDl0U1ZKZlhhLVpXazFlcVlXVzZXVGRKX3ZnTGd4S3JOZE9EcnphQzNfZlMwQlQ2RWtTaUk4WkJDNXkySV9vVlRCOVRmMWxZVkxobldVbTBoZTdMcUpMUdIB9AFBVV95cUxQbGk3ZDB5RkNhMFgtMUZPU2pQakl6RXMxN0ZZREZKQlk2WDBic1BOUkpPZnh2dWJVZDE0ajlUb3JOY1hhVW9GSmZyWEZ3czNfeWw4OExnVDFMYVNTbWFVMG8yV3BXRm1wWDZhNjdCU0FRbld0bG1rRlYxc0g2Sk1VRTJtNUZjRV9YS2QwNFUtV1lRQnpXWTdxeGt3bEFXQXY3MjdSdHd4c1pwNVkzdDdCWmJRMEY5dm9aV2FXTzVUMmt6UTNoaHVFSnNaQnNiVVA1Z1Fmdy1TZmZPMXdTMVdHeTRsM24yREVPVlBaUFJwU3ZMRHRI?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbGk3ZDB5RkNhMFgtMUZPU2pQakl6RXMxN0ZZREZKQlk2WDBic1BOUkpPZnh2dWJVZDE0ajlUb3JOY1hhVW9GSmZyWEZ3czNfeWw4OExnVDFMYVNTbWFVMG8yV3BXRm1wWDZhNjdCU0FRbld0bG1rRlYxc0g2Sk1VRTJtNUZjRV9YS2QwNFUtV1lRQnpXWTdxeGt3bEFXQXY3MjdSdHd4c1pwNVkzdDdCWmJRMEY5dm9aV2FXTzVUMmt6UTNoaHVFSnNaQnNiVVA1Z1Fmdy1TZmZPMXdTMVdHeTRsM24yREVPVlBaUFJwU3ZMRHRI0gH0AUFVX3lxTFBsaTdkMHlGQ2EwWC0xRk9TalBqSXpFczE3RllERkpCWTZYMGJzUE5SSk9meHZ1YlVkMTRqOVRvck5jWGFVb0ZKZnJYRndzM195bDg4TGdUMUxhU1NtYVUwbzJXcFdGbXBYNmE2N0JTQVFuV3RsbWtGVjFzSDZKTVVFMm01RmNFX1hLZDA0VS1XWVFCeldZN3F4a3dsQVdBdjcyN1J0d3hzWnA1WTN0N0JaYlEwRjl2b1pXYVdPNVQya3pRM2hodUVKc1pCc2JVUDVnUWZ3LVNmZk8xd1MxV0d5NGwzbjJERU9WUFpQUnBTdkxEdEg?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Measles"
@@ -188,25 +267,6 @@
       "sourceName": "Portal de Notícias Goiás"
     },
     {
-      "articleId": "gnews_7f1809e76c2b7aac",
-      "headline": "43% dos locais de surto não apresentam novos casos há mais de 10 dias - Facebook",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-04T17:45:31+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOS10VlRZNE43UUJGeEFYSEYwcFVrWENkZFVMNWZjd1NiaDE3SmZlQVFFOVNMeXhOWDNRUmVldzduOTFsaFFtVzZwWGhvUk1Ga25SUnF1TUliWjc3TElDc0FOcEJtT3E1UWp4eGJSSkZ0cDBCYW42UkdWR0U2bzFXdFpLWS13VHB5UFJWSnZ2SWFOeGtMc0psRlg5ZXltVDNSa3FyMlU4QmFDZk5zZm02YWhhVmNUbmE0UktKcnFURS01Y0RtNGpDREx5VDU1NjU5WHc?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Facebook"
-    },
-    {
       "articleId": "gnews_0eb576de1a5723f2",
       "headline": "Pinhalzinho apresenta projeto de prevenção à dengue em mostra estadual - Rádio Centro Oeste",
       "headlineTranslated": "",
@@ -224,6 +284,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Rádio Centro Oeste"
+    },
+    {
+      "articleId": "gnews_acd45c4c4a60dfd5",
+      "headline": "FVS-RCP apresenta estratégias de prevenção do sarampo em encontro sobre imunização infantil - Rio Verde News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-04T16:47:11+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWnBpU2hJdFhFZUMxakVIQ2lPSEkzQklvVHJRT3A1SnF0a25OMU5QRGZoN2lxWUlmTl95WGtFS3QzaUxBajRqcFpteGtYa1NYMTkxTXhBTDRSdFlxeTVMd1ZNYWh1Q1cyQ3MxbV9GRnQzYzFYeGZrLWxybF9VN2lsNW9MUzIydTFtNllIRGRCTDM0RWM2NzVWYl9admZGb2dsdURGSnlpeEpCNUNvNUl3VHItREpXT182R2lXQjFtRWlGbkEtRnBRTEp1eTVHUWc?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Rio Verde News"
     },
     {
       "articleId": "gnews_81a7bdd7c0a9cab1",
@@ -363,6 +442,25 @@
       "sourceName": "Parlamento PB"
     },
     {
+      "articleId": "gnews_e68a0f2b6586b9de",
+      "headline": "Goiânia intensifica vistorias contra a dengue - O Hoje",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-04T12:00:40+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOU1GbkphYkhsbjJ0Z1pyWnlQaWFlLTRZd29SZFlMQVlJX3U5ZUlxYW1xdmVMR3NJc0hTbkVreUtfZUtmcmNRLTVrazBBYkJCb1VIVjZHNjZPVEMyUTVXZHM4UDZuQWJiOW0yRGh3cEVhM2tSQ1F6M3hoNTNwX3VoTg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "O Hoje"
+    },
+    {
       "articleId": "gnews_a700b345769d1aa8",
       "headline": "Vídeo: Mutirão contra dengue em Chapecó | Vídeos - Bom Dia Santa Catarina - G1",
       "headlineTranslated": "",
@@ -380,6 +478,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "G1"
+    },
+    {
+      "articleId": "gnews_08734920c3be7edb",
+      "headline": "Sarampo avança na fronteira do Amazonas e 90% dos infectados não tinham tomado vacina - ac24horas",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-04T11:48:24+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWVJqaF9TUENNRldpS2dpZlZ4NGR3WUVCeFhDRU5vdHZDSXRaSTNBb25mTzQ0UlhXM0hTLWJ6UUtrdGQ4clpuX0JEdTRibFNhVTh2eGdCcUVkQ2ltanUyYWZPRHpncDYzZ0xITzdETXpvWEdHOFhYZDh4eldaNjdrdkFCcWpGdEJwa2h6dUoxYjZHcE81Q3ExS3JTcHljTGtKLVdQMV8xemtfZ2hqQVNCd01YMG5pd0ZTV1E?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ac24horas"
     },
     {
       "articleId": "gnews_a3639a24700e15c9",
@@ -496,25 +613,6 @@
       "sourceName": "UN News"
     },
     {
-      "articleId": "gnews_fa03175b64830a46",
-      "headline": "Cheiro de esgoto, lama e atletas com febre: os pontos ainda sob investigação após corrida em Atibaia - G1",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-04T03:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUzdxb3VTX0JvNWV1SkhDenlVWXRfMFJLYk14ZTNmaF9LZ2ktTGV4U195ZFBIbHFSN3BKNk9RNUZveHJPcHhIZURJSnRZSnBPSmVET2poQkpzQXZ2aDFlb3QwTUZJeEVQdFFtczFjbVRoaTJoek9PbEJHWnlGSmxEVkZTNktVQzFRc3F4dDJLMC1YenhSREpZSVBZcGtqSXVFczlSZVp2djRYeUhGU3pUTlhncnA1UHRVR3NQT21lQllISDE2blNMYlllMk93RlN0VGZZSmljUGQwRFg3akJWMlg2dnJueXhnQXprQ0lpRkVrSWFrQnc4VDFMbV9yT0XSAY4CQVVfeXFMUGVMSkNPd21SUDRRRkpWUDJQVXhhaFRmRkxvUmtMbWVZaEJaS3FTaE9ONUh1M0JmaFZyeHBubnZzZFJIbFM5S3BQMWY0QlNYVVBpMDdBLWxoTExvaUFGc1I3aGVaUDJmLVpQX2dmb0hodi11WVliT3oxUk9kVEN1bEg5cUF1STFBUEItTHBGbVQ0U1JJTHR6RmRkdWRRSHRrM0JSc0U5LUk1UGE4eHREbzM1YVpLTXFVODdPdnlLakF4bThFX05Xb0RPU1ZHcjNESEVvbzJxeFRzTjljcFNxcUwzY0R5V2NoQ3dxdjFKVmxYazBkZjNuOVk0T1VCSDlRdzlyWHRoMUVpR3Qwc3hn?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "G1"
-    },
-    {
       "articleId": "gnews_70e7153a84212989",
       "headline": "Com cerimônia dividida em 2 partes, Prêmio Esporte Ceará será entregue no CFO na próxima sexta; saiba mais - Surto Olímpico",
       "headlineTranslated": "",
@@ -534,6 +632,25 @@
       "sourceName": "Surto Olímpico"
     },
     {
+      "articleId": "gnews_3ee2a29788081af4",
+      "headline": "Surto de sarna humana atinge 59 cidades de MG e preocupa escolas - Band",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-03T22:48:49+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQellCQ0NWa25fLUpFM095eTNGOGZ6RUl5ZFlSZkhMUGpXc202b1Fld1pjQ1Uxa2Vpel84bXVfal9YeXBxbmphNWMwWTI2V2pkYVNyLU91azBPVnFDLU9udjdVU2tNTmVXYzJ0bmEyek5YaUZVQXZQLThHYXJrTUZNNWttY2xRTnpJRVJXQW5uQzNYRFBCU3llYTVENmJtNDhWa3c?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Band"
+    },
+    {
       "articleId": "gnews_f396b14d4b50a191",
       "headline": "Famílias devem regularizar vacinação em até 60 dias quando matrícula não tiver comprovante em Manaus - Informe Manaus",
       "headlineTranslated": "",
@@ -551,6 +668,26 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Informe Manaus"
+    },
+    {
+      "articleId": "gnews_87cf28fd239e0cce",
+      "headline": "Iagro intensifica ações de conscientização sobre gripe aviária e coloca 0800 à disposição da população - Diário MS News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-03T21:18:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLUFud1pIXzFOYUx0d21HTTRwY1U1Z1JBSzZRT3JwR3dReFpXOElTcE5kSFVOekdsd0I5Z01Xb2FBeXdKOVM1aktPcTFUTlhndmhkOHJ3a0psUG9NOTZ4bTlGSlNpZjlOeXNSVWczb2Z5WXA2NUdYYzlPX2E1MWdLUVRHNGVhYW1EYjdvZ0xXdElSNko5SEtzRko3LVFMdnJsSXpfLU52cTBHc3RIa2xpc3JaXzhCQXg3LTVkYWR5aTNvTjBHT0M5MWV5Q0ZUMU92blhkVUNXZw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Avian Influenza",
+        "Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Diário MS News"
     },
     {
       "articleId": "gnews_1f18390c1a6f0ae2",
@@ -590,25 +727,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Capital News"
-    },
-    {
-      "articleId": "gnews_cfc13dd2fcdcacf7",
-      "headline": "Sorocaba confirma primeira morte por dengue em 2026; vítima era criança - PORQUE - O Jornalismo que faltava - portalporque.com.br",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-03T20:11:05+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU3JfdlczN1ZzRElmUkZPWDNBU0w3OUFOQjhkaEEzUHZYVmRtanZ4OFJleU9NTUVLZUQwSURnYTVYXzVBZDg3NGdwZjRnOVpaZGkxUUZSYlRZNENUczlRS01iS1dqZUVZekczeU9zN0d1V3lvSHpNRzRlZ3lGUXI1UHRDSVlCblZLLXhScENOUV9EcmVvQlo4QzJmNDRrWG41ZFFKbV9IRTZ0cGwzUHRCb1NLVGs5Q3VCa1Zr?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "portalporque.com.br"
     },
     {
       "articleId": "gnews_6bc946586920f504",
@@ -663,8 +781,8 @@
       ],
       "locations": [],
       "states": [
-        "Bahia",
-        "Pará"
+        "Pará",
+        "Bahia"
       ],
       "dataSource": "Google News",
       "sourceName": "Bahia Notícias"
@@ -804,6 +922,26 @@
       "sourceName": "CNN Brasil"
     },
     {
+      "articleId": "gnews_e54cc344aca98d59",
+      "headline": "Gripe Aviária de Alta Patogenicidade (GAAP) – Concelho de Tomar - Agroportal",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-03T15:01:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTVNOeVlud1d6RXFfdzZ5dWpXTmtrZWZOWEdSVzlNNTR6TjlyakFNVkQyTTBULUUzb1RCLW5SRTVDd3dURG1YelpmRVNpYXVlUnp2ZEd5N24zNy1XWUx3UktMb2VxckNwdkVWNEtUSzJwVW9COG8tZk1rNGVLQm9tdnpFOFFlQUNibDVLbXFFQQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Avian Influenza",
+        "Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Agroportal"
+    },
+    {
       "articleId": "gnews_96f2ef5f01276811",
       "headline": "Brasil mantém eliminação da circulação endêmica do sarampo - O Alto Uruguai",
       "headlineTranslated": "",
@@ -840,26 +978,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Deccan Herald"
-    },
-    {
-      "articleId": "gnews_4bb544550834454f",
-      "headline": "Espanha reforça restrições ao setor avícola para evitar gripe aviária - CNN Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-03T14:31:29+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaZ014T3FKQ00ybVRhQkZXaHpuTUV3aU03YjRPUXJwSm5BRkRBbXdaMGNId0Y4NXJ3enNBc0JydlEyMXViZ3lQM1dpdDZzUjh4N0xBQmYxWjhHdk9QbzlKR1BXZ3hTUWJpVEx1S2NRb0REUQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Avian Influenza",
-        "Influenza"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "CNN Brasil"
     },
     {
       "articleId": "gnews_e9d2082adaa9650f",
@@ -911,8 +1029,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMUJuNlBFZXhZOTZLOVRIdDMzdVVCNmdDelhmUkNiRjZQWjFlbldPYVFfM0V1TnJib2Q2ajZMVjd0OHVaZmRMVjNBZUs0SUxyTU00WWt0LVBJcS1UZjlxZUVhYlZfaWdGWHJYV3Via2xVdjFjTE9QQ1g5bGhYc1lLeGtlblNIRjNaWWFYUF9QUktRQXpQT2hFYWcwbXBDdlhFeElsQmE0a1I3MkJJV3hLQUZablVNTWctZEE5YkVFSnV5S2Q4QjRsUWhvWjVteDRlMUdZQWs2dHBFTFA3aHFZWkFmZHdUcUZWanJCektiU3ZlNTdQTmJNbUpxUmNyVVlyNW5sX2N6ZFY?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "COVID-19",
-        "Dengue"
+        "Dengue",
+        "COVID-19"
       ],
       "locations": [],
       "states": [
@@ -1149,124 +1267,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Prefeitura de Aracaju"
-    },
-    {
-      "articleId": "gnews_f935564236185ad5",
-      "headline": "India, Indonesia, Brazil accounted for 80% of healthy life years lost to dengue globally in 2023: Study - ET HealthWorld",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-03T05:37:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQmFFMGVISE1mUEJkWlVQaHFPck9PclF5VEpYM2xqZFlXTjFKMmZlR0drRjdVMXZmUTFNVnpUczFRVlBpYU5QeUFseXZCWkxPOHZ6bU9Bd0lweGdtZWxlczViRnNWdGNmSDhBWGtnV29wR1FSZHppUnlfRl84R1djcEt5SlZ1cjJ3MkY2T1BWWFdMamFNbWlsU0YtZTVHd2d4R0I3TXI4NTcxMTRDYkRxX196ajdKZEFEUkF6cWNrNzVqcVVIN2lzTGN5QVdiT0d5bF8zdjdPYWFfZExMWkJjVGlBeXFRWmpDak9kUDZIV2FNTXBDUHA0ckRlMNIBgAJBVV95cUxOaVFiTWJXc0Q2ZHBHaDZSaHhnZHZnajVvajdnSXV3T1FHMjR4a3o3dW1jTFhjMjJSZEZEMFlqQ0VLSWlLUGtnQjliZlFtMnU1VDdPeHdfb25WTUF1WER1YjVpcWZybWdEOENMSmZfTlVwZkJ3RTBhM0pGc2FuRDREY1ZYOXkycUI2RjFYTlRIcFZOLVpITHdHMUpnSG5pUFowMTBaSW9jU0h2dHNOUFlXcFBsVi1MOUhlTUxOZEl6MjJ4X0I4c3MyUDlNeGI0NGdqcjJVRlBkRzBGQWpWLTNRWTFpa3B3dS1iczEyNXdHZkZNbTBCZ3JsZjRrQ1E1QnJO?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "ET HealthWorld"
-    },
-    {
-      "articleId": "gnews_9643176cd278e2a2",
-      "headline": "Prefeito Edvaldo institui Centro de Operações Emergenciais para o enfrentamento à dengue em Aracaju - Prefeitura de Aracaju",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-03T05:27:40+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU1VyUzdZQzRzOGtDa3lVVkVQN3RZMmhacEJHYTdWTmNKcWwxal9VdElqVlV6aHZLYUpJdnRZRlNfMmxSMF9mT3RFUlBHUlE4MGVBNDk0aE5ZRFZmd2psSVZpNDFxWVA4OTlTVDF5Qkd3V1NWNDRwU0RVZW5MaUlCNDBsTURIN3dkaWNOOUktZWNhaFRsOUVHVDdCMnpRWmxhejRsSExkSFl3d1VPVFBnV2xjRThVV05OU1RvVUFWZ1pHYzltLVIza01lVm4xZnlPb0RpMUpnQ0xicUpDS1E?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará",
-        "Sergipe"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Prefeitura de Aracaju"
-    },
-    {
-      "articleId": "gnews_a6f5d77427d4075a",
-      "headline": "Vacina contra meningite: o que mudou e quem deve tomar? - FSA - Centro Universitário Fundação Santo André",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-03T03:02:39+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuMXlSR3c5N0FUeWl5MldkNXIzb2JzZkF6SHhxUWZsVHR5cnZXYm9zeTZONGZRWEZZY3lsQVBOeDFHNzBVQ0tPbmJXc044TkxWYjI4QzB0dDMyUE5N?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Meningitis"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "FSA - Centro Universitário Fundação Santo André"
-    },
-    {
-      "articleId": "gnews_6ceab38059364b85",
-      "headline": "Com 33 mortes por chikungunya e chuvas, MS reativa centro de emergência - Campo Grande News",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-03T01:36:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeVUtMy12ZlVQeURZSzlpX2Q4aDlGMW1kd1ExRkpyeUlndmNjdVdBcjJGU1I1LW5Nb3Q0ZHVFdDVhYjNoSG1aMExGd0lhbkQyaGp6eVluRi1ld0FFcmVqLTJmSVdRaW1uZ3RHX1FQT0M1dFB6ai0wRjRVTGs1RGk1LWFodXBsRTZLa3JQSHZoMWJCUVNUcHNuR3lnMmxFM2wxaktHM1dVaWxfTDRrZy1IT2duWGVwUS04WVpwVVczNTY?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Chikungunya"
-      ],
-      "locations": [],
-      "states": [
-        "Mato Grosso do Sul"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Campo Grande News"
-    },
-    {
-      "articleId": "gnews_c49af92e2bf9e12a",
-      "headline": "Jornal Midiamax. . A circulação de dengue e chikungunya, os surtos de escabiose (sarna humana) e os eventos climáticos extremos que já colocaram 18 municípios em situação de emergência ou calamidade propiciaram a reativação do COE (Centro de Operações de Emergência em Saúde Pública) em Mato Grosso do Sul na última terça-feira (1°).\n\nO centro reúne áreas técnicas da SES e órgãos parceiros para monitorar e coordenar ações de prevenção e resposta no estado, principalmente em meio à intensificação do El Niño.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #noticias #matogrossodosul #ms - Facebook",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-03T00:49:36+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbDdMeW5VbFRQODFDX3RiVWRDYWI4ZmRIejJwR3k5RDNMblh0UWlQcFoteXN0YmgxSllyRFI1RlE2RFk4dkZoWjEybVo5MHdlYTNPN3NEaFRscWl1VEU1Sl9NdnF5emZOa3g4ZjJVSWpmWTdLTHVtMWR5MTNuZDVxeUUyMnhpYjBFUHFWX1AzRmExZlYtQlZtQmJwcnFVY2hTcDB4QlRORS16c3A2UTdCWXFNQ2tOZzUzb2owdXRjeW1rV0tYTmhHd2tNRm9QenZJTEZYRGFjVGpGTi1icVBKTzJJMA?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue",
-        "Chikungunya"
-      ],
-      "locations": [],
-      "states": [
-        "Mato Grosso do Sul",
-        "Pará",
-        "Mato Grosso"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Facebook"
-    },
-    {
-      "articleId": "gnews_4eccbfe70c849605",
-      "headline": "Dengue cresce 28,9% em Pernambuco e já soma 14 mil casos confirmados em 2026 - Diario de Pernambuco",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-03T00:28:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeVRxY3VsZV9LVWNQU2dZSENUc2ZwN3Z3OWZDUjg2RF9RdVdkME9nY2FjZDVvZGhWV1JaQ3NTaUxUSHk3UzUzQXU1aHItZGZRZTFWTTZqX21zSExqNERZaUM0OV9QeVhLVGtmckE2dTdkNWZKeXZpdThMR1luVXU3LUtVdEt5NlJaQmp6WFNBTDRQZjdfQ21HVTB2bGNLTjR6bGhfS0ZpRWszdzVzVE1RRVdDT20xa0hzYy1Xc0VaTlozSkdBVW45MjEtTW1vRWhQbUZ2U2lObTB5TGNfb0E?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pernambuco"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Diario de Pernambuco"
     }
   ]
 }
