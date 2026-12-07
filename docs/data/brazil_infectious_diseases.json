@@ -1,29 +1,28 @@
 {
-  "generated_at": "2026-12-07T00:28:12.232951+00:00",
+  "generated_at": "2026-12-07T08:12:42.547442+00:00",
   "date_range": {
-    "start": "2026-12-05T00:28:12.232951+00:00",
-    "end": "2026-12-07T00:28:12.232951+00:00"
+    "start": "2026-12-05T08:12:42.547442+00:00",
+    "end": "2026-12-07T08:12:42.547442+00:00"
   },
-  "total_articles": 28,
+  "total_articles": 25,
   "state_summary": {
     "Brasil (estado não identificado)": 11,
     "Goiás": 5,
     "Distrito Federal": 1,
-    "Mato Grosso do Sul": 4,
-    "Mato Grosso": 3,
-    "Pará": 6,
+    "Mato Grosso": 2,
+    "Mato Grosso do Sul": 3,
     "Rio Grande do Sul": 1,
+    "Pará": 4,
     "Santa Catarina": 1,
-    "Tocantins": 1,
+    "Amazonas": 1,
     "Maranhão": 1,
-    "Bahia": 1,
-    "Paraíba": 1,
-    "Amazonas": 1
+    "Bahia": 1
   },
   "disease_summary": {
-    "Dengue": 19,
-    "Doença infecciosa (não especificada)": 3,
-    "Chikungunya": 1,
+    "Chikungunya": 2,
+    "Dengue": 18,
+    "Zika": 1,
+    "Doença infecciosa (não especificada)": 1,
     "Measles": 2,
     "Ebola": 1,
     "Yellow Fever": 1,
@@ -32,6 +31,27 @@
     "Meningitis": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_3166a835e5bd8c72",
+      "headline": "Pesquisadores criam sensor 3D que diferencia dengue, zika e chikungunya - Metrópoles",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-07T05:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR1Q5TERELWVpSklHT2lSYk04VnBvd2VXa2ZjTVJmM3dmeDBZVWtRNV9KalRXejdSLWxCcS0tVElLYVFONXlXRVJyVGhzeFBTSEpiMk1vaGZMNi03dElIdk9tV2U2cDkyR0lQTko4RUxsZE1hZWNRYzR1dlQzZ2QxR09QSV9TazVPd2lLajdaVXhqNmVrLXM0SjN2cUF3cDQwM1Z1RlFR?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Chikungunya",
+        "Dengue",
+        "Zika"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Metrópoles"
+    },
     {
       "articleId": "gnews_6dabaf760d28c955",
       "headline": "Iguanas têm proteínas que podem ajudar no combate à dengue; cientistas descobriram que réptil tem resistência ao vírus - CNN Brasil",
@@ -71,6 +91,25 @@
       "sourceName": "Surto Olímpico"
     },
     {
+      "articleId": "gnews_664c0fc5fbf9a18c",
+      "headline": "Aparecida e Goiânia realizam força-tarefa contra a dengue em bairros da divisa entre os municípios - Notícia Toda Hora",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-06T19:10:13+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYnNoMDFEazJXVzNQQXdqNG1xcUthZFBuaHJfWldDS19SUjl4SjVaVExSOVlXTlBWdDV2bXhralhNUkhlekQ5aVR4VFJGblR1ZFRjbU1FYkxPT0tfck5KQVAzSF9EaXpvWEo0SWlwQzg1ZUdYYUpHVGl0MXZUMzZjMkdQeGpvMWdKNjlDQ1JBbnp1WVQycWxUeWZhWlN2R2ItYTNKcnd5OHpsQ2E5VDVFSFoyOWk3NFpqZHZPdXM0XzBZVVMtQ1plX1Z3?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Notícia Toda Hora"
+    },
+    {
       "articleId": "gnews_5cd5bf7bf92c8715",
       "headline": "Prefeituras de Aparecida e de Goiânia realizam ação conjunta contra a dengue no Jardim das Esmeraldas e na Vila Brasília - Prefeitura de Aparecida de Goiânia",
       "headlineTranslated": "",
@@ -89,45 +128,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Prefeitura de Aparecida de Goiânia"
-    },
-    {
-      "articleId": "gnews_664c0fc5fbf9a18c",
-      "headline": "Aparecida e Goiânia realizam força-tarefa contra a dengue em bairros da divisa entre os municípios - Notícia Toda Hora",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-06T18:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYnNoMDFEazJXVzNQQXdqNG1xcUthZFBuaHJfWldDS19SUjl4SjVaVExSOVlXTlBWdDV2bXhralhNUkhlekQ5aVR4VFJGblR1ZFRjbU1FYkxPT0tfck5KQVAzSF9EaXpvWEo0SWlwQzg1ZUdYYUpHVGl0MXZUMzZjMkdQeGpvMWdKNjlDQ1JBbnp1WVQycWxUeWZhWlN2R2ItYTNKcnd5OHpsQ2E5VDVFSFoyOWk3NFpqZHZPdXM0XzBZVVMtQ1plX1Z3?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Notícia Toda Hora"
-    },
-    {
-      "articleId": "gnews_7b448754d1ab5295",
-      "headline": "Mato Grosso do Sul registra 580 mortes por síndrome respiratória aguda grave em 2026 - Capital News",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-06T18:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdmdzNG9jX0JvbHN0V3VaamlzZjlDdGJVNkRUSDFNSlEwTE9zRlBVdVRWZnZaY2VVdUtPaG1TNHZjRndCTXNKU3RWa0M3VDk2VXVOdkVGa29IeDluREVpNWdpWGlDNEJ0TXNjWkRpRVc3NzZNeUliQ29XNVRmel83X3R3T2VKZVBkb01iSHFxejZDYVdIQi16eHVZR1VUUW5xUUdPeGVTdE9XZ2RyT01Od0tUMGEtZUpZTmlSaER3a2IyX3RNeWs2TUQ4LWZYOEZQb3FMQ1E4NE5qMldjLXJodjlKenU?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Mato Grosso do Sul",
-        "Mato Grosso"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Capital News"
     },
     {
       "articleId": "gnews_b38e035b24db8caf",
@@ -149,8 +149,8 @@
       "sourceName": "Midiamax"
     },
     {
-      "articleId": "gnews_9ddd899d7e1adc8e",
-      "headline": "Jornal Midiamax. . O período de altas temperaturas e tempo chuvoso já causou 4,5 mil casos prováveis de #dengue e 14,5 mil registros de #chikungunya em Mato Grosso do Sul. \n\nEm Campo Grande, há oito bairros com risco muito alto de infestação pelo mosquito Aedes aegypti.\n\n✅ Siga o @midiamax para ficar sabendo de tudo que acontece na sua região\n\n#midiamax #campograndems #ms - Facebook",
+      "articleId": "gnews_07afdf20c3b7b563",
+      "headline": "Jornal Midiamax. . O período de altas temperaturas e tempo chuvoso já causou 4,5 mil casos prováveis de #dengue e 14,5 mil registros de #chikungunya em Mato Grosso do Sul. Em Campo Grande, há oito bairros com risco muito alto de infestação pelo mos - Facebook",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
@@ -163,9 +163,8 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso do Sul",
-        "Pará",
-        "Mato Grosso"
+        "Mato Grosso",
+        "Mato Grosso do Sul"
       ],
       "dataSource": "Google News",
       "sourceName": "Facebook"
@@ -241,8 +240,8 @@
       ],
       "locations": [],
       "states": [
-        "Santa Catarina",
-        "Pará"
+        "Pará",
+        "Santa Catarina"
       ],
       "dataSource": "Google News",
       "sourceName": "Rádio Sintonia FM"
@@ -326,6 +325,25 @@
       "sourceName": "Metrópoles"
     },
     {
+      "articleId": "gnews_d9230b20ed34c1e2",
+      "headline": "Amazonas confirma 31 casos de sarampo na fronteira na fronteira com Peru e Colômbia | #SBTBrasil - SBT News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-06T00:04:05+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yemFKWXhTTWdqLXhOMzhOVE5abHRkdTNhVk9uNVdmYWFRVkM4VnRUdmJzS21ZaDh2aThOeVpBejJZSkJTbnppRnJTTXVrUkQxSDNTWEtwaDQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "SBT News"
+    },
+    {
       "articleId": "gnews_85d6c14ad0187061",
       "headline": "Secretaria de Estado de Saúde utiliza mídias sociais no combate à dengue - Agência Minas",
       "headlineTranslated": "",
@@ -343,25 +361,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Agência Minas"
-    },
-    {
-      "articleId": "gnews_c1e8240fa886ec29",
-      "headline": "DNA de iguana pode ajudar a contra-atacar dengue, afirma estudo - Jornal do Tocantins",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-05T18:47:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdW9NX29odjVrUkpIcUZsMmtRTVNWa0o0LWxBZWxNUGJ1bE1PWE9KQTZmanFneVVQM19wNVczaTVwNmpicGxTazJqUDc0dUdiNVkyeDIzTXV3N2NzUVAwbGJQMUFtSlBiVWxjSGhHcUZwc3pwdnhFQjcyVFJ2Q19QSFpPejZJY0k5ZEhwS0tBU1I3T2pRZVdQN0VPT2lSc2F3U2s3MHpOeXlfbFdUaGNXOS01TFJoenNo?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Tocantins"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Jornal do Tocantins"
     },
     {
       "articleId": "gnews_a321acb0d9f00552",
@@ -492,31 +491,11 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso do Sul",
-        "Mato Grosso"
+        "Mato Grosso",
+        "Mato Grosso do Sul"
       ],
       "dataSource": "Google News",
       "sourceName": "Capital News"
-    },
-    {
-      "articleId": "gnews_f2dbd8fb609e0a9b",
-      "headline": "'Dia D' de multivacinação acontece neste sábado (5) na Paraíba; veja onde se vacinar em João Pessoa e Campina Grande - G1",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-05T10:00:39+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMXZsNlJya01Kb2JFZmFPbzlmWGdBNmVHXzZxaDRYTFJ1VWxBc0E1cGwwcU1XN2ptYkZXSXoxV1RVOTlIWUIxMko4blNJLW1pdVZvOXJSak9JLUxkcHdLcVhmUDRGbXU5MjdZVUZBTk9ILVBXVkFjektRZ2N3OHlzNUs3S2hCdE11LXdyV1R0eE4tT1BFajQtczdHTlh4Z1ZWNUlhS0pfTDU4TTVaM1hGVFVpUmNRZVlRUjJTME00c0ZwOUIzRmRQSU9WWjFsU1VsU090amlZQ2ZOcVBFb3N0WUNOa3RiRWVjT1J6YjA2UnZsN3NfUHpDZlRvMDHSAYsCQVVfeXFMT3gwamRVY2V4cXVDT0hoay04SUdvaS1yZHhVQ2ItNjdDOHh4U1pQUUttZXVkUzNja0lGeGlBVnRoLUNncnNDdUk4bmd4R0FSOTdGSlZVejRWNFA0Z3VKRG1kVFNwUlBEU3JGSXRob2J1VFJyejY0bkRFYVFSdXdiVmlFbmFQejFzSHQ2bC1JOHBJWGNDYXZGREFtaGg5NWd0d3Vic05mQ1JFSzU0bjljeWJVN2dDRHJiaS1GVG9VLXpVTDg0QzdrYVdhbkkyQzJIaFRhTU10TUpwbnVqaFVCVnc5eWZRWG9yOG5sbWNNQXZ2NnJjR1JoeHZXMjRhVjdjQi11QzgzajY3Q09J?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Pará",
-        "Paraíba"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "G1"
     },
     {
       "articleId": "gnews_dcd4e5bfe808696b",
@@ -536,44 +515,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "TV Sim Brasil"
-    },
-    {
-      "articleId": "gnews_f5a937ee8fc00ec1",
-      "headline": "Surto de sarampo na tríplice fronteira deixa Amazonas em alerta; veja sintomas e quem deve se vacinar - Portal Você Online",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-05T04:23:19+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3VCVE10SnBwOVBNeEpWcUJKTTdsRXZIaGlZZTJGRm92d2JoTFNVd3NEWW9pMndZdHBFMEtEaDNrYVJScFJqdWhERFZIa1F0dnNITDNJZG5tTTJBb0hURGRFeFpXRVZDaTdzQ2dhTk5CdHEzNzhkY2pycWtkcHphZTFqMWNuN0stdnNHa3NmVF9UTVVBZEI1NkNRRVdHWlJEV3FZMlk2V1VaTVMwNU9jUi16VktVSHdwaDExcTNmZXNjdw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal Você Online"
-    },
-    {
-      "articleId": "gnews_b9e1dffab88658c6",
-      "headline": "Ações contra dengue mobilizam mineiros e conquistam bons resultados - Agência Minas",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-05T01:29:55+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0ZwVTkzRFlqbWk5QWVVMGVlUVpNMHdXbjJDRFJmODIzbUFFSV8zWlFuQ0Nsem1vTS1Fb2tqRU5DNU5yUEM1dXVHQzRENkVqZUdDNUR2ZjE4NmxHM0hGMGxPX1RDVDVzN19SZ0tQZUZzd1RjeGpxdUtyRUwzRV9rOEU5QUloTE1tYmtPa2pMS05kYjNXaUcwQVFXcDZ4RXNENTJhRTRKSkpPcFZCdmN5MzkyaEtQaVU?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Minas"
     }
   ]
 }
