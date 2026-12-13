@@ -1,34 +1,70 @@
 {
-  "generated_at": "2026-12-13T08:11:56.871153+00:00",
+  "generated_at": "2026-12-13T16:15:30.603933+00:00",
   "date_range": {
-    "start": "2026-12-11T08:11:56.871153+00:00",
-    "end": "2026-12-13T08:11:56.871153+00:00"
+    "start": "2026-12-11T16:15:30.603933+00:00",
+    "end": "2026-12-13T16:15:30.603933+00:00"
   },
-  "total_articles": 31,
+  "total_articles": 28,
   "state_summary": {
-    "Brasil (estado não identificado)": 13,
-    "Paraíba": 5,
-    "Pará": 10,
+    "Brasil (estado não identificado)": 11,
+    "Pará": 11,
+    "Paraíba": 6,
+    "Goiás": 2,
     "Sergipe": 3,
-    "Goiás": 3,
     "Santa Catarina": 2,
     "Rio Grande do Sul": 1,
-    "Tocantins": 1,
-    "Acre": 1,
-    "Mato Grosso do Sul": 1
+    "Tocantins": 1
   },
   "disease_summary": {
-    "Dengue": 24,
-    "Mpox": 1,
-    "COVID-19": 2,
-    "Influenza": 1,
-    "Avian Influenza": 1,
     "Doença infecciosa (não especificada)": 3,
+    "Mpox": 2,
+    "Dengue": 20,
+    "COVID-19": 1,
+    "Avian Influenza": 1,
+    "Influenza": 1,
     "Yellow Fever": 1,
     "Measles": 1,
-    "Leptospirosis": 1
+    "Meningitis": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_d17a9dec98c5fa0d",
+      "headline": "Veja os temas de saúde que mais cresceram nas buscas do Google em 2026 - Estadão",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-13T15:56:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb2RtWGp4cVdRcHBKb21DV2VITm9pdGtuVnZUaTlWX2Z3QTV6ekFmX3VHQlZJZUNPMDlZNnluX1N1OHBvOHZPU3RJVG9tbHA2SDlnS184QzlaMDNfQWVTSHM2ZUdiSHZEck0yc2hTSVFSVG9IeUxaRUZlRm12YlJ6QzJPYzZZbXBpTHMyaUxJcEdZNGtZV2VseVByeWxXcUNWd1ZqbEFSdlRZbTY0YlVOVDFZNEhaWXBLNEEyTFZ3TV9VQzVidnRV0gHMAUFVX3lxTE1KeGFLWmtwRHdDWE9ad3FpQkxwWTZDNEFjcnh6ZHJsNzNIWnRhQWpfTG1fdXdacWIwSUJBWENHNGJIZ2ltMlh1blhfMlhKbmxHVnVHNVdlMThrMDJ6U0JaRlV3Q3B5NDBVT1JCLTV2dFh5UGVJWV9Yc05vRkQ1R09paDJST2VJYjNTMVpVYWdVNl9QQnkwZDk4UDJtOGFBanFjQUFjczE5b0MzN2cxa0JtUWUzazF3VkFyWkc0cnZKMm95cVE3NGp5eGRXRw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Estadão"
+    },
+    {
+      "articleId": "gnews_4a0b36798f700595",
+      "headline": "Brasil recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS - Tribuna do Planalto",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-13T13:33:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlV4dm42WjFzSXI2YkNoSi13R05iNFNiQnJWVlhxZ0h2QlFmVEVvNl9nLUFacGhWVzhHT1dELTZjOVZGSHJFWUlFZklvd1RFOG1IZ0FCSXUwM1hQeHhkSTRMY3drbkl2cV9XU3lSREdhWlVPVmttVXdLajlBY0lOOFJUXzZpeE9JSmZrdzdsYnE0UGUzM3VpZTdRVHRIZGdYT1dXTU5sbjl5aWZTNjE1bQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Tribuna do Planalto"
+    },
     {
       "articleId": "gnews_787b6c37a914ba60",
       "headline": "Covid-19 no Brasil, mpox, dengue no verão, saúde pública, prevenção de doenças, Réveillon 2027, turismo brasileiro, temporada de verão. - www.portalviu.com.br",
@@ -40,8 +76,8 @@
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue",
-        "Mpox",
-        "COVID-19"
+        "COVID-19",
+        "Mpox"
       ],
       "locations": [],
       "states": [
@@ -64,30 +100,11 @@
       ],
       "locations": [],
       "states": [
-        "Paraíba",
-        "Pará"
+        "Pará",
+        "Paraíba"
       ],
       "dataSource": "Google News",
       "sourceName": "Portal Ponto PB"
-    },
-    {
-      "articleId": "gnews_aab5f69b87a172ee",
-      "headline": "Dia “D” de combate à dengue mobiliza população aracajuana - Prefeitura de Aracaju",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-13T01:48:50+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUpwa1JWZTRDWUdKOXJvY2ZoU0R0eXNYa01DNThyOGVUWTRUYUpGQzlhVFd6cWJSWFQ5R3dkYnpudUZYMTI3LWdzSS0tb05FSjQ1VXJNdWtEMmR4ZmczQTZfdE9wUkg1WW5GRjBIZ1BHem5Hc0RUOXgzR3VXVWdQdWRTZ0ZWcW93S2R5LVM5NzBneUtmcFFWdHdOczQ2Vmk1?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Sergipe"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Prefeitura de Aracaju"
     },
     {
       "articleId": "gnews_c1bcad52e9b2a499",
@@ -118,8 +135,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTzBoMzloWlNJbjkxN0twSFp3bXB4ZGx6T2JwWmpJTXJockgwMkF3SGpYeWlQaWRRQnpqQzB5U01Wb3dhQmRmdVFNY21EMUkxazd6cEhfbnpTOXplQTdZUjlvM2dnajZ2SDZiUURkcHNtanJuM1hlVGs1N2hYNUpoVTI3NVBmVGRqUWdnX2FfeTFwbXFPWEY1NWhpNlZmNnRMTzE0V01TYXNsVVNadlJKNjM0RkZmZw?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Influenza",
-        "Avian Influenza"
+        "Avian Influenza",
+        "Influenza"
       ],
       "locations": [],
       "states": [
@@ -127,6 +144,26 @@
       ],
       "dataSource": "Google News",
       "sourceName": "ECO"
+    },
+    {
+      "articleId": "gnews_58238d835105f6d2",
+      "headline": "Dengue: Paraíba chega a 15 mortes e registra aumento de casos em 2026 - Portal CZN",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-12T20:40:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVRSX09TY2FkTzZHMXBTOXItdzB5STRBcE1DNzNieXJaNElrWnNOOXZ3SUE2MTk0ZFBUNm5CeUYzX1VrSjRXV0JFa0V5cmtudXEtNmREU1h4Smc0MTZTZ2JReXhXMkxDVU1SX3NvR3owVVFYalEwYWxxVUd0Q1BTRmVULTZFaGpURUg5OVBRcU9NNkpOVmctYnVjWGpQMnhFandIREM0Z2V1eUE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará",
+        "Paraíba"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal CZN"
     },
     {
       "articleId": "gnews_b66d93da2816d4f6",
@@ -142,30 +179,11 @@
       ],
       "locations": [],
       "states": [
-        "Paraíba",
-        "Pará"
+        "Pará",
+        "Paraíba"
       ],
       "dataSource": "Google News",
       "sourceName": "Portal do Litoral PB"
-    },
-    {
-      "articleId": "gnews_ebc261d4a7966327",
-      "headline": "Pará de Minas está entre as cidades com surto de sarna humana: Secretaria de Saúde garante que não há motivo para alarde - Rádio Santa Cruz FM",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-12T16:45:54+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjM3ByLTBuTTB0RmVNVWV0Y25GdHMxRnpsOUhYZXFNaVdsTVA2UzBITFhVdFloZmtoQk15S3JFV3hnSjJaSEFUalMwbHFUTHhibE9ndHEtTGZLMGVlbEFpZ21ad1JfN1QwRzZWZWdVSQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Rádio Santa Cruz FM"
     },
     {
       "articleId": "gnews_a29235d1ed3db710",
@@ -187,23 +205,23 @@
       "sourceName": "G1"
     },
     {
-      "articleId": "gnews_bf65ea6eb653d200",
-      "headline": "Verão sob alerta reacendem preocupação com a saúde pública às vésperas do Réveillon - Portal Viu",
+      "articleId": "gnews_34fcb34e3b742554",
+      "headline": "Pará de Minas está entre as cidades com surto de sarna humana: Secretaria de Saúde garante que não há motivo para alarde - Rádio Santa Cruz FM",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-12T12:32:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZXNGb0JqNU5ESXY0Z1NURWFicktxckNaNThnS1dPd0VhWElZdDlheWZOcnEwMUFib1l3dkdMaFh4ajNYaW1oMXBxWHBSbWYwZ3FJYl9uRUMzU3BONlFlaWxtNWY2ZFpNVVpzM21nQjFGZWszMTdNNS1mN1NZWmFZRXd2d2NHZ1YxZE5sQ1lMRklNOVluLW92N29hZ2UwWm42dDNYaWZzVXAzcG5OLVlaSkIydGRnaFYxdEU1Ug?oc=5",
+      "publishedTimestamp": "2026-12-12T13:19:10+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOTER1R0pHTFFVRFItbUtNT3dJR2pFdUczQ2F4bUVnQm5HSHZGejRiMk1VZVRWaVRQRWFYR1dXendWOE1OLTVMRUxZcWJTUlFScjJNSk95SFNpRDdtZUxiZERRVTlYMXhSdDllZHBqTWVtOG5fSXM1YmJnSHYzUHNtams1aTNERUpkQk93QkxueG5LOEhpZVdWdmRGVHl1V0o4aFpqazBsaVk3VWhoaEdLc2tUa2Z0TlhHendaclNQeVVpem81ZUY4YTBwc2drTDNBZHZ1aEdmX3pBcURsU3ExTzBVSlcxZlgwMDUxaWRRdW83QW9fS3Rrb1MyU0hzQUR2alVKRTgtcWlKb3FOLXBUUU93?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Doença infecciosa (não especificada)"
       ],
       "locations": [],
       "states": [
-        "Brasil (estado não identificado)"
+        "Pará"
       ],
       "dataSource": "Google News",
-      "sourceName": "Portal Viu"
+      "sourceName": "Rádio Santa Cruz FM"
     },
     {
       "articleId": "gnews_36d967bc57ae7ab0",
@@ -315,8 +333,8 @@
       ],
       "locations": [],
       "states": [
-        "Paraíba",
-        "Pará"
+        "Pará",
+        "Paraíba"
       ],
       "dataSource": "Google News",
       "sourceName": "ParaibaOnline"
@@ -329,6 +347,25 @@
       "summaryOriginal": "",
       "publishedTimestamp": "2026-12-11T23:46:34+00:00",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uMGlCNEV3d3VFcXhZc2UzVHNEQ2RFRzhWRnFQOVRXb05qMXNaWFVoc0c4c3AwemVObUtiTjJLd0tQbHdzanlCTjR3bWE0a3NNQkR3NTdwYndoRmwzRFFKbDhIWQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Sergipe"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Prefeitura de Aracaju"
+    },
+    {
+      "articleId": "gnews_33fe0cc531490ad7",
+      "headline": "Edvaldo participa de lançamento do Plano Estadual de Contingência contra a Dengue - Prefeitura de Aracaju",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-11T23:30:33+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMXRQblZEUEp4cDIwa21PeDVXYnVhN1hCTWZBN1hoWHM0ZlVTUEhvT3ZvODZDOUg1TkFWdzItazNKRzFHSzFUbWdhVDFPLVF6YmtmX2ZZXzJjdDNnaU8xRkVvU2t4M185R3RWb0pCR3MxR05aejhrLXkydGplVG5qdllXX24zajBIUjUxV2RmOGItMGJEN0hxV3hHRWtOV1FOM0RabzZJd3hQaU42ZG5HdldLV3dsS1pUeTR2b2RvdGNHS1Ri?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue"
@@ -412,8 +449,8 @@
       ],
       "locations": [],
       "states": [
-        "Paraíba",
-        "Pará"
+        "Pará",
+        "Paraíba"
       ],
       "dataSource": "Google News",
       "sourceName": "Portal Sertão da Paraíba"
@@ -451,8 +488,8 @@
       ],
       "locations": [],
       "states": [
-        "Paraíba",
-        "Pará"
+        "Pará",
+        "Paraíba"
       ],
       "dataSource": "Google News",
       "sourceName": "G1"
@@ -490,20 +527,39 @@
       ],
       "locations": [],
       "states": [
-        "Goiás",
-        "Pará"
+        "Pará",
+        "Goiás"
       ],
       "dataSource": "Google News",
       "sourceName": "R7"
     },
     {
-      "articleId": "gnews_88f7e0bf23922977",
-      "headline": "Influenciadora é internada após complicações de dengue hemorrágica: 'Estou lutando' - G1",
+      "articleId": "gnews_f7a1af91820c5522",
+      "headline": "Crianças de até 4 anos concentram 31,4% dos 682 casos de meningite em SC e 63 mortes são registradas - ND Mais",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-11T16:01:56+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNGdzRWRGbW1WcU1OWmVoalgtOXVXOGpubVZBVTZRdUd6OG10Wl9qNEQ4ZGQwa2FhMUN0OWs4U3h1dmhpYVk4ZmIydEJDNFdGZHUxU2NuVzVfT3dYdWc0eUNWczczZUt4TC1tRjVlNGJ6Y1cxSmZwOVc5eVl5ODM4cXZscWN2aHF4V1lYQmdPd2pJZUZFNnk2WXowcWwtY21OWTB6aVlSSXRySXRSZHZoOFZjVVJRb3FWZXlDeXJsdFRDSXNTOXRhcktza3dZSDRZ0gHfAUFVX3lxTE12czlGS0NIMXpjMjlleWk0cWtyaFZZdUJScDBfaWZ5azMtRDRJNTdURnBBR21jM2lnQTZFajI2LWZMSWUzOE1OamtFRTN1Y2xvZHVPWlBRNHJOaWVBTVJvTVhmVWhfNGg5RUVSaHlSRGQzZGtmQmV1LVc1QUxDUUFiT3VmMGVTamVZZ3A3MEhUT3ZmRzlSM0dtdEQ4elNjQ0x3a1hPRmNvME5BUWpIbmxVSEJJWlR3VUFud0VVTXczYkZqaXBWVHhWT3hPYlN1UlNHVUkzelJ3MjltNWxxcmc?oc=5",
+      "publishedTimestamp": "2026-12-11T18:25:17+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51dW5CRTdETS1KT2ducmxaeXltaDNiVUtEVXNuUGllVFZUTWJUcUdMalBqRWJubmRiMFlYcU8xSWZLa3MwZ1lmb0l2M0pkdFRsekVBcXFGcXNaa1hnQm90ZElQZUhiOVdPLXptMEN2MVMzcW9aRlAtd1A3NA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Meningitis"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ND Mais"
+    },
+    {
+      "articleId": "gnews_a6bac04ca1612449",
+      "headline": "Gurupi intensifica combate à dengue - G1",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-11T18:19:42+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHdmMFFVMHN5eWp0LUVmRURlS0R4S2dwRHlpYVF6ZTl2QVVCVUk4ZUxwTVl2UEp2RlozT2JjMHRTZzBkVHV0R3ZqYTY1N29vZjZfY3JVdGlJX3ZXaTRpU2lsV21VRUJ4RURsSDNyVncyMXdiLTc5RDZwZ1UzNFE1UzlFWWQtUUNsV2tTa0lmNWJ1cEJxRF85N1RMT0tCbFVNM0NOX29oOGh2M1pIV0x2bF9R0gHAAUFVX3lxTFBzY2lOQlMtX2dLcGtXaWw3WnBmNE82US1BaXVsdWZISTJGcV9xcThPekxhNnNZQlZJT0ZVSmFjcDJtQzdDa3lDOG5WYWhlUFBKeEJUWS1ReHhvc3lKYkJGWVVPa2ZTTmpoYW1iV0FPRE1OTjFSVkh1WW5WTWItTld6akJmLVZDbmpZUW92WkJCTmMwVzdLTElHV09ELS01V0tMelM3QXRBMVZlUkl4QzZzR0dJMWZTbGlPcjk5Ml9yQw?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue"
@@ -514,122 +570,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "G1"
-    },
-    {
-      "articleId": "gnews_767bb5632cb5f5ce",
-      "headline": "Influenciadora é internada após complicações de dengue hemorrágica: 'Estou lutando' - G1",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-11T15:51:13+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSUNzTHZJaVNjQko4Tm90VURfQW1pSnMtWkhUT1l4dWlDeVdGOEd1WnBIUG1QQnktdl9rbm5kTjI3NWVhUXhBcDU5S3liamZzMzRJNnlhcEFBR2d1T1p5X29sUXI4enhTZF9OeVNiT2VtOURldWR1OWR5WVJIODBlZ0lDZkgzUkFQYXhIZWd3cGVoRUNmRjhnVnhiYVFkNUdhSU5jampNOEpDSEN5V2JyenlZbklfUHlCYXNPbnVNYlNjdmxkM3VxTDJPTdIB2gFBVV95cUxPT1JwQVVDeVdrdHdjMFNxVUFtNmdIcUwzY3E4U1dRMzRTNTNkWllHMmxJZ283ckNtZFAxUkdQZDEzeVdqMVBUSnF6NFVwOW40SFhrU3BPc2JfMnFIS2V0eHBES2w5MkpMWHRlTDhLOFgwNm9CZW12VmJlTDFXV1lJLU1QRnhyZ0ZpU3o3WlM5Uk5rUVVncmhyOW5iLURhclc4NDMxeDFMQm5VUV9MeG9wYlhScXpiYVpRSF9peUJZcVg5dm41VTlpRG1ma0VSN0dzSUVLTHJCSEdMQQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "G1"
-    },
-    {
-      "articleId": "gnews_85ce30d0c2714d98",
-      "headline": "Gravataí será pioneira no RS em método contra a dengue - Real News",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-11T15:11:18+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOHJUcWdDbFRBaFg4Nlg2cDZrWm5vaUF4N09RbzNVdWJ6a3pCUEF0TVlfbEIwSmdTXzQ0dGVCNlNhd0NNTzZ4WFZUcDN2b0VDNmZ1Y3BIYWVLTjNBWUNRUV8zWkl1X0NoU0xWTkw2Rkc3U015b2RFRWpFQ3pFVU5oQmxJMHdTSmNRR3JmY0Vrd3hSOHNRZTNyQ3otSGU2RGU4WUxxVmUxSEI5aUsyT1l3cWdTYmxlb1RqNEtBU0p3WFZMdDd4QW9GdUV2TkpPZ0sxV05ZaVVpWTlQeEJNZFJZ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Real News"
-    },
-    {
-      "articleId": "gnews_4e260e200c12a667",
-      "headline": "Alerta: surto de covid-19 na Itália mostra cenário comparável ao início da pandemia de 2020 - Acre in Foco",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-11T13:55:11+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUlJaXzBlbEcySUI3MS1Qa0lDTk42RVBsbEhWb0V6T2JvX3ZEaUNsSV9sVGVpd1BLU2NrcGVXcmpzYTFTekFncEIwM2JKUlBoTHNaampSbmwwaUhsZkp4bU0zdEl5NnNHRE5lRTlBTEFZS1VjSmJFUjB2QXRBVTY3bXZ4Y3VFY2R3X1RVa3Nmdk0zYWJ5M3BWWHNCa1hpTXMtaG82REdEa2ppNnJkODBXTXFiMXVBd2N5VzZzSUZrcw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "COVID-19"
-      ],
-      "locations": [],
-      "states": [
-        "Acre",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Acre in Foco"
-    },
-    {
-      "articleId": "gnews_84380ac42bf8651e",
-      "headline": "OMS eleva risco de dengue a moderado; Brasil soma 1,4 milhão de casos - TV Sim Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-11T13:49:35+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPXzZSUXBDbDF2MF9UdlNzbGs1bDJzUGc3c3llSURzOWFXem1WdVRkSnFNZkdmRi1qQy1WWVBRc0pkVEJ5VGJQWmdMR290NFNPRWlxZGpaZ2FsampzeUV3LXdQTDQ3YWtQZlNWelRidWRhNUFULTVGUFNEOGxBSWFKbGJXUW5WMmMxWXFjX2p5QVFoUGpsT1VmaTNOaFFfTi1JUUdBbjQyS1J3QVdvWjBmcFdhcVY?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "TV Sim Brasil"
-    },
-    {
-      "articleId": "gnews_91dddf2694fdb414",
-      "headline": "Governo de Goiás reforça vacinação contra a dengue - Curta Mais - Goiânia",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-11T12:14:57+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aYkZoRnFMNVpYVTFFdlZrbGZrbzhFSDRZZjJEZ1hua2lZVnpDSDFaRzVjUXJnczBqSVkyUzNFSGl5bGw5dkJZcWhjVDRoQmJEWTFSM2lDVmNBYmxiMTdCOTE5bVg?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Curta Mais - Goiânia"
-    },
-    {
-      "articleId": "gnews_32e1c6278b40dc32",
-      "headline": "Saúde teme aumento de casos de dengue e leptospirose em áreas alagadas - Campo Grande News",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-11T11:55:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVmx3ZXpmNmdSVGctU3lLcTB2Mnd5NmpFQjRjSDBWc1ktQkR0N2l5OW1fWnlWS1A5Ykx0LXc5eVQ5QXRJOFQ5NTctM0d0RDZjSURfVzI3NHZuTVdwbUtLTDVrRzh5bGxsdGh5NWZkTE9hQkdZdmtEWWlwV1dsSHNtRVQ5ZFh4UVlHckROWDhPQjZXUmtCWG5FWlE3ZFdiU1ZUY3FVWF95RTlFaS1ENnFPT2ItM2xGWmwxeEk2dg?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue",
-        "Leptospirosis"
-      ],
-      "locations": [],
-      "states": [
-        "Mato Grosso do Sul"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Campo Grande News"
     }
   ]
 }
