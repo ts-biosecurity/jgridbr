@@ -1,28 +1,152 @@
 {
-  "generated_at": "2026-12-14T16:17:10.864238+00:00",
+  "generated_at": "2026-12-15T00:30:46.197256+00:00",
   "date_range": {
-    "start": "2026-12-12T16:17:10.864238+00:00",
-    "end": "2026-12-14T16:17:10.864238+00:00"
+    "start": "2026-12-13T00:30:46.197256+00:00",
+    "end": "2026-12-15T00:30:46.197256+00:00"
   },
-  "total_articles": 19,
+  "total_articles": 22,
   "state_summary": {
-    "Brasil (estado não identificado)": 12,
+    "Brasil (estado não identificado)": 11,
+    "Paraná": 2,
+    "Pará": 4,
+    "Alagoas": 2,
+    "Bahia": 1,
+    "São Paulo": 1,
     "Minas Gerais": 1,
-    "Goiás": 2,
-    "Rio de Janeiro": 1,
-    "Alagoas": 1,
-    "Pará": 2
+    "Goiás": 1,
+    "Paraíba": 1,
+    "Sergipe": 1
   },
   "disease_summary": {
-    "Measles": 1,
-    "Influenza": 4,
-    "Avian Influenza": 4,
-    "Dengue": 5,
-    "Doença infecciosa (não especificada)": 7,
-    "Mpox": 3,
+    "Dengue": 11,
+    "Measles": 3,
+    "Yellow Fever": 2,
+    "Influenza": 2,
+    "Avian Influenza": 2,
+    "Doença infecciosa (não especificada)": 5,
+    "Mpox": 2,
     "COVID-19": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_f00da24604a5efc8",
+      "headline": "Peru declara emergência nacional por dengue, impulsionada pelo El Niño - CNN Brasil",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-14T23:06:44+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWtZQ2lscG9lUkZqdFpRaXBRZXF5YWNTQ1FRTEk0Y21hZVV1dG9xTTVDcXVTcGl1TnNkSjNOblctRm5FOGdvWGt5SUhLRThiUWQtM2RqNWVGeFFhR3pFY2lTTDBqNXY0elRWWDJYS0hJSHh5cVItNGVsWDhsNC14SmtXd2lZVU0xWTRDckkwX016alNoVC1BVE9CcnlGVlgtZFpBcm10TnRLYklKUDhUN1F1MA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "CNN Brasil"
+    },
+    {
+      "articleId": "gnews_84c2075df20d1c79",
+      "headline": "Paraná alerta para risco de sarampo e febre amarela nas férias - Band News FM Curitiba",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-14T20:04:41+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnNzOU9PN0VEX2M0SVJXaUx2TElNWWNINDFJLXMzNXljcXVBem1WVmhzby15TmVIUDhvSzFPUk9BUkZZYVJGelVsTzVqY0xGV3NZd2t0cThEQ0FNdHNabDhiZUxFREkwWWY3Y1FKaGlxemRPaDNOb3NuaTJ3QUUzTEdjbkVCRDRZaDFtOGs3RXQzTkRidlZtVE1B?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles",
+        "Yellow Fever"
+      ],
+      "locations": [],
+      "states": [
+        "Paraná",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Band News FM Curitiba"
+    },
+    {
+      "articleId": "gnews_4066378534d0e754",
+      "headline": "Paraná alerta para risco de sarampo e febre amarela durante as férias - Gazeta do Paraná",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-14T18:46:23+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYV8tbWNYQ0ZBa3VrbjVCNlVaY3hLQ21aOFh5WjdQQzQ0M0Q0STNXY051REVLc1Q0NnhSMHRrU2lSV1R1WG9wbENWcXR3eTJSQ3FPUUJGQkhpeFhzUmpqeklRWEI0RFhwQ05aUXRpd3AzYTU2YUZoV1QwcHlGMzNJc1JlRm55SEMtY01pYU9TVy1tNlFPNXBXQWd1Y25kZ3hISDBQd01GU1FsR0k?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles",
+        "Yellow Fever"
+      ],
+      "locations": [],
+      "states": [
+        "Paraná",
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Gazeta do Paraná"
+    },
+    {
+      "articleId": "gnews_d884829fc757b6e8",
+      "headline": "Gripe Aviária: Ferreira do Zêzere pede apoios ao Governo - RTP",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-14T18:18:07+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS3VZYTc2bGpVUVhUTVlHN1UzQVA1ZFR1RUd1YkRHRV8xSVhhajJWTHhaaU9JVUFfRFZGTjNXT1hiQmxUN0xKd0hUdHkzUTJsTlZFb0MzakNUZVRHZE9JUUN4TUFVcnRLRk8wVWtKYXpqaEFYQzYtcnRsTHBaVGZ3Sm1CZ3cyR0hmY2VCS2dkZk51V2tkV1o3TWZXMFR1UQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Influenza",
+        "Avian Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "RTP"
+    },
+    {
+      "articleId": "gnews_8aee3343c12031dd",
+      "headline": "Médico pede liberdade após mãe afirmar que pode ter matado a nora durante surto - estadaoalagoas.com.br",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-14T18:00:33+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObG5DaXQ0emoxRHZHZFFPSVBjenh3UDZQbWpBLXRIaktrbTFxVlJnMzA5OEdHcFBzbVZ1VTFuSURGaG84ZGNjQndQWWQzcUJrc1N3RHYxcmN1MXpjdHkwQ3BOYkNvTG1ZdmY3eWpSODdSZUJpNXM0OTJxam8yVVpsX1pnWm1sazVGM3Z5eFh2d0t0MzdBazlLMnV3cVc2Yk5WdFI4OVNjWGpkSFVpLS1LbFNOM0FjZGdTcGhMSUNR?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Alagoas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "estadaoalagoas.com.br"
+    },
+    {
+      "articleId": "gnews_67d9219664572923",
+      "headline": "El Salvador entra em estado de alerta por dengue, alerta do Colegio Médico - bra1.com.br",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-14T17:35:43+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUt5bmhQai1jRTJaRWFqYlNYbUE2NGdXcmY2aVkyMWxnTG5YZEFRODNpODMxdFVmUmdtQTc1UkExLUZDZGhtMzNocnR4and5aEZuOGFjLVg3UDhLeVYyVEp4dGhGbUJNeUxvdXhXYzdoRVlTMUplcHYwa2FKZlR0TWZZNzFVdm9LQk1TWTdDazJpdFEzSHozQmVCWEc1ZG9iSUlpVFBIRjRFcnYtcUw0cnVIRFE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Bahia"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "bra1.com.br"
+    },
     {
       "articleId": "gnews_9e7c78e75056f513",
       "headline": "Após meses de conflito, CDC altera o total de mortes por sarampo nos EUA - CNN Brasil",
@@ -43,33 +167,32 @@
       "sourceName": "CNN Brasil"
     },
     {
-      "articleId": "gnews_d884829fc757b6e8",
-      "headline": "Gripe Aviária: Ferreira do Zêzere pede apoios ao Governo - RTP",
+      "articleId": "gnews_affdeacab9277055",
+      "headline": "Peru decreta emergência sanitária de 90 dias após aumento de casos e mortes por dengue - Portal do Marcos Santos",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-14T14:32:19+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS3VZYTc2bGpVUVhUTVlHN1UzQVA1ZFR1RUd1YkRHRV8xSVhhajJWTHhaaU9JVUFfRFZGTjNXT1hiQmxUN0xKd0hUdHkzUTJsTlZFb0MzakNUZVRHZE9JUUN4TUFVcnRLRk8wVWtKYXpqaEFYQzYtcnRsTHBaVGZ3Sm1CZ3cyR0hmY2VCS2dkZk51V2tkV1o3TWZXMFR1UQ?oc=5",
+      "publishedTimestamp": "2026-12-14T14:55:38+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ0pIS2dUWXlweElxYlZUYW14d1dkWDVsWUVRM1lISmRHcGMxemFlYTNid2xhNFF5amZuRTJ4RnFnU2kyX2tobVBsLUcwR0dVX0tCWVp2Yld1a0VxbHRuUjZwNk84bjJHOGhSb21Oa2piSzlvQUEyRHFhT1JEQ3d4Y3QzUjJ2VkZSQ1pMcV9TdkowTGd4aXh6aE9MWjdxYkRnQTl5R21ZN3gzQzZTR2JnSThjM1NOdlJEX1pqUGZRbW5uSE9NWFIzZnZocjdlb1Vrd2c?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Influenza",
-        "Avian Influenza"
+        "Dengue"
       ],
       "locations": [],
       "states": [
-        "Brasil (estado não identificado)"
+        "São Paulo"
       ],
       "dataSource": "Google News",
-      "sourceName": "RTP"
+      "sourceName": "Portal do Marcos Santos"
     },
     {
-      "articleId": "gnews_17d4c03c7d58afae",
-      "headline": "Peru declara estado de emergência sanitária devido a surto de dengue - Midiamax",
+      "articleId": "gnews_d8c55285cbc465f7",
+      "headline": "Peru declara 90 dias de emergência sanitária por casos de dengue - Agência Brasil",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-14T14:13:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2lXM09OQ3ZXMkpjbFNWcFV6cjdsZGxxVGJMVjMxTE1hWjZrS3VEenpZdmoxc25ZNzMtc2JjbjUxWXpJRk51YzFXbXVIOHhLaXBOSE9VUHJENlBMUHJxR1lfSGw1QnZIc2ZabHY4b1JmRVBFTm9ON1N5NlNXZG1pSTFVUW9IdmlScTB2QWlCTHY1ME1aSmhoNVBybUo?oc=5",
+      "publishedTimestamp": "2026-12-14T14:03:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb2FZTjdzRHNYcWxZaHg1VzB0WmhGMXBvTXZKTzlHVHg1SVhDZGRiQVRWUmtPd1E1WG41ZWxpQmptU09nRGdhSW9KWjhIZ0NwaTNZMHNYczM5YlEySU91dXJ6QlVuMEgzWXE2RDZseGVmNWpNVU1YWXctOTJyTXlNcjluR3lHTm9kTEJUMTBfODBJNFJGbE8yRmFuVXVTd3o2eWVnMjhFU25UZ1J6aFl3anhOemZuV21lcDVLcHc3amNBRnpHT1E?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue"
@@ -79,35 +202,16 @@
         "Brasil (estado não identificado)"
       ],
       "dataSource": "Google News",
-      "sourceName": "Midiamax"
-    },
-    {
-      "articleId": "gnews_9575a1d417f7aa48",
-      "headline": "Peru declara emergência sanitária por 90 dias - Agência Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-14T14:03:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ3F0T3pQYkxoS3A0WGRsWnltQWo3YXFMWHRTT0dQTnJUUzB5MkhTQ3ZKZV9qdDNwLTV2OW4xX1NtZmZVdndDZ2t0YW9ONW9Ib3lMd1hIeHcyUkZ1U2UwSS16Q0RGaC1aam5sdEI4eWxfU2l3Zl9uamJ1RTZ1STVyU3JpY09hSENzNENnNzREWURwVnI3OWxhbVZuSU9vOVJjcnlubG51R1lNS2Q0?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
       "sourceName": "Agência Brasil"
     },
     {
-      "articleId": "gnews_932f0d04aa53c0b7",
+      "articleId": "gnews_f2182786c418e679",
       "headline": "Belo Horizonte reforça vacina contra dengue - G1",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
       "publishedTimestamp": "2026-12-14T12:36:53+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTRZb0I3a3AtZGRQMmJEMmh2MXRlVEFSUzduS2xTNUNLZjdIUlB1Q043RW5vODNyRFhPNmxhOXdyWng3ektESl9rQ1lOTk5ZbDExQ2dnQndmcVpqbURrb3NiMU0yRkE1REJHOW4tSXc2NmtyT2dYbDltQ2lSRHZfTk85MjVjempxN3o5ZVJiakdQYkd6VTd1TTI5WWpOdlM2dnhLcXhnR0tTNVRadDN1a3BNUkMtd9IBxAFBVV95cUxQS0dNZENTaklkeG93ZHl0RnVSeFo0SW41bnVVMnlvZFFlSFllSzNSOWs5c2hlVkczTmk3Qm5hUUpNNG8zalp1RjREaDJGVXpmUWdQeFRTQ0Y5Y0JCX2JHdDhlaTdvbDhWdW9MeHhBd1loenYycVZ4LWxHc0JvVl9jMktDeFVVSGZ6c01YY3ZBT0ZJQm82U0NOOE92SDVPblVNeDAyWnhTeVR3bGpxTUNSNi1RUWFZTUE4a0tSYkdCem9MaDZy?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS0dNZENTaklkeG93ZHl0RnVSeFo0SW41bnVVMnlvZFFlSFllSzNSOWs5c2hlVkczTmk3Qm5hUUpNNG8zalp1RjREaDJGVXpmUWdQeFRTQ0Y5Y0JCX2JHdDhlaTdvbDhWdW9MeHhBd1loenYycVZ4LWxHc0JvVl9jMktDeFVVSGZ6c01YY3ZBT0ZJQm82U0NOOE92SDVPblVNeDAyWnhTeVR3bGpxTUNSNi1RUWFZTUE4a0tSYkdCem9MaDZy0gHEAUFVX3lxTFBLR01kQ1NqSWR4b3dkeXRGdVJ4WjRJbjVudVUyeW9kUWVIWWVLM1I5azlzaGVWRzNOaTdCbmFRSk00bzNqWnVGNERoMkZVemZRZ1B4VFNDRjljQkJfYkd0OGVpN29sOFZ1b0x4eEF3WWh6djJxVngtbEdzQm9WX2MyS0N4VVVIZnpzTVhjdkFPRklCbzZTQ044T3ZINU9uVU14MDJaeFN5VHdsanFNQ1I2LVFRYVlNQThrS1JiR0J6b0xoNnI?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue"
@@ -118,6 +222,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "G1"
+    },
+    {
+      "articleId": "gnews_f412868535c28601",
+      "headline": "Peru declara 90 dias de emergência sanitária por casos de dengue - Portal News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-14T11:03:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWHJpclIxZjVlNllwWDJkUDYyNEN5TWUySV9BREpfQVk2U1RIUUd3V3gtVXpVSE03TUFMMFZDdGVPREMxVUw3ZWIwN3V6OU5zNVN6M1VDaXBpbV9FNkZpZmoxSWN3ZWVVTGNZdi02RmxjNjdMdTFYdHROUDlnclBRcUU4b3pDbVliZFphckExT056WmxUR2hpYjZuQWhiZUQ1VU43YjNjZlIwbzJvWVBhZ1E4SQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal News"
     },
     {
       "articleId": "gnews_58b1a9219237387c",
@@ -139,25 +262,6 @@
       "sourceName": "G1"
     },
     {
-      "articleId": "gnews_07ab82a6ffa08098",
-      "headline": "Rio de Janeiro confirma terceira morte por mpox em 2026 - DOL",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-14T01:34:57+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdm1tX1JtQ3gtWWxOMkxlUjktdW5sR3I2ME5MM3ctRjFZeDBzU0tVRjFPMldXb3h6T2VydGVTM1ZDZVpvVFlDTU1qUHpRLVRvWXFZRDBwaWFuSjRzVWxpZDdBdGZ4WklnWnJma3dMSVhPNzdVeVpLcHNmYmpsMzVNNkdMWlJMZjRwQWN4eko1ZW9hMWFMb1hMR2NpSVlRd9IBpgFBVV95cUxQSW5BXzA5N010M1N3dFlMSkZWd2g5eXZFRjZmUFlKbDNNd3dDMVJsTE1QWFJQVUVBaTBJZ1c0NFZ2UjZ1RFBwRzkyNHhIVy0yTlB0UnlNV0dZeDRTcjgtNndkVldvWjlNMHY4ekVzUV9rSER2cXFENk84WXNZQmhWT1E3YnFLSEoyQUJlUjlsT2dtSUlFc241YTF6V2dFTzFUd2thX2t3?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Rio de Janeiro"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "DOL"
-    },
-    {
       "articleId": "gnews_6c5b660a276d9755",
       "headline": "Mulher em surto provoca quebra-quebra na UPA de Palmeira dos Índios - estadaoalagoas.com.br",
       "headlineTranslated": "",
@@ -175,6 +279,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "estadaoalagoas.com.br"
+    },
+    {
+      "articleId": "gnews_fdb818cba02536b7",
+      "headline": "Mutirão contra a dengue chega à Regional Portão nesta semana - Portal do Holanda",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-14T01:15:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNelRqM1o1YlNxbzhOUVJkWUJMNEVITUdRRVFhdXlYWG5NQUxOYnNzbmJGNnJwUmpPdURBd0NySkkxYWdQeGp1Y2trb2hPNWtGNW5hRlp4dzhpeWh3clBZdHBULXpNQ3V3OXZKTU5IQmZfS1pLLTVaZEw3SmhwNkNHZ1JEcG9DWnVVT0xLbm1jUDFGUk9DS2ZjcEhTOF9UZGpMYTNjaHE0M2pXdXBMZHc?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal do Holanda"
     },
     {
       "articleId": "gnews_a203c247b89d3220",
@@ -282,9 +405,9 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWjJaU1ZIUENIRy1PSEd2ZUhWWmNsbFcwb21LRGFVd2NqT0sxMk4yX3pVaVdDeXdsN0syNXoxTUJ2bHotZExhaHN4cG1xd0tkQ0dNOFVHM29aMHlpcGRsdnpwYTJrWkZiZklaYlBTX2JlTDdTVzdqdTdhRFdnT2FaS0tLNE50aklvTl82WWk5NHpKdG1ORE9YQjNtOU42NnlxZDlBQWp6TjM0YnpQSHlHeGVRb2pyQ0htc1NGVWxVMW45a1RsVmNXb21iRXhvcDA5d3IzLTAtanctd3BnTnZVdHBsRGJ6U0l5ckhJZG0wcEROaFc3RDdZNjJIZmtkUQ?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "COVID-19",
         "Dengue",
-        "Mpox"
+        "Mpox",
+        "COVID-19"
       ],
       "locations": [],
       "states": [
@@ -294,101 +417,43 @@
       "sourceName": "www.portalviu.com.br"
     },
     {
-      "articleId": "gnews_61cdd9935baf756d",
-      "headline": "Estudo brasileiro que aponta redução de até 73% em doenças transmitidas pelo Aedes é destaque internacional - O Jacaré",
+      "articleId": "gnews_1d380da4c865f471",
+      "headline": "Paraíba registra mais de 8,6 mil casos prováveis de arboviroses e 16 mortes por dengue em 2026 - Portal Ponto PB",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-13T07:29:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd2RxNHZxbVQ2RGJGc2lZc3A2S0xROVYxVGtaZHNjYmtyU2NDWUE1UkZNTzBNR1VHMU1qTjZRZWplQnZFR3JVaWVVWFNtbl9NUGxJdDgxd3VfMkZ3alhDdFNYUVR0V1pla3RQNVAwRk1QRnlobjllVldDcjRNbXlQWW8xT2VMQ1pCc25vcXktOWdJLWpwRElGQWhiS3REYV8yLU1TSnNmYllBcnpENmZMQ3NCX1hnOHF4aTlwcXlUTnJGVUtOSGpINi02Vzh3cndVM3ZKWVBRVy11b19mQ3c?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "O Jacaré"
-    },
-    {
-      "articleId": "gnews_c1bcad52e9b2a499",
-      "headline": "Influenciadora internada com dengue grave precisa de doação de sangue em Goiânia - G1",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-12T22:50:42+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNmJhaDEzUy1qOU5ETWlTWGtTVDZuQ1VIbXlHVWpfX3FRLU80ZDI0U2wzTkh0WGV2T1JBeWVUekFDV1dMdFRQRDhtNWF6cmZnN0EzeFBBTHhxRlVzRG5mZ3RzeGlvdV9fbmIxMzNkVF9DMmRMMDlzeDNnbzBrOFZpMkF3T0xudEQ0dmpneUFSaVFPWHBnVklSTHpwQ2R0eGpldmZBMUI3aTdYUGtOZk94SHVoakQ4aWpaaVdKTW90NVFyRnFrbk16ZThBOURLOVpzeWR3a3lqTlg1TFVSZS13blh0d3pOaEpVWlJodkI0SXNyeGPSAfMBQVVfeXFMTzZiYWgxM1MtajlORE1pU1hrU1Q2bkNVSG15R1VqX19xUS1PNGQyNFNsM05IdFhldk9SQXllVHpBQ1dXTHRUUEQ4bTVhenJmZzdBM3hQQUx4cUZVc0RuZmd0c3hpb3VfX25iMTMzZFRfQzJkTDA5c3gzZ28wazhWaTJBd09MbnRENHZqZ3lBUmlRT1hwZ1ZJUkx6cENkdHhqZXZmQTFCN2k3WFBrTmZPeEh1aGpEOGlqWmlXSk1vdDVRckZxa25NemU4QTlESzlac3lkd2t5ak5YNUxVUmUtd25YdHd6TmhKVVpSaHZCNElzcnhj?oc=5",
+      "publishedTimestamp": "2026-12-13T04:37:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUnJ0Tk82b2NVcDBiQzk1b19BRGlveHF0RkFLZ1o1V2tMTEhhY29PWDN4dWg3NDl0RlZzZjVHd0ViN2Fmay1DSjhVZUpkODlpS003cnFiLTJKSkRWQm1JcXlTTzlJUnBURE5hb08xT2F5aE5NVDVpQ0s5bUtzbC0zckZpUm1zNUlSSVVqalVYY2hXTlQ1TzhOUkl6aVBkb2NZYlcxdDUxWkwwN2ZNck1NTGh5SGlLM2NReFhmQVo2UW5DMUdSY1FmR3pTZU1JcXV4dExRVlctei1TV1pLY1I3M1Z6dzJEbnc?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue"
       ],
       "locations": [],
       "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "G1"
-    },
-    {
-      "articleId": "gnews_1709fad99f7992e5",
-      "headline": "De Espanha ao Reino Unido, gripe aviária impõe confinamento de aves em vários países - ECO",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-12T21:02:57+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTzBoMzloWlNJbjkxN0twSFp3bXB4ZGx6T2JwWmpJTXJockgwMkF3SGpYeWlQaWRRQnpqQzB5U01Wb3dhQmRmdVFNY21EMUkxazd6cEhfbnpTOXplQTdZUjlvM2dnajZ2SDZiUURkcHNtanJuM1hlVGs1N2hYNUpoVTI3NVBmVGRqUWdnX2FfeTFwbXFPWEY1NWhpNlZmNnRMTzE0V01TYXNsVVNadlJKNjM0RkZmZw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Influenza",
-        "Avian Influenza"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "ECO"
-    },
-    {
-      "articleId": "gnews_316f8a3b959f2c0b",
-      "headline": "Hong Kong proíbe importação de carne de ave de Trancoso devido à gripe aviária - RTP",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-12T20:45:23+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMWFoTVlQNllnM0R6WVlSZHNEYlBUN2VwTF9MZ0JUNXVSRGZ2T1FoSEptZWxpMlJBVkZYVER0WHRKbzRaQWtOR0ZXYmhwOTFKWUcwcEtrRl9KOWd1UXIyeTRZWkdNZ25pTTBNcTBraEliV3hKYWJma08zSDFfQktiUnVrRTZFQnVuLXNGTW12NUZDXy00cURTaTBJVFZjOTJwTDVBd1FLUVZPYzNOUVJJSUV6ZFFQSDlTWUlKTWozSmR4Zw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Influenza",
-        "Avian Influenza"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "RTP"
-    },
-    {
-      "articleId": "gnews_ebc261d4a7966327",
-      "headline": "Pará de Minas está entre as cidades com surto de sarna humana: Secretaria de Saúde garante que não há motivo para alarde - Rádio Santa Cruz FM",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-12T16:45:54+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjM3ByLTBuTTB0RmVNVWV0Y25GdHMxRnpsOUhYZXFNaVdsTVA2UzBITFhVdFloZmtoQk15S3JFV3hnSjJaSEFUalMwbHFUTHhibE9ndHEtTGZLMGVlbEFpZ21ad1JfN1QwRzZWZWdVSQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
+        "Paraíba",
         "Pará"
       ],
       "dataSource": "Google News",
-      "sourceName": "Rádio Santa Cruz FM"
+      "sourceName": "Portal Ponto PB"
+    },
+    {
+      "articleId": "gnews_aab5f69b87a172ee",
+      "headline": "Dia “D” de combate à dengue mobiliza população aracajuana - Prefeitura de Aracaju",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-13T01:48:50+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUpwa1JWZTRDWUdKOXJvY2ZoU0R0eXNYa01DNThyOGVUWTRUYUpGQzlhVFd6cWJSWFQ5R3dkYnpudUZYMTI3LWdzSS0tb05FSjQ1VXJNdWtEMmR4ZmczQTZfdE9wUkg1WW5GRjBIZ1BHem5Hc0RUOXgzR3VXVWdQdWRTZ0ZWcW93S2R5LVM5NzBneUtmcFFWdHdOczQ2Vmk1?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Sergipe"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Prefeitura de Aracaju"
     }
   ]
 }
