@@ -1,33 +1,109 @@
 {
-  "generated_at": "2026-12-17T00:22:52.407463+00:00",
+  "generated_at": "2026-12-17T08:10:55.152711+00:00",
   "date_range": {
-    "start": "2026-12-15T00:22:52.407463+00:00",
-    "end": "2026-12-17T00:22:52.407463+00:00"
+    "start": "2026-12-15T08:10:55.152711+00:00",
+    "end": "2026-12-17T08:10:55.152711+00:00"
   },
-  "total_articles": 39,
+  "total_articles": 40,
   "state_summary": {
-    "Brasil (estado não identificado)": 22,
-    "Pará": 5,
+    "Brasil (estado não identificado)": 20,
+    "Pará": 7,
+    "Sergipe": 4,
     "Alagoas": 4,
     "Paraíba": 2,
-    "Goiás": 5,
+    "Goiás": 4,
     "São Paulo": 2,
-    "Paraná": 2,
-    "Sergipe": 1
+    "Paraná": 2
   },
   "disease_summary": {
+    "Dengue": 13,
+    "Mpox": 14,
     "COVID-19": 1,
     "Measles": 2,
-    "Mpox": 16,
-    "Dengue": 11,
-    "Avian Influenza": 2,
     "Influenza": 2,
+    "Avian Influenza": 2,
     "Chikungunya": 1,
-    "Doença infecciosa (não especificada)": 6,
+    "Doença infecciosa (não especificada)": 7,
     "HIV/AIDS": 1,
     "Yellow Fever": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_71a8b02360896d31",
+      "headline": "Dengue ameaça América Latina, e El Niño pode piorar cenário, dizem pesquisadores - G1",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-17T07:00:01+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMFhlbFRVQ2FFYlZGYk5WUWdwMlhmR3NWQk5lSTA3Ny05bGVzNmhXbnpnRUthcTBneWRlVHQ4Ty1Lb1NkLWc3MDRwOUFEdDlzbk96MnVFcmNscVluVGw0c1U0TmhmY2taMHJWQTZzdWdIZXF2ZkxaQi10cHl2UGdld2tWNlo4QmlvdXVwOGhaUjB0bnpfekNZSmtKcTdQcFVfTVQya1kwY0h6cWZIYjZ3ZVpDaS1QWUh5V1h3ZUw4c2hvZVZ3VElpd1ZB0gHYAUFVX3lxTFBDZmRsU2tKTElURTZVYTRESllKUlBlYUlZUGhfajJzbzdaNjNuV1lfV05XdEpjbTJKejVsd0JqZVRraTJKOWs0NUVpOHRsLWg4ampqZG5xUW1QUFh5YXh3VEstSk94NHNGMWFaeFliLWE0YWlmRFZiTUR4M19NMC1FTmFQeVZBeUhyd0E3UEh0WDdnRVhYNmFEWEhaaDkzWndxMXlzNEZwaTBObHhFa3lDeWRXWmx6WXhlSTVCSzZDalI4VkVOS28xaU9hakQxMGFoWXZQNXBVaw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1"
+    },
+    {
+      "articleId": "gnews_b28c5a00cdda9e56",
+      "headline": "Vacina contra Mpox: governo do Brasil não tem prazo para novas compras - CNN Brasil",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-17T06:34:06+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGpkaXItRVQzSk5kMm9OZXRaS09zRVFNUndDeXNaSG1xNGdkb215eFNGbHpnX3E5bFVFZXNzdGNnVTFLb2djdEZKeUljWUFFLVNSSU1ZZEV4VjhQTDVMX0VyVE9wMlk0SVdDV1Zmcnctb3k3UE5VTlQ1RGNwZ3FWT2xUM2NUN24ySFVGRGRPMVZ6M1ZnLWNSdUJORmFQc0I1YWtWUTBiMi0?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "CNN Brasil"
+    },
+    {
+      "articleId": "gnews_28c881c1222ae67c",
+      "headline": "Lessons For Malaysia From Brazil’s 2024 Dengue Epidemic - CodeBlue",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-17T03:38:57+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjFPY2FjYUxPaU96dlZPOGNtUXRCOGpGQzZFQnp4TzhKRVM4Tks0LThJOTBHNWszQXFaRS1HanNqSGs2c2hSLXNhbzM0Y2NpVUR0VUItcTU2eVAzQVY2YVVzY1ZOM1BCMkNPV3RUQ0ppTURGcFVFZU9lcnUwWWxYVUg5RGtPSWducmtLc3o0VndKbGx2ekJQWUVxQXY?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "CodeBlue"
+    },
+    {
+      "articleId": "gnews_3a93e984a8c23c62",
+      "headline": "Combate à dengue (LiraA) - Prefeitura de Aracaju",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-17T00:05:01+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00VHd1ZjJVVXhXLW80dWVMY2ZFWFJNNEVqTjlpYl9Uc3lwSkR1MDA5ekxOVnRiU0V2Y2R1NUVJQzBrczNoLVZFNnpGNmk3Uk1HT1FQelFCSkl2V2kxcVh0bUpCV0MzQlZoQklpUlRJSzNYU0FqVVE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Sergipe"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Prefeitura de Aracaju"
+    },
     {
       "articleId": "gnews_dff1a176a11ef788",
       "headline": "Brazil faces new COVID wave as Lula government carries out health cuts - World Socialist Web Site",
@@ -86,25 +162,6 @@
       "sourceName": "The Straits Times"
     },
     {
-      "articleId": "gnews_fb9863f651331767",
-      "headline": "Brazilian director’s death at 30 puts mpox outbreak in spotlight - Internazionale",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-16T21:01:48+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYm1BSzdnemw0NG5xU1R1WXRzLTBZY1dHSXlkbUQtSFppUTBabjRCR08yTnctelE2U015SE5UWmM3blNEVURva2QxMmV4a1dJeXR3Znk4a19sMGhyaWNZUnQ3Vmt4OS1LS2VaLXZ1STdMYUtScmwxX0xvOXJJQmppYTBxbXQwQ2FMVVVyaFFhV1R1NVlreVlNVEpjOVBGRVFKMGkxVE1wajR2WDQwcUgwbkE1V2Q5ZUFVdXB5UzY5N1MwSVBzOGZZ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Internazionale"
-    },
-    {
       "articleId": "gnews_e3ea17cf4e4aecf5",
       "headline": "Mpox: Brasil chega a 3 mil casos em 2026; o que explica o aumento? Infectologista responde - Brasil Escola",
       "headlineTranslated": "",
@@ -122,25 +179,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Brasil Escola"
-    },
-    {
-      "articleId": "gnews_0748ba25d3660bd3",
-      "headline": "O que o El Niño tem a ver com o avanço da dengue pela América Latina - Folha de S.Paulo",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-16T20:44:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODNmZGxpWEFMZklGSWo4NjhHSnNTT3o1aTBjWGU4SmFkQTREdmVTZkw3Y0pxQl9xSms5YWJQTk9OR0taME1tWlR2d29CVEloMUxWdFA3bk9lYUFRZ2NLM3ZRS0x5azRQb3dxMy0ycHFuNlJ1VUxaeTR2NFlhMjBHRV9ETHN3YnNRNTZJVy04V2N3T05CZkJxU2djaWM5eE9VNHM0WTgzUmVrZUJTSHVobzNqUGY1MzJ1YUpmX2J1VUd2M2h3Q3laVg?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Folha de S.Paulo"
     },
     {
       "articleId": "gnews_f734e2c48028c9d3",
@@ -229,8 +267,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN0VJbmI4WERXYkZqLXU3eVdFUFhFQkRZeGxRRU54YU1JUjE1LVlDY3VJX1pzb1QtZlQ1X0tYaEw2RUFMVV9QdGJVcFR4WG10cUdfQVRKNWkxN1pMeHJPdHUzQlhkc29ZUGJoenBkb00tS09pRkw5Y1RGeklhd2lIOTBrSldqX18zZk1sVUVkVHA4b3lOTk4xOVVzYUVoSFphaWRkV2NsbGJ4NnZM?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Avian Influenza",
-        "Influenza"
+        "Influenza",
+        "Avian Influenza"
       ],
       "locations": [],
       "states": [
@@ -249,8 +287,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiYW1WemZoYktuOEk3SEhuZWtpOTJxN1RETUF5ek1obFZVYi1NbTgtLXhGdXhVX1BIRVBwRXdVVmM1NHluMmJ6UTVkWG04bDNsdVhUUm5OZGVWX04wWkd6NEFMalpzMVZpcXR1N0dtYw?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -337,6 +375,26 @@
       "sourceName": "BNews Alagoas"
     },
     {
+      "articleId": "gnews_c7da8358dd7fca16",
+      "headline": "NOTAS PARA RÁDIO - 2 DE DEZEMBRO - Prefeitura de Aracaju",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T13:07:56+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd3l2Z3pVbHlNWDVOdTV2enBiS3RUZjMyclNFdzdnSkM1NWFpcDhSNTJtVDVFVENtMzJ2MGhWMm9MbHZCWlg1dnExU1BIUmhiVVNWb0gyMUdkTVB3WHl3TWdCa1JMclBKZE1pUFV0cDhfdXBoMDNvelR3ZVhjeWd5VA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Pará",
+        "Sergipe"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Prefeitura de Aracaju"
+    },
+    {
       "articleId": "gnews_b0dc55148b5913f9",
       "headline": "Motocicleta roubada: Dois homens presos no Benedito Bentes, em Maceió - BNews Alagoas",
       "headlineTranslated": "",
@@ -403,8 +461,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQek9CdVNYRklLOXpIWDJKcG4zN1gxeW41U2c1VDA3Wks4Q1o3QWhrVmlobzJMbFhfdVA3UGRqR2FFVTRMYkdqRGNENTZBRDBjLVdMYTgzblZLZ3pCMzNacXA3Vng0Ymd5UXpqb3pJZHRndEk0V0NTTjY1ZUV4Z0pZZkFsd1BRb25ta0ZkOXVaS2toMWkwS25YZ1kydGJ6b1NnSzNoaHNkYkw5WkRNaVotbUZSZlJwMkJxUHMw?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Avian Influenza",
-        "Influenza"
+        "Influenza",
+        "Avian Influenza"
       ],
       "locations": [],
       "states": [
@@ -431,6 +489,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "BNews RN"
+    },
+    {
+      "articleId": "gnews_9f2b6b9e25470c40",
+      "headline": "Combate à dengue - Prefeitura de Aracaju",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T10:01:22+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QRE5fOFVvZ2NKcEhKRGpXd2VYNGZIU01GeDZ4RGR5LUoxSUdVdHpucWFfSUI5SDNUSU55TG1PTXRtOUJkbjFDRXJUeFFtYmhiMERxYjdOdkc5ZlZCTXlBOGxwM2lPY3RhXzBuaXVUYWE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Sergipe"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Prefeitura de Aracaju"
     },
     {
       "articleId": "gnews_f8819a7022e62672",
@@ -681,25 +758,6 @@
       "sourceName": "Diário do Município Anápolis"
     },
     {
-      "articleId": "gnews_74a9557296df34c7",
-      "headline": "Anápolis está entre os 10 municípios de Goiás com casos confirmados de mpox - Diário do Município Anápolis",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-15T14:06:19+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSnZiWWszWGJBRjNWaTZNNVppWFFrWEJoMV83aFUtZUFLSjJYbHgtRFJQcWtjWmVtQWY1QllvWlJZTlBXMVRTS0lMYjZZa0FpVDBHOUtwT185ODVuTDVVRGR6b283NEFzV090VUVheW5lc2h3Umlsb3U1dUNqVkN6cmNUNFlMY3VPNEdDSEwzYmtiUlVEQVJYd2Y4T01pNlFnVEpsVHdjYWpELWgzczZvZjJSdUMyVExQc2RJ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Diário do Município Anápolis"
-    },
-    {
       "articleId": "gnews_1bf41a3629b0a08b",
       "headline": "Vigilância em Saúde alerta sobre possível aumento dos casos de dengue Cachoeira - Radio Fandango FM 102.5",
       "headlineTranslated": "",
@@ -719,25 +777,6 @@
       "sourceName": "Radio Fandango FM 102.5"
     },
     {
-      "articleId": "gnews_d7d94c88e391cc5c",
-      "headline": "Mpox: com morte em SP, Brasil chega a ao menos 4 óbitos confirmados em 2026; saiba em quais estados - O GLOBO",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-15T13:25:46+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbnVYSWZlTjVMaDdsX00zMEx0c0ctNzhUQy1pN3U4d0Nxelc3LVV2aHZscmhqOFJ6TGl2bG1mWWJPQjVWR1dlamdQcXVSLUJuTjkxSDhqcGNNblF6T0ZpcmtBdGFEeG1GS3BQVWVSWTdwQTBuclpoNmZneHhlUGMyOEQtT0pjZ3NyZ3JUeVBkQW1fUV81MDQ5eVJYTG1fbXRoWnV3UEh2T0NtMjlVSU9TQmR3UUdYektwM1RPeU1NdU1uekNyQm1ZU2kwd9IB2gFBVV95cUxOZ0dhVEFGTXBuMGU1VmUtbnNVQW96dlJfaFRxQjNKUXpRUHZibkhpRmRralZYWGhVMTdOSzBZblVTUWR5Zm1iT19sRWRVU3gtbDdiYmlQMFI0TTV3VUFIOWlvajB1MzM1R3dJRlRmdmhlYlE5aFJ0Z25YUVRSMzRpOFU1Q29NdVNRQUNLa3ZNNkdBMGNUVkNVaWw4bkk3TEt1aUVKeGFJd0IxN3loODQ0NjhHaWlZalI4ZjFaWU1sbnZxNEdWbXgwWDJDV1RKZk11c3U2TUt1NmhoZw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "O GLOBO"
-    },
-    {
       "articleId": "gnews_56309309b6f54a5f",
       "headline": "Férias: Paraná alerta para risco de sarampo e febre amarela e orienta atualização das vacinas - jornaluniao.com.br",
       "headlineTranslated": "",
@@ -747,8 +786,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVUh0M3kweXZSRUVYamFoVWlWX2VXZUpkUk55d3VzMlF5ZmRUeklRQTFTWGJlSS03S1Y2eFRnakQ0bHpCWjVocjNuZWRYRnB0dWNwNlc2Y1EzLWJLNGlndzlTdjN6RHBtS2VzRGc0bksyLU9DTW9fM29GY0hDWTVEclpuOUpiY0FTR3g0QktsQldSSHh0QnhQZGR4dzhZMWZsQ19nbGUwWWRKSWlwakE2WDlPN3U2LWlkM0JwdDVKYzZhZUdpYm5KOVdHNTMzUmZw?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Measles",
-        "Yellow Fever"
+        "Yellow Fever",
+        "Measles"
       ],
       "locations": [],
       "states": [
@@ -757,25 +796,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "jornaluniao.com.br"
-    },
-    {
-      "articleId": "gnews_4bfbfae79c08bca3",
-      "headline": "Dengue em 2027: o alerta do El Niño e como está a vacinação no Brasil - CNN Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-15T08:00:21+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3RUY1U0NGpWcUtlWDl6MXptbm5QZV9rXzdtWmdCdzR0dFQ4VC02RGhBekhBN2NzdDhtcHV0cnZWbGtpeVV2dzIxWjVlWVlhZ2VWYWNNc19ZQktFNDE1clhpcmE2TkFnSklVdHFKM09HWkJJRjN0N2JhYWVMdndYNmdnNUw3Y3Nfdy1Ualc2Sm8zWFo3S3VUaFV2eDFBeW9vSDFSdjBScw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "CNN Brasil"
     }
   ]
 }
