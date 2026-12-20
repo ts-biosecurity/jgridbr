@@ -1,40 +1,160 @@
 {
-  "generated_at": "2026-12-19T16:12:25.657031+00:00",
+  "generated_at": "2026-12-20T00:24:47.363981+00:00",
   "date_range": {
-    "start": "2026-12-17T16:12:25.657031+00:00",
-    "end": "2026-12-19T16:12:25.657031+00:00"
+    "start": "2026-12-18T00:24:47.363981+00:00",
+    "end": "2026-12-20T00:24:47.363981+00:00"
   },
-  "total_articles": 72,
+  "total_articles": 58,
   "state_summary": {
-    "Mato Grosso": 2,
-    "Pará": 21,
-    "Mato Grosso do Sul": 4,
+    "Pará": 19,
+    "Mato Grosso do Sul": 5,
+    "Mato Grosso": 3,
+    "Brasil (estado não identificado)": 21,
+    "Goiás": 14,
     "Paraíba": 1,
     "Acre": 2,
-    "Brasil (estado não identificado)": 23,
-    "Goiás": 23,
     "Espírito Santo": 1,
     "Rio de Janeiro": 1,
-    "São Paulo": 3,
+    "São Paulo": 2,
     "Distrito Federal": 1,
     "Rio Grande do Norte": 1,
-    "Pernambuco": 5,
-    "Amazonas": 4,
-    "Paraná": 1
+    "Pernambuco": 4,
+    "Amazonas": 1
   },
   "disease_summary": {
-    "Dengue": 33,
-    "Chikungunya": 5,
-    "Measles": 6,
-    "Doença infecciosa (não especificada)": 7,
-    "Mpox": 19,
-    "Leptospirosis": 1,
-    "COVID-19": 1,
-    "Yellow Fever": 3,
+    "Chikungunya": 9,
+    "Dengue": 29,
+    "Measles": 5,
+    "Leptospirosis": 2,
+    "Doença infecciosa (não especificada)": 6,
+    "Mpox": 10,
+    "Influenza": 2,
+    "Avian Influenza": 2,
+    "Yellow Fever": 2,
     "HIV/AIDS": 1,
     "Zika": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_661efbd3fc5c8ec3",
+      "headline": "Mato Grosso do Sul prepara força-tarefa contra dengue e chikungunya - MRNews",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-20T00:05:07+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWJOR2RMWFY5SllGNUVPRU9BOTlvUlIxeFZFM25HRnlCVEhRVkNscFpIV1VwUjh2REJtMkw0M3NhTFFIb1oyV2dSUkhPc2wtWXRWV3R3LWJELXVRSEpOQWtYTDRla2VmaEhGOUlrX0phUE5FQnBQRzBZMlg1VU50N3U4RkVDRHRtUEFXMmpyTnluS0JNUDdXWUlPQ0R6TEF5RkVVRU9hSjVzX2xPM09TeA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Chikungunya",
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará",
+        "Mato Grosso do Sul",
+        "Mato Grosso"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "MRNews"
+    },
+    {
+      "articleId": "gnews_ebb30665c0670fde",
+      "headline": "MS prepara força-tarefa contra dengue e chikungunya em 79 municípios - Folha MS",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T22:25:04+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3lrNVp2a3pxRzJhTkhxNDFVdXZhbm56YnZxcmJ6SFBpVXA2bWNmRTg2aHZxanRVcVJrZGxGdUVhNVRMTFhGWWZVdjVRZmtBeW1FMXpwUjkzZU43ZnE4RlRyNzhXUEpuRUN2X1plQU0tSlRBQTU4TnZyamFKRHRKLUtvRGlXZk12cHY0eWV1c2pZaG5TVDdubjV2Y05TLUwwbzZRMVdR?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Chikungunya",
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Folha MS"
+    },
+    {
+      "articleId": "gnews_62eb567820238722",
+      "headline": "Pior surto em 35 anos: mortes por sarampo nos Estados Unidos sobem para 22 - GazetaWeb",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T22:23:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmVyNTB0SHB5cTBKMHR3dmNqSHA5cWo3R3pYM1Ewam5oZDJRbk5GNmFsY1ZyclhiWDlHWlY1eEZ6elR5RkVtSmJpZDJxdmx2dHJDUU5JZlR5V3NZX1otekxPXzllN0tqQnpYWFh5U1RBM0tpNm8wYzA1WW5RanN0X3B6Mnp4U3F6NDl5bzZUckNGUzI5ZzFLUmk2aTd2N3VlOVhwak5nSFFXajBLX3lNc25fRmbSAbwBQVVfeXFMUDRJYmtqTFJNYTdlQ09SbTFKb1VSb05tS1JoTERrNFhtWkY3bnptN2xVeU9EX3NBcGpRVFQ5WmtBWEhKU2k2SVZGcU5pM0hRMGh1ZzBLbFloR0Q1UnNsQU1aOUVkc1VVUHc3a1lWYnhzZlk5XzNtaTU1eHRkbk9qYTVVZzNqLS1vR3lhTDZoVjVrMGdVSlBNSU1HN3E3bXNPb2R0cHZ1bGhDR0hkREpqa3RFWFZQRGpLc0p0U2k?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "GazetaWeb"
+    },
+    {
+      "articleId": "gnews_0e702ec69b63d28f",
+      "headline": "SES organiza força-tarefa para enfrentar dengue e chikungunya - REDE BRASIL DE TELEVISÃO",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T22:18:05+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQXlFWUZGVC1vSTI5NndyTUN2R05TNnlaVFZOQ1hjaG5qOHBlVmZidWZNS0wzbG10RzhMcV91anM0RU5zcWJtV0ozc3JySGdPMUtXcm56aUZxdzczWHF5bmo2RFlFaHc0eDlMVG5fLU84WTVBemM1Y0gtaS0ySEZ6TU1zcE0wZUVsTUMxOVZDV0Q0a0tDYVk3aEVhaw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Chikungunya",
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "REDE BRASIL DE TELEVISÃO"
+    },
+    {
+      "articleId": "gnews_ee1c7a4466117ee8",
+      "headline": "EUA registram 22 mortes por sarampo no pior surto em 35 anos - TV Sim Brasil",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T19:17:16+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVdXWVlwWi1LeXBjMW5uTDJYSTJPcnhnUmN2aDBJX3BCZ19aQzhZWF9MbHhWSlU1UW1QQjZZUnBKS2N0WHl0ekdwdWRlQWprcENKa3Nja2RqVjdmb0diV0J4ZlpjRktPQ0Rtd1R5Q25yQ2JGS19fQjhZV3hTNU5zYmJIRUhDdGU3czItNy1pYzNuNDN0anltRk9HRUFZZlVZUV91MkFKNUd6M0NxZ0E?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TV Sim Brasil"
+    },
+    {
+      "articleId": "gnews_807ae29e0d8e85b6",
+      "headline": "Combate à dengue e à chikungunya começa dentro de casa - Curta Mais - Goiânia",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T19:03:04+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVdzRE9wemI4WmpUWFBQdUdreG56ak9HY2xiaHVFN3BYb05MczBsQV9fY25vcExQc1A5enZuRlNQYl96OWJSQmNuN3pCZzNmSDFQTzctOGRWblE2dHJGTG10TDdTb3JwM1I0Mzl2bGVLSktIU0FuVVRiR3pubFlGLTRaUmZTNk8zY1hqeHU4dHp2UQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Chikungunya",
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Curta Mais - Goiânia"
+    },
     {
       "articleId": "gnews_c677f3c051a841b5",
       "headline": "Chuvas elevam alerta para dengue e chikungunya em Mato Grosso do Sul - Capital News",
@@ -45,17 +165,36 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUk91VUJGeEhFdk1UNjBUdEVLRUVEdDZqMVI3NWxLLWRYaGRxdGRhSFdWZ09wbjhFRkVXQVd5QjNLMkR5M1gxVEhrSnUtVkJQVWFwSkU3WGx5Z3Z0ZFljSEVYcElkVVpzRkZGb0ZsVFBBTFZMeHJiU1lZLTlRLTRKS2VhajhkNDdBWlFfellFZTJVdzRWZEw4MlMyQm9fTGpjdm56dG9YWmVMMmpSWnVnQ1U5RHI3V0Nsb09LZTZtQUJ1R3lWQ1duOGNzSFpYMjg?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Dengue",
-        "Chikungunya"
+        "Chikungunya",
+        "Dengue"
       ],
       "locations": [],
       "states": [
-        "Mato Grosso",
         "Pará",
-        "Mato Grosso do Sul"
+        "Mato Grosso do Sul",
+        "Mato Grosso"
       ],
       "dataSource": "Google News",
       "sourceName": "Capital News"
+    },
+    {
+      "articleId": "gnews_123adbd432e7ed9e",
+      "headline": "Alagamentos aumentam risco de leptospirose no Alto Tietê - avozdocampo",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T15:00:21+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnBUOTEwTXNsZ2wwWVlwY2tQRkwzaHFrR1BIb21Ga0gzV3NlZWs1amJfaGRHZlpnaTJhRWc5Ykw5YzFwREd1WnVLeVloYlNQN2Z1eUJMczVPMld0TzlOR2JrdVdLejgtNWJhd0pvRXhwVV85V1R3dTcyaHdzWjFqREp1YktwWG1iSDJMLU9oWTRuUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Leptospirosis"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "avozdocampo"
     },
     {
       "articleId": "gnews_974001ba5d0d69ed",
@@ -71,8 +210,8 @@
       ],
       "locations": [],
       "states": [
-        "Paraíba",
-        "Pará"
+        "Pará",
+        "Paraíba"
       ],
       "dataSource": "Google News",
       "sourceName": "THMais"
@@ -154,6 +293,44 @@
       "sourceName": "DN Brasil"
     },
     {
+      "articleId": "gnews_0d621648f432c425",
+      "headline": "Escola sem dengue apresenta saldo positivo - Agência Minas",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T06:04:15+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3FyOHlSbkhINWV6UjYxakFwUjJPdmNhN3hiQlAyRkxkM1h2ZTVtODZCaWlBal81S1lyWkR4VUhCNlpJWTlWVmVfakh3eVFrMXZUdm5lRF9aWmRSNGp3Qnp6b2M5aGdfTDhfZVNsbGwyQ3ozb0dpQVRHUWZnNGZCZWk2c2xVS3ZPaTVGY1VtNVZWMGpNT0E?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Agência Minas"
+    },
+    {
+      "articleId": "gnews_692447abe643d495",
+      "headline": "Gestores definem estratégias de combate à dengue no Norte - Agência Minas",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T03:47:26+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkhKYXZKTURsQ3M1UTBWYVp1YmlwMm1yREM5WlpfX2lxd1pkRDNFLXZtMUtmMVV0N0c3cTRJZE9tanF6WnRvdXZ3YmNBazlfYjJwaldJVEJMSlRCajRQWFNWcTZ3TkJEakR6T3VKdmVleFh0ZUE4eGdDUFdxODJ4Q3Ixd3hDb1dUSW9fdTRsU054STBHT0hMMmVDN1FjZ3JQYVM2NEpZQjRfQQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Agência Minas"
+    },
+    {
       "articleId": "gnews_48c5f8bbe655f457",
       "headline": "Casos de mpox sobem para 34, mas Goiás vive estabilidade em meio a surto, diz SES-GO - O Popular",
       "headlineTranslated": "",
@@ -167,11 +344,31 @@
       ],
       "locations": [],
       "states": [
-        "Goiás",
-        "Pará"
+        "Pará",
+        "Goiás"
       ],
       "dataSource": "Google News",
       "sourceName": "O Popular"
+    },
+    {
+      "articleId": "gnews_fb4322bfcdf84fa1",
+      "headline": "Gripe aviária — a produção e a segurança dos alimentos, por Rui Fortunato - Jornal O Almeirinense",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-18T23:35:54+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkhSOFdsV0drdldjQ2hpMEUwVC1OUUQyd1Fsd1NpcVItbHJvYi1VeU5KQW1MOGpONlhSaThJWGsxWml3eWZoSkdkTjNZYVdTOGlId1BGZ1JvZXZTaGtYTlZZeE9NTUZucGZXZG9RQzZybGppX3JOMTVjS3ZWYkMwdGlvbDFwRjZxWHc1YmZENndtcWZzMVJNTmpWaWJlQUt3ekIyZnVzd080dHVGUC10Mw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Influenza",
+        "Avian Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Jornal O Almeirinense"
     },
     {
       "articleId": "gnews_9fe5028a6c0bca23",
@@ -212,6 +409,26 @@
       "sourceName": "G1"
     },
     {
+      "articleId": "gnews_d23b9d44dbede99c",
+      "headline": "Gripe aviária leva DGAV a reforçar alerta aos columbófilos - ODigital.pt",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-18T20:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HRlVJVFg1eVhZR01McGx2UXZrQ1dCcllvOUl4ZjZTcnp0c0M2bE5SZUwtdklGbE55NksyYnFWeE9qaUdJTVA4ZF9JZUtMcjJOYTZvZG9EQ2VNR3lBNmVtenh4ZzdDb2JqRkc4Y0xFVVM1dw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Influenza",
+        "Avian Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ODigital.pt"
+    },
+    {
       "articleId": "gnews_b80191013a085d21",
       "headline": "Rio de Janeiro mantém alerta para alagamentos e risco de leptospirose - Agência Brasil",
       "headlineTranslated": "",
@@ -225,30 +442,11 @@
       ],
       "locations": [],
       "states": [
-        "Rio de Janeiro",
-        "Pará"
+        "Pará",
+        "Rio de Janeiro"
       ],
       "dataSource": "Google News",
       "sourceName": "Agência Brasil"
-    },
-    {
-      "articleId": "gnews_d58570fa469a716f",
-      "headline": "A covid voltou mais branda – mas está acelerando - Brazil Journal",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T19:39:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEQ05oSnFuMFhRRXlDVzREZ0dhS0pxSDZlRFRIVTl5NGJkUHUwUmplbFpVbEw2S3RSdlhTQ3BIN2stcGRGNkJYWUV5OWF2OFBVa1R4WkJnTHl6eUNjMjRpeFhQRDZaY3Zqc0tzTk0wNDFPclBIeGs4d3FVd3Y?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "COVID-19"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Brazil Journal"
     },
     {
       "articleId": "gnews_5564fe59eec32292",
@@ -303,8 +501,8 @@
       ],
       "locations": [],
       "states": [
-        "Goiás",
-        "Pará"
+        "Pará",
+        "Goiás"
       ],
       "dataSource": "Google News",
       "sourceName": "Diário de Goiás"
@@ -338,8 +536,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOREFCWnQ0cDAzYW4yMXJIaUpWX0xHUm9tY3ZTTkp5SHBSRncxRkRuX2R0TW9uWTZBNTR3Q3B2MW83Z0k3OFByTnhYOE41Ym9VOVNqNl9ROEpJOHNoMXoxVWx0N0FqclZ6Sk5xbGpUbXZLX1c1R21sNFRDRGxDOEZJVlpuMk44UW1rSU44bzAxdU5UcUI3QTktMU5KaHdkQnBNZ1RvclpCbWN6OWp3SHlDa1RSNkE3c25H?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Dengue",
-        "Chikungunya"
+        "Chikungunya",
+        "Dengue"
       ],
       "locations": [],
       "states": [
@@ -362,8 +560,8 @@
       ],
       "locations": [],
       "states": [
-        "Goiás",
-        "Pará"
+        "Pará",
+        "Goiás"
       ],
       "dataSource": "Google News",
       "sourceName": "goiania.go.gov.br"
@@ -407,6 +605,25 @@
       "sourceName": "G1"
     },
     {
+      "articleId": "gnews_f659ca0ff4802c7d",
+      "headline": "O Brasil registrou cerca de 3 mil casos confirmados de mpox em 2026, além de cinco mortes, segundo dados do Ministério da Saúde. O aumento das notificações levou as autoridades sanitárias a reforçarem a vigilância epidemiológica e as orientações sobr - Instagram",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-18T16:23:03+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByYk1TbUx5SURuME84V250TVVDbzZXZmV2bHZIM0FNUGg3LWJ1b0VkSFN3OW1hM1ZVajV0UkJQc1RYb1F6WU1yRjZZNnkzTTlRcVE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Instagram"
+    },
+    {
       "articleId": "gnews_976a80b0ba0ed26b",
       "headline": "Ministério da Saúde inicia distribuição de 25 mil doses contra mpox, comunica Agência Brasil - Agência Aids",
       "headlineTranslated": "",
@@ -416,8 +633,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa1JZQ0EtbHhBY0szOUd5LWpCTllSZDdTVGpmdkFkMjVHQlJhaHlGZnFOU3dfNlh3TVlXMnVCWkpaMWpHSWdOejBHU3VwMnk4eHhYbHQtb01FcEhNb0NOelpVcUU4NzBIbXpGRDA5d3FrVERBb0FzNHBaaWVKVkEtd3FsZ0dSYjRIdFRZSHpVSzk4bnp5dEp6N1luWGtCQTVMMWNmRkVWTXVYdHZRMzRvd2NPb0s1SDBjSVZMRm5OTmQwSDNlTUpr?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "HIV/AIDS",
-        "Mpox"
+        "Mpox",
+        "HIV/AIDS"
       ],
       "locations": [],
       "states": [
@@ -497,9 +714,9 @@
       ],
       "locations": [],
       "states": [
-        "Rio Grande do Norte",
+        "Pará",
         "Goiás",
-        "Pará"
+        "Rio Grande do Norte"
       ],
       "dataSource": "Google News",
       "sourceName": "Expressão Brasiliense"
@@ -533,9 +750,9 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3A5dDZuRnRpNUhQei1xY3RaMHRTR21WVlFKUE9KLUN5MThJZHZPZFZaY2F0MzhJNDVCV2VoVGRJZVdBWVBfUUtuTWVseldhVFpMYmNyMV9LV1Z3R1Ewank1aG5ZRDJmQzhkMElCR3lMeWtwZHBTTVFCakdGZVFFaFFZX200ZnoxNGpQWUVzbFVwdXPSAZgBQVVfeXFMT2QtWmtpTlVjQUtydFByWkVxdU5zQUc1NGxweDlYWXpoUFIxNmdORU1iZ1p0UlhXX0U1aU9kUFcyUm1RZWl2bUJYVXpTMlFzcWstRWRVRjV4bzR6SWZsZE9oUDF5bklYVUlWd043WjdBNWJnbDlKYVBBSzRFOVgwZEVnQ29zV0tXbWlXWHBMZTZ4SVZQT1M0UTI?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Dengue",
         "Zika",
-        "Chikungunya"
+        "Chikungunya",
+        "Dengue"
       ],
       "locations": [],
       "states": [
@@ -615,9 +832,9 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso",
         "Pará",
-        "Mato Grosso do Sul"
+        "Mato Grosso do Sul",
+        "Mato Grosso"
       ],
       "dataSource": "Google News",
       "sourceName": "Facebook"
@@ -732,8 +949,8 @@
       ],
       "locations": [],
       "states": [
-        "Goiás",
-        "Pará"
+        "Pará",
+        "Goiás"
       ],
       "dataSource": "Google News",
       "sourceName": "G1"
@@ -815,25 +1032,6 @@
       "sourceName": "bra1.com.br"
     },
     {
-      "articleId": "gnews_d02f455b7ec2234b",
-      "headline": "Ministério da Saúde afirma que não há vacinas suficientes contra a Mpox - URB News",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T10:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmVvVHJfM29lVzMwMzU3YWxmVk50eENoS3RmTUM4RFJzN2JTTU96Y3VHY1YzRnZYTzRZLUxLdXpCNXhvQnJDQzJtRkhtMEt0ZG5hTG5yVzJjR2pRQmNDSDBZa3dGVUhEV0R4QVlWOV9rLVBDd3J2a0Z1N3JWNjNzQmNGaXlpUXNNVWVDZzZMWnlQcTBJak1kUWRRWVhBdTdVeVFOMTRxdmIyQQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "URB News"
-    },
-    {
       "articleId": "gnews_c49576561fef64e3",
       "headline": "Dengue avança 28% em Goiás e acende alerta para possível sobrecarga na rede de saúde - Jornal Hora Extra",
       "headlineTranslated": "",
@@ -847,8 +1045,8 @@
       ],
       "locations": [],
       "states": [
-        "Goiás",
-        "Pará"
+        "Pará",
+        "Goiás"
       ],
       "dataSource": "Google News",
       "sourceName": "Jornal Hora Extra"
@@ -931,25 +1129,6 @@
       "sourceName": "Surto Olímpico"
     },
     {
-      "articleId": "gnews_1efe1a272f1b2b46",
-      "headline": "Campinas reforça combate à dengue em 27 bairros; veja lista - Hora Campinas",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T01:49:48+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU3QxMDNWYjdmUkdiaHVLOEZTaV9oMFV4MENvN1dMa2NyVUpsN2ZjVzREQUh3WW1FWWFmRWUzY2hFd1lLallNUExFOU0yNFFIYW5KWDQwcjQ1NjYxcnpiNUhqbXFyNkNBNTJqclZmNVozSHFkRkZSelByRXdNX2ZMeXJPeDhOUS1DTDVpZmNCWm0?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "São Paulo"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Hora Campinas"
-    },
-    {
       "articleId": "gnews_bbc9e92c49e68d30",
       "headline": "Pernambuco soma mais de 14,5 mil casos de dengue em 2026; notificações sobem 28,6% - Diario de Pernambuco",
       "headlineTranslated": "",
@@ -986,448 +1165,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Brasil de Fato"
-    },
-    {
-      "articleId": "gnews_9b0e6a1997bc834a",
-      "headline": "Goiás registra aumento de 28% nos casos de dengue e entra em estado de alerta - G1",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T23:28:12+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPemtORjNrT1RTZG5QR0FMQmFjV0tBZjBZdnExcEdpa2ZOYno0ZXMtcjZaZTVaY25ubDlJU1dWMzQzZHRsWjZoM3RGTDFZSVBLZ0FKUnNHenh2aFdWQjRRNFNIUEVDV1VmQUZnMnlubTM3TjZPRDdXQlFPY21rcWRIZXNNWEQ2VldobTFuY29LdUEzQVdIYVJGVmRVcU1wSU51VWlSZ0dCZzJZMVZzODBfdlFoTlBwRE1waDFsY3R6WTV2cVFHeE1HLXk3Ti1NdHVSYWRsMXc5SVFUbW1mcm9z0gHuAUFVX3lxTFBWOGhHeW45V2lYOHJ0eEVKSG44dWI1dmItZWJpYjNPeTQtMGNJclpIXzN6ajF5UUluU0JQc1F0OXZxMXhnaEx0NUhBN0VhQlJCV3VKVVRuaVhNRTNTZDg4OGR4RWdvTU1waEh3Y1ZFd3FtdnVncjBYckdZaE9sQS1MRHRrcG0wNk9keW5lWWhpSHFLMlBLTURjSDhmazhOMTM3YWJMa2hoYzJDc09HbmVzaC04VWFJdU1UNjE2UlVuaTZuY014dUxCdDFaeUlBYXVxYkpJcUUtVURPVy10Z0tZNlVrcDEzbFo5bmdReHc?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "G1"
-    },
-    {
-      "articleId": "gnews_ce624a24ae901e2d",
-      "headline": "Dengue avança e leva Goiás a mudar o nível de monitoramento da doença - CBN Goiânia",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T23:19:59+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMDhoTzJtUjlqaWN6R2RFVWZBVlFuckFleF9rbjllUl9ybnpoRUJ1R081NTZxclhJRlpQQlVDbUZaNlBYVXBHRmx2RGJFV1FhSEhuNlFQTXJRMUVUdlo3dUQycEhTallFczdzQ3VDMTFaTHduVXVXRlVmOThVZHNSTnNlT2VnV0txLXpCZUpfZmFLSWZrREJNQkcxRmpIX0p5eHpsV3dmaHI0ZkdFTXVFNGI4UEl3OFpId2FR?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "CBN Goiânia"
-    },
-    {
-      "articleId": "gnews_4af0e863e4258763",
-      "headline": "Mpox: Brasil tem 3 mil casos em 2026 e vacina para grupos de risco - Tribuna do Paraná",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T23:06:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMXg2cXJraFhqd0ZJYnhmWXhTZzFlc1BSbllHcVhmMHZpM2lWLXZPUGVJSWJMSnNoWi1MblVvNl8zYURKUE5pZHJQZWR5YVhDc28yUnJNZFJIX2xBOFlTdmlIZW1OVzY4ZU9HaUhLS0I0bUgzUFp2V2R1TTNpTzNJTDhremFJM1NQWk5wYXFrS09EMzRNUEZ4d05YcVFOODR2d0h4VEVLWUVyUdIBrwFBVV95cUxOSFRFd2xiWFhtUFo4ZHhPYXY4c2dkcFRUcUhrV0RjMHpYMVl2YWllUk14VVVudlpHTEdBOHluZGF2NFpac1oydk8xbHhFd0liX0txUVd4d002YXpVRlFyZ3ozbDRRa3lMU1F5VWJQSnlRSURzbzJ1MWt2WVBBZzVsOWNsS05oR0dTbWFJUllGZ2JnOUZpZ1NzNXozTDRVX19BcExHZTBkMkJmeVFhcU5F?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Paraná",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Tribuna do Paraná"
-    },
-    {
-      "articleId": "gnews_2f84c1f00ce6c834",
-      "headline": "Pernambuco confirma 34 casos de mpox em 2026 e reforça alerta - TV Guararapes",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T22:50:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWlJVWQ0ZHhHYzk0WF9GT3hfbjJ5emRSakxlM3k1dzFFaThlS2RITmRKU3UyRElpRlkyLU4zSnZTek02VjlCNmpjSUZSTnd0b2RpRU82R3IzX0hhQTgxNk1NV2JFOFRRSmJGNkpvVER4cHZRWS1fQktOUnJJcGdJbzVoZmxDQ2xKV3JjbmtYZy1rbjVteXhlZWJPV3NrTXM3MjBLZ0ZyeWpKZlNaSzA3c1dBWFl3dw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Pernambuco"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "TV Guararapes"
-    },
-    {
-      "articleId": "gnews_958e66206bd39fc8",
-      "headline": "Goiás reforça combate à dengue após estado entrar em fase de alerta - Notícia Toda Hora",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T22:50:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeWNhR1YtLUprTkpmbllrUldPeUxxbDBHNTVKWFNRV2dUV1JId1JkNzRsajRiUkJOWEJWbWFucTY2N2NMSjNTNGJld0w1YllGaDc5S2oydGZuYlZnVEI4WjlleHAzSUZUT2RtRjFRTVVXWlVDQzIzWUw2ajJqS3c4MF9fMml4SUhwUzNvTFdJYm52SGFrYU9wZlZXeTdlSllIUTdhd3RYQVZKNnBU?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Notícia Toda Hora"
-    },
-    {
-      "articleId": "gnews_8a76f033299c2a12",
-      "headline": "Amazonas registra 45 casos de sarampo na tríplice fronteira - Agência Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T22:38:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa3dMZkZnSWxQanRuTktMMnltM2plVEp0bFZBVnlQejE5WUc1WVFHb1AwMjB0VHZDaWdfbkVQMU9CVlF6ZGtGLVRLR0tSeDB2MnVydTJaZW1ISk1XMTk3dk5DbWhwNEFTV2xNSDJiMk4yNVctaDdxRlFabTJmanFPSEowcGlkZnFobFF5RUhfNzc4Ui1lZmQ3bXFLN3M4NGtzSVpjek94Tmx3SFRZVllDbHBrV0FZU0lrWlVQVGhJdF9kMHdJSTFlSHVTZGdoYnM?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Brasil"
-    },
-    {
-      "articleId": "gnews_709c8f729b8cda2c",
-      "headline": "Casos de mpox preocupam autoridades em 2026 - Tribuna do Agreste",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T22:11:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUhzYlVJRjJSNTQyMS1HMHpjSi0yYnV6SkJHZ3l3OHpaX0EteWIwSTBhbk1QRmxSQTVMNTM1ejBLa1VBSmstamhUa2w3LU9feXdqUEM1U1gwV0ZET21nX0FQRU9JTkVZb3Y5MHRjSGx4SVFGeUtBM2FtdERaTUs3TFJWaVVETnpPd1VveFBRMEN4THFOdEV4NUpHRXFGM21QdWhvNnBfYw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Tribuna do Agreste"
-    },
-    {
-      "articleId": "gnews_82b78faf66e49087",
-      "headline": "Governo de Goiás reforça combate à dengue após estado entrar em fase de alerta - Expresso 360 |",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T21:32:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWlfVHk4UnNjNkVHSUJmeHNva09rSzFORkdQT25kS1MweDczVkV4Y09PMmtaTE1mWW42ZzhTczlWb3FjY0xZaUk4R04zUjQtSzlEd3prbExVNnNlOVJBdlFPQlI3d3EyYU4xYzZ4SUpQVjdTdGJqZ0RQT0RENTh6RWR0RmJ3Wk1OMHgxWERud1JXZ2piTGJxS0syMkZDTXJfaGdvY3h5Q2lTQQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Expresso 360 |"
-    },
-    {
-      "articleId": "gnews_020bedfb58ae04ee",
-      "headline": "Dengue cresce 28% em Goiás e Saúde alerta para risco de sobrecarga nas unidades - O Popular",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T21:31:57+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0ozbWtOS0l1QXM4MFl6Q3hTMXZWUTlxYlBNRnN0UVpXTWk0bU5Gci1wWVVxOUNWVnpZMERWSklDUEZTc3UwRnRMMEJnZ2d0ZzVob2FKaW1URW56Vm9QYUUzellPVXo3dnpCSTd0eXE0bWR4ckpnaFJTeWNyRjROMm9vTnNPeWFGY1EybFZYcTM0bGhaQUNXWE11MEtYN1hTaV9LcE5HN0xBME0tSlpuZWRKaHRiVS03MzA0NQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "O Popular"
-    },
-    {
-      "articleId": "gnews_26fc600646b5711b",
-      "headline": "Homem em surto e armado com facas é contido pela polícia dentro de residência em Goiânia - Jornal Opção",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T21:19:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX3FmN2tLT3BtUTVjNnI4ZUNDUUw3NEc5UWgzdGp1TXlpYjgwNlhGREQ4M04wLWZJczVwa1BRbU9vU1ZGWk1lYU93a0xFLW5UUUVYVGxyRE96aFZWWUZvd1k3LXNGaFNaWVVYbzFPMG9RQ1NaM0tDVS1Od3dmQU13NkhLcmNzRllBa2xNcXVaZGFrZ2F3eGFPeElSSEJOOEtyYlgxVl90MkplZWU1b0Rnb3BCS3VuTHpjVlRqZGNweGlORjFyYmtIbHJLV3hsQW5HUlp2N29weTR6Y29v?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Jornal Opção"
-    },
-    {
-      "articleId": "gnews_51c35155c4f5176b",
-      "headline": "Goiás entra em alerta para dengue após semanas de alta nos casos - O Hoje",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T21:06:39+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2hFQnhnVHdkZzdKOHEtWWJjaVRHQnRVZGdieFNXWXNTeU5veklxaVFkcEtWSGVoV3dDaFFSdFRTaWRCR1ZHOTdlZEN6cFFRX05xLVc5TnhlVk9LRWVvd2dVVFRPajhiTmd1ZlRXYVBsRzZnNER4QXNUN0xWUERHeTdteVFKZlZUZWNxdkVNV1NWWTdJZHI4TnFn?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "O Hoje"
-    },
-    {
-      "articleId": "gnews_2fce7bdf719b1bbd",
-      "headline": "Casos de dengue em Goiás aumentam 190% em quatro semanas - GYN Noticias",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T20:49:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMW5ydlRWOEYwZDM4N1RjeldHMWZ3UG1CYkZjLW8xb1lWNjgzMG5zZzJOUmVOU3JOZnFvM0lJY0ZXT0ZvQXJuYWhId3FGTUsxUDcyVlFFMDJROE9tSWstYmRfOHJLcnJaS0hISGotZUxYQzQxODhGcHZRT21qYS16QmpTN2k4UDRWQldyZVVzTlp1ZEFXM0hUdklMV0RMQQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "GYN Noticias"
-    },
-    {
-      "articleId": "gnews_cfda7bdbd130c905",
-      "headline": "Brasil distribuirá 25 mil doses da vacina contra mpox - Portal Terra da Luz",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T20:18:32+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWpGYVNUOFk1MEs1UFJORk9fbkY4ZWhWdHdYR1pVNmxuYjJxUG9NdjJHWTgzaldrVldSam1KR3Z4TDVfR0o3UnNJNnFIVDhkZEJFc181VXJ1TWZ0VWFyZThRWWRwbWUtNy04eC1kSldBbUVvMGF0d3RqVU1xNW1tUTRHODRJOFNHaFZsOEUycC12a1E1dzRXXzV2djBlcU5jdnpmSQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal Terra da Luz"
-    },
-    {
-      "articleId": "gnews_f4d43c37c52a9ba2",
-      "headline": "Brasil distribuirá 25 mil doses de vacina contra mpox a partir desta sexta (18) - O Tempo",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T20:00:59+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYnBCYUJFVFBwSG5Eb0x5aktOanFjT3Q2Z2h5eld3UjJoODhVRkxaMWYwZFQzaUdQLUZpdzZsMmZ3OFpXdlVocDcyU2xQdC1kRFZ4R1FnYWw3SXhmQVNUUGhYak1UaDZZMHBzQ192X1VxRlVYejVrZXVXU1BxR0hqaWhXTVdzTkthYkg3RmZqcUpwTWEwS0QycUpzVjRZV2ltRG5WbTIwaklXWEtVb2JrZzNReUFwckpscXJwcWZkYWxrUWN4c0NwU0N0UWg?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "O Tempo"
-    },
-    {
-      "articleId": "gnews_a54d924bec865508",
-      "headline": "THELMINHA FAZ ALERTA SOBRE AVANÇO DA MPOX NO BRASIL E COMBATE FAKE NEWS NAS REDES SOCIAIS - Revista Raça Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T20:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOGM5MVFYamVFZ3pXbWxZOGxnRFBwVG1QVFNnZnR1SDhCNlRQNXJwVzFGb3hOTVdNTjJUUFZTNlMyUVc2aDRxdV91WVpNTkI3Y3NnWTRxVjRfemE3MlNhZGNiMnpzSnQ4bm5iX3ItSGtCZ3RLc3JFTGUxckowOWo3RHpTUmsweGpsRDVIUEpNQXB2TjB3QUszVXpGTVNjV0ZpYl95Zi1zNDQzQXNKOU9WSXRpZFJFdzR0?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Revista Raça Brasil"
-    },
-    {
-      "articleId": "gnews_36c940ecd08b8171",
-      "headline": "Goiás entra em alerta para dengue após aumento de 28% nos casos; Estado confirma 105 mortes - Jornal Opção",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T19:47:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd2doZlUyZjQzQ1VLVUQ0b3hMMUh3Q1ZZQUNoR2tMTUpNQ3FOaWFOVFZqS3ZCSERpQ0lOWlA3Z2I5OU81LVpMaUk4d01pMnEwOGoxcXFZV3JFWFVBVVJQaEJLdEY4ZmtIZnRFMjY3YTRvUzJiWGQxQkpvNHRfWDNKTVBCcjdYclN5aG1ZWEI1Y2dKMGxKN1VHSElVSXRWbWNaSWtXc1FGWGdGQ1ExX0kxc1c3b1B2bXJ2dVNQaGVRZk95SHI0TWp2QVFnNWNsLXc?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Jornal Opção"
-    },
-    {
-      "articleId": "gnews_3db0fc151f9a6e7c",
-      "headline": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta - Agência Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T19:30:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcndZVnZrRktYR1NVUm1mREFTdkNrWldFRU04MkdBWmhNWHdOUDF2ME9DUU1ic285R2FsUTNGdXR6VUhYZ3dMMkh4c25oeU52Q3M5UkhjXzJuZ0Q0SF9qeVU0eDR0MnJra1VIOVU3OG4tTEdiczRXUDdwV3JsaDJteVQxOUMwOVlUX2NtMkRUeFd6Rlg1dnAwQThrQmUyNGtpWEk3OTlYWnVzSmswNi1pbDVQd0dlYWVmeF9yZ3JmUlA?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Brasil"
-    },
-    {
-      "articleId": "gnews_7d28d3c60457366d",
-      "headline": "Amazonas chega a 45 casos de sarampo na tríplice fronteira; 88,9% dos pacientes não eram vacinados - Jornal do Commercio do Amazonas",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T19:01:41+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc0xGT3B2YlZWWXIzNTNkcGs0UFUzZHgzZ25DRmViMTh6MFNwSnVMUTRqRXNHWVNyYVZ0WENtNHA0c1B3V18yOVBGOVE1X0VMZDczaC0tNjh0TjVJdDJXOFNQbUxhS0lhcE1OQ052a3Y5MXlhQjVoOHBVUUZYVDNlbEw1c3hHcndxV2taMTFIQ1JHb2ZxYzlkTVEyQWFfTXRLaXhYSHNVem0zUE1qd0h1VmFlTjBzeUthcVdIODJNcFJOZVk?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Jornal do Commercio do Amazonas"
-    },
-    {
-      "articleId": "gnews_d3e2cd13e1dadc29",
-      "headline": "Goiás entra em fase de alerta para dengue com mais de 117 mil casos e 90 mortes em 2026 - Tribuna do Planalto",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T18:35:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1RjX0xDbTd5cGljbC1lQXg3enpRLVRYcUQ4cmlUNGZXbEc2YXdYcWxLanVQOGhvNWpfRUtzRHoxQmFIUFpGeFh6Yl8yWVRTU3NmeFBheEgzWWdDRVFLSVZSY3dXM3B6MmF1TmttSHhCU0NUbG0td0ZGZ0lPSU9mRU5fZzNpcTJETjFJ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás",
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Tribuna do Planalto"
-    },
-    {
-      "articleId": "gnews_c9496b29ef008064",
-      "headline": "Brasil busca novas vacinas contra mpox sem prazo para compra; veja cuidados para as festas de fim de ano - Folha de Irati",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T18:05:17+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSFZUQUVMcHhVdmVaN1dGWjU1WVlBS0Yxa0h6b1hXTlZiOXNvWjlQdmZKSXh4Yjd6QUFUbGZtVXh5OC1fRkVHUkx3a3RjQ0c1U0N2bVNjOG13MGsxV1ZXRktSTmVSNnZMd1VWWFZnZTFDSG01dk5DbVFJWUMzZzdLSEt4dXl3eHFVTElKcVBPZW1PaF9zS2R0VDdmU2hTRW9zai1QWXlaWHFoMjFsZ0dwaF9PcWhRWHdhUmxDS19vdVBEUTU0Y3g1elFiREQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Folha de Irati"
-    },
-    {
-      "articleId": "gnews_fa0e65943f341071",
-      "headline": "Mpox: 25 mil doses de vacina continuam sem chegar aos postos - THMais",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T17:13:08+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSTVhTnExUU1IRnU4Z1Z3WHNCd2o2UWZlY0lxaWh2RUluYnRmYXlfbUgyVzZuRjBwM1RaU2RwRHAxU3JsaXZra0JBV2ZQbFVnbmY3TEhsMTFielFlOVVtN1VqYW03UkV1OWwzNXgwYkllekwzV3IxRW5ZUlAtN05ESks0aTAxLTM0cXVrUFF4ZWNqNEdrQW5IUDdSQW9zVFpRVUJMc0NnSWo1UQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "THMais"
-    },
-    {
-      "articleId": "gnews_c531fa76aed47062",
-      "headline": "Amazonas chega a 45 casos confirmados de sarampo na tríplice fronteira; quase 89% não eram vacinados - 18 Horas | Rádio Mix Manaus",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T17:05:54+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaHF6OHRoTXhJMVVaUndKWUk4VFROaHc2bEgtb0FUSWdDMEFRVEVTRnNoYzhodWZPZ0dpOU9wLUJrNDBEUWRxVXJYNklZM3NhOW1sS2F4ZDJGMDczMG5ibzk0UTJjUmYzUHdpLU1jaDZWX2pfSjdyMTFCU2Jqck1kU3Z6WlpOYTRYRXgtSEJPLUJUYmhmNVJhQ1c4MUR0VjNHUzZTSzI5R185cXIxMi1ZYm5JMXc1NWo5LWZNWFVWTEt3Qm9pcGpPUVVhUQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "18 Horas | Rádio Mix Manaus"
-    },
-    {
-      "articleId": "gnews_2cc3ead88205a088",
-      "headline": "VÍDEO: Fundação Florestal de SP vacina micos-leões-caiçaras contra a febre amarela - VEJA",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T16:30:48+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWxfM0d6eGx6dW01Qk81RWhMNVFMTDJ5Zi1EMS1yaXk0N2hjSEZfWUN3cUNkRS0zVEM0U0JmNWdGd3cyV0VwRnhVMW16NFRqUjN5RmlVd2d4MFNtbHZFYUFzVDZpTnNsX1Q2SDR0LWFXUkFGZXNKTEdIOFBDS2JudnFsQllfVEJyR1BDXy12RlE2UmcwUVZZaU1NaWo0YlJ2aE9lcE1DazI2amNxQ1ptR2MyX29ldUtSZV8zTmhSMFk3OHk4a0E?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Yellow Fever"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "VEJA"
     }
   ]
 }
