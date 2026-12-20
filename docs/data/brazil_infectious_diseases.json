@@ -1,58 +1,93 @@
 {
-  "generated_at": "2026-12-20T00:24:47.363981+00:00",
+  "generated_at": "2026-12-20T08:09:49.341991+00:00",
   "date_range": {
-    "start": "2026-12-18T00:24:47.363981+00:00",
-    "end": "2026-12-20T00:24:47.363981+00:00"
+    "start": "2026-12-18T08:09:49.341991+00:00",
+    "end": "2026-12-20T08:09:49.341991+00:00"
   },
-  "total_articles": 58,
+  "total_articles": 52,
   "state_summary": {
-    "Pará": 19,
-    "Mato Grosso do Sul": 5,
+    "Pará": 20,
+    "Pernambuco": 4,
     "Mato Grosso": 3,
-    "Brasil (estado não identificado)": 21,
-    "Goiás": 14,
+    "Mato Grosso do Sul": 5,
+    "Brasil (estado não identificado)": 15,
+    "Goiás": 13,
     "Paraíba": 1,
     "Acre": 2,
     "Espírito Santo": 1,
     "Rio de Janeiro": 1,
-    "São Paulo": 2,
+    "São Paulo": 1,
     "Distrito Federal": 1,
     "Rio Grande do Norte": 1,
-    "Pernambuco": 4,
     "Amazonas": 1
   },
   "disease_summary": {
-    "Chikungunya": 9,
-    "Dengue": 29,
     "Measles": 5,
-    "Leptospirosis": 2,
-    "Doença infecciosa (não especificada)": 6,
-    "Mpox": 10,
-    "Influenza": 2,
-    "Avian Influenza": 2,
+    "Dengue": 28,
+    "Chikungunya": 9,
+    "Doença infecciosa (não especificada)": 5,
+    "Mpox": 9,
+    "Leptospirosis": 1,
     "Yellow Fever": 2,
-    "HIV/AIDS": 1,
-    "Zika": 1
+    "HIV/AIDS": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_7a021fac792a9c63",
+      "headline": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil - G1",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-20T07:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1VCeUZfRlZOQWxDUnFuenVsRTZVOXRFbzUyT29QLWZLTHd6Q3cyOVlBMlNoUHNMaFdIRlVHeVFCUHVVUl9sQzU5T1pvTkFpdzNjT2VMVUtpcWtuU0NLR0Y5cEw3eTgyMzNVa2dJbzdaSUJIeHJyakNTNUQ3VlJ0MEx0RU9RWVZsNmNGTTBMZUFka2ZQU25oaGdHamZKRzNUTXk4S250YV90VHJTSmJmTE5aVnNROVBOWTliTDFId1RyMWZlSmJzajNaZkNlV2RyTU5HczRWLXo5dw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1"
+    },
+    {
+      "articleId": "gnews_c704b1072464f296",
+      "headline": "Pernambuco registra mais de 58 mil notificações de dengue e aumento de 28,6% em 2026 - ANF - Agência de Notícias das Favelas",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-20T00:32:53+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZmxNb3prLUg5RkJyUUQ1RlUxOGRBdmxCSTl3djFCdks2Vmt6NzBSMUxreEFiV243QXhLaFNBb2FrSWdCQzRLNk5IZExLcHN3VEpSdHI2MkV1dGVqc0MzU0hTTGdkOTg1T2Y2RHd0THVPcXRSQ1FmS1V4N3FaUXllRE1KZ3ZNLTNfTXlXbkFhcGNkalctVG1KMTV3dGNHRTlwSTJjNVdWQU1aUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pernambuco"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ANF - Agência de Notícias das Favelas"
+    },
     {
       "articleId": "gnews_661efbd3fc5c8ec3",
       "headline": "Mato Grosso do Sul prepara força-tarefa contra dengue e chikungunya - MRNews",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-20T00:05:07+00:00",
+      "publishedTimestamp": "2026-12-20T00:08:11+00:00",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWJOR2RMWFY5SllGNUVPRU9BOTlvUlIxeFZFM25HRnlCVEhRVkNscFpIV1VwUjh2REJtMkw0M3NhTFFIb1oyV2dSUkhPc2wtWXRWV3R3LWJELXVRSEpOQWtYTDRla2VmaEhGOUlrX0phUE5FQnBQRzBZMlg1VU50N3U4RkVDRHRtUEFXMmpyTnluS0JNUDdXWUlPQ0R6TEF5RkVVRU9hSjVzX2xPM09TeA?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
         "Pará",
-        "Mato Grosso do Sul",
-        "Mato Grosso"
+        "Mato Grosso",
+        "Mato Grosso do Sul"
       ],
       "dataSource": "Google News",
       "sourceName": "MRNews"
@@ -67,8 +102,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3lrNVp2a3pxRzJhTkhxNDFVdXZhbm56YnZxcmJ6SFBpVXA2bWNmRTg2aHZxanRVcVJrZGxGdUVhNVRMTFhGWWZVdjVRZmtBeW1FMXpwUjkzZU43ZnE4RlRyNzhXUEpuRUN2X1plQU0tSlRBQTU4TnZyamFKRHRKLUtvRGlXZk12cHY0eWV1c2pZaG5TVDdubjV2Y05TLUwwbzZRMVdR?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -97,24 +132,44 @@
       "sourceName": "GazetaWeb"
     },
     {
-      "articleId": "gnews_0e702ec69b63d28f",
-      "headline": "SES organiza força-tarefa para enfrentar dengue e chikungunya - REDE BRASIL DE TELEVISÃO",
+      "articleId": "gnews_0560c2bee7231f71",
+      "headline": "SES organiza força-tarefa para enfrentar dengue e chikungunya - estadomaior.com.br",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T22:18:05+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQXlFWUZGVC1vSTI5NndyTUN2R05TNnlaVFZOQ1hjaG5qOHBlVmZidWZNS0wzbG10RzhMcV91anM0RU5zcWJtV0ozc3JySGdPMUtXcm56aUZxdzczWHF5bmo2RFlFaHc0eDlMVG5fLU84WTVBemM1Y0gtaS0ySEZ6TU1zcE0wZUVsTUMxOVZDV0Q0a0tDYVk3aEVhaw?oc=5",
+      "publishedTimestamp": "2026-12-19T22:18:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYU5aMzZOS1Rjc3E5XzJUYVd0VzA3ajdxdEZUWmZiX2RVU3I4c2pISDdTc2ZaUGtyeXBUam9OcGJJRFVFc1NzR0VBc2N1dGgtSWVaaEgyMEtHcWNrYXAtTkNaT0lSdzZlX0tKNlNBYUdCSUhGejJnMjJ0eEUxY2FXVHl1WWltd1pNaW50NzRlbEt3T3YtWTBTVENWVWlBSmpTNEpLM0xn?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
         "Pará"
       ],
       "dataSource": "Google News",
-      "sourceName": "REDE BRASIL DE TELEVISÃO"
+      "sourceName": "estadomaior.com.br"
+    },
+    {
+      "articleId": "gnews_be520cc7fb2d3303",
+      "headline": "SES organiza força-tarefa para enfrentar dengue e chikungunya - Inteligência Brasil Imprensa",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T22:11:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTFuV2tvQUFZbUNtOVJpOFp4OFJVSmJKUkpyTUw5dVVzOWE3QmhHRzZkWUl6NkRvUG9wekpCbnEtZWYzdlFCcEZ1RXU5YmNGaXQwYU96MFhvSkNZSUNPcWctZXZyNHR6NVRKbndfb085dXdGVXdFYlM4U0puWWdHaVJRV0FkNXJxNkg0dHFDZlREN1loZ2lSd3B5MA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue",
+        "Chikungunya"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Inteligência Brasil Imprensa"
     },
     {
       "articleId": "gnews_ee1c7a4466117ee8",
@@ -145,8 +200,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVdzRE9wemI4WmpUWFBQdUdreG56ak9HY2xiaHVFN3BYb05MczBsQV9fY25vcExQc1A5enZuRlNQYl96OWJSQmNuN3pCZzNmSDFQTzctOGRWblE2dHJGTG10TDdTb3JwM1I0Mzl2bGVLSktIU0FuVVRiR3pubFlGLTRaUmZTNk8zY1hqeHU4dHp2UQ?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -165,36 +220,17 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUk91VUJGeEhFdk1UNjBUdEVLRUVEdDZqMVI3NWxLLWRYaGRxdGRhSFdWZ09wbjhFRkVXQVd5QjNLMkR5M1gxVEhrSnUtVkJQVWFwSkU3WGx5Z3Z0ZFljSEVYcElkVVpzRkZGb0ZsVFBBTFZMeHJiU1lZLTlRLTRKS2VhajhkNDdBWlFfellFZTJVdzRWZEw4MlMyQm9fTGpjdm56dG9YWmVMMmpSWnVnQ1U5RHI3V0Nsb09LZTZtQUJ1R3lWQ1duOGNzSFpYMjg?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
         "Pará",
-        "Mato Grosso do Sul",
-        "Mato Grosso"
+        "Mato Grosso",
+        "Mato Grosso do Sul"
       ],
       "dataSource": "Google News",
       "sourceName": "Capital News"
-    },
-    {
-      "articleId": "gnews_123adbd432e7ed9e",
-      "headline": "Alagamentos aumentam risco de leptospirose no Alto Tietê - avozdocampo",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T15:00:21+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnBUOTEwTXNsZ2wwWVlwY2tQRkwzaHFrR1BIb21Ga0gzV3NlZWs1amJfaGRHZlpnaTJhRWc5Ykw5YzFwREd1WnVLeVloYlNQN2Z1eUJMczVPMld0TzlOR2JrdVdLejgtNWJhd0pvRXhwVV85V1R3dTcyaHdzWjFqREp1YktwWG1iSDJMLU9oWTRuUQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Leptospirosis"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "avozdocampo"
     },
     {
       "articleId": "gnews_974001ba5d0d69ed",
@@ -210,8 +246,8 @@
       ],
       "locations": [],
       "states": [
-        "Pará",
-        "Paraíba"
+        "Paraíba",
+        "Pará"
       ],
       "dataSource": "Google News",
       "sourceName": "THMais"
@@ -351,26 +387,6 @@
       "sourceName": "O Popular"
     },
     {
-      "articleId": "gnews_fb4322bfcdf84fa1",
-      "headline": "Gripe aviária — a produção e a segurança dos alimentos, por Rui Fortunato - Jornal O Almeirinense",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T23:35:54+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkhSOFdsV0drdldjQ2hpMEUwVC1OUUQyd1Fsd1NpcVItbHJvYi1VeU5KQW1MOGpONlhSaThJWGsxWml3eWZoSkdkTjNZYVdTOGlId1BGZ1JvZXZTaGtYTlZZeE9NTUZucGZXZG9RQzZybGppX3JOMTVjS3ZWYkMwdGlvbDFwRjZxWHc1YmZENndtcWZzMVJNTmpWaWJlQUt3ekIyZnVzd080dHVGUC10Mw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Influenza",
-        "Avian Influenza"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Jornal O Almeirinense"
-    },
-    {
       "articleId": "gnews_9fe5028a6c0bca23",
       "headline": "Município de Marataízes está livre do surto de varicela - Jornal Espírito Santo Notícias",
       "headlineTranslated": "",
@@ -407,26 +423,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "G1"
-    },
-    {
-      "articleId": "gnews_d23b9d44dbede99c",
-      "headline": "Gripe aviária leva DGAV a reforçar alerta aos columbófilos - ODigital.pt",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T20:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HRlVJVFg1eVhZR01McGx2UXZrQ1dCcllvOUl4ZjZTcnp0c0M2bE5SZUwtdklGbE55NksyYnFWeE9qaUdJTVA4ZF9JZUtMcjJOYTZvZG9EQ2VNR3lBNmVtenh4ZzdDb2JqRkc4Y0xFVVM1dw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Influenza",
-        "Avian Influenza"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "ODigital.pt"
     },
     {
       "articleId": "gnews_b80191013a085d21",
@@ -508,25 +504,6 @@
       "sourceName": "Diário de Goiás"
     },
     {
-      "articleId": "gnews_4bfbfae79c08bca3",
-      "headline": "Dengue em 2027: o alerta do El Niño e como está a vacinação no Brasil - CNN Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T18:39:37+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3RUY1U0NGpWcUtlWDl6MXptbm5QZV9rXzdtWmdCdzR0dFQ4VC02RGhBekhBN2NzdDhtcHV0cnZWbGtpeVV2dzIxWjVlWVlhZ2VWYWNNc19ZQktFNDE1clhpcmE2TkFnSklVdHFKM09HWkJJRjN0N2JhYWVMdndYNmdnNUw3Y3Nfdy1Ualc2Sm8zWFo3S3VUaFV2eDFBeW9vSDFSdjBScw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "CNN Brasil"
-    },
-    {
       "articleId": "gnews_005018976c8e1a2b",
       "headline": "Água parada em ruas e quintais preocupa e acende alerta para dengue e chikungunya - O Estado Online",
       "headlineTranslated": "",
@@ -536,8 +513,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOREFCWnQ0cDAzYW4yMXJIaUpWX0xHUm9tY3ZTTkp5SHBSRncxRkRuX2R0TW9uWTZBNTR3Q3B2MW83Z0k3OFByTnhYOE41Ym9VOVNqNl9ROEpJOHNoMXoxVWx0N0FqclZ6Sk5xbGpUbXZLX1c1R21sNFRDRGxDOEZJVlpuMk44UW1rSU44bzAxdU5UcUI3QTktMU5KaHdkQnBNZ1RvclpCbWN6OWp3SHlDa1RSNkE3c25H?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -633,8 +610,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa1JZQ0EtbHhBY0szOUd5LWpCTllSZDdTVGpmdkFkMjVHQlJhaHlGZnFOU3dfNlh3TVlXMnVCWkpaMWpHSWdOejBHU3VwMnk4eHhYbHQtb01FcEhNb0NOelpVcUU4NzBIbXpGRDA5d3FrVERBb0FzNHBaaWVKVkEtd3FsZ0dSYjRIdFRZSHpVSzk4bnp5dEp6N1luWGtCQTVMMWNmRkVWTXVYdHZRMzRvd2NPb0s1SDBjSVZMRm5OTmQwSDNlTUpr?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Mpox",
-        "HIV/AIDS"
+        "HIV/AIDS",
+        "Mpox"
       ],
       "locations": [],
       "states": [
@@ -714,9 +691,9 @@
       ],
       "locations": [],
       "states": [
+        "Rio Grande do Norte",
         "Pará",
-        "Goiás",
-        "Rio Grande do Norte"
+        "Goiás"
       ],
       "dataSource": "Google News",
       "sourceName": "Expressão Brasiliense"
@@ -739,27 +716,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Hora Hiper"
-    },
-    {
-      "articleId": "gnews_a285dfa2e99caf45",
-      "headline": "El Niño pode favorecer avanço de dengue, chikungunya e zika no Brasil; veja por quê - Portal UAI",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T13:44:36+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3A5dDZuRnRpNUhQei1xY3RaMHRTR21WVlFKUE9KLUN5MThJZHZPZFZaY2F0MzhJNDVCV2VoVGRJZVdBWVBfUUtuTWVseldhVFpMYmNyMV9LV1Z3R1Ewank1aG5ZRDJmQzhkMElCR3lMeWtwZHBTTVFCakdGZVFFaFFZX200ZnoxNGpQWUVzbFVwdXPSAZgBQVVfeXFMT2QtWmtpTlVjQUtydFByWkVxdU5zQUc1NGxweDlYWXpoUFIxNmdORU1iZ1p0UlhXX0U1aU9kUFcyUm1RZWl2bUJYVXpTMlFzcWstRWRVRjV4bzR6SWZsZE9oUDF5bklYVUlWd043WjdBNWJnbDlKYVBBSzRFOVgwZEVnQ29zV0tXbWlXWHBMZTZ4SVZQT1M0UTI?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Zika",
-        "Chikungunya",
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal UAI"
     },
     {
       "articleId": "gnews_677306637e478cae",
@@ -833,8 +789,8 @@
       "locations": [],
       "states": [
         "Pará",
-        "Mato Grosso do Sul",
-        "Mato Grosso"
+        "Mato Grosso",
+        "Mato Grosso do Sul"
       ],
       "dataSource": "Google News",
       "sourceName": "Facebook"
@@ -929,8 +885,8 @@
       ],
       "locations": [],
       "states": [
-        "Pará",
-        "Amazonas"
+        "Amazonas",
+        "Pará"
       ],
       "dataSource": "Google News",
       "sourceName": "Tefé News"
@@ -973,25 +929,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "ClicRDC"
-    },
-    {
-      "articleId": "gnews_4ec13c41df513270",
-      "headline": "O retrocesso dos Estados Unidos no controle do sarampo e os desafios para o Brasil​ - Terra",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T10:08:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQLWdfakNLTWt4V2U1a0VUZnRCTTZyZE9aZmxacUZSc3hrOG1SZDc0OWlyY1h2Ri10RmtOZ2FWeGt2bHJsOVQtSkd6NTlmVG5fT3J4czFsZ01FRlZiSHIwV0RyN1A3bk1WNGNpb3ppMGdXZFFfcnl1a25YMVhpUFRUa0pVeGV5Y1QtbEdrallhUGUwWGQ5d09iSHgtZElWdjJhdDZFclprWVN1RmN2NktidE1aR3dvTTZTRnhXUVR2a2JjTnl5bndjU0V4VVV3MFR0SU9QUTE4eFFzTm5TN3pSYW14ZlFqTGxZMGEtUi1lMXY4bFZq?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Terra"
     },
     {
       "articleId": "gnews_7c20b832c1e0f5ea",
@@ -1107,64 +1044,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "G1"
-    },
-    {
-      "articleId": "gnews_8bbdd852143e83de",
-      "headline": "Em duelo de 3h30 e quatro cartões vermelhos, Guarulhos bate Goiás no tie-break pela Superliga Masculina - Surto Olímpico",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T03:52:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdzdKTDhvQzRVckdkZXZNMUJOX3FmTkstby05Mkh5Q0ZoZG5LTUthUVp3WS10RFdtUFpRcmhvOF9jaDFTNjc5SmhGUjVwdDJKRXFuRTI5eUJRVDB0bUhBM1FMMS05bWhTd01sZXg0b3g0ZTlCUi0ydl93SmVzNjA1QXFUTjVrb2pzQzhONlhKTWw2bkFEcFh0M0lxMFROQ1hIb3k3UlRFUkM2NXNIeWpIYjFfSldEOTVUVk1TNDBpN0hPTzQ4bVd0bzJuNjhFR0x4M0tmMA?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás",
-        "São Paulo"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Surto Olímpico"
-    },
-    {
-      "articleId": "gnews_bbc9e92c49e68d30",
-      "headline": "Pernambuco soma mais de 14,5 mil casos de dengue em 2026; notificações sobem 28,6% - Diario de Pernambuco",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T00:55:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTzQ3OU5pdGpnYXVPVlNMQV8wT1o4ODlMUzU0UmdlQzZVZUtwbDFUblFhWWJvRTltWFd4cjAxakRZUXBOV2w1ejg4MlNjY3g1S3JWSlppNTNENGVYN0JTZ3U3dG9lMG5aUUtnVU45Y3dDS2JYS0xlVG9FYlpGbnR1b0NzRy1KVUNHRkhCN19LRDAyV0pVNlhMcDNzVml2aFY0dUZza24ydDNteHNfTkN5WUlQM29mRTQySnRLcm1Tc3Zrc2xZR0MtTlVSVk9lUWZpWkd1Z0tzN0lxSkxQVFMxZkFVZEZlYU84NVBiOTRiTzJuVDg?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pernambuco"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Diario de Pernambuco"
-    },
-    {
-      "articleId": "gnews_c808a6cb6f33d5c7",
-      "headline": "Mutação de vírus pode explicar nova onda de mpox, explica infectologista - Brasil de Fato",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T00:28:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODZZblRjY09CVlNOakxLOEhiWU90QXlJWGsxOUtOTHF5TXdsajVPTUUwV2ZuM1dkVy1LTUJDMkNES0FtTDFZQkZBRzV1a2tRdXk0X0Z6T0hZQUtNbnhmV1RZYlFvd3QyN2ozbXFNcnA5Tkd4SEVIb1dXdElwMmFxdlFWVF85VHVWV2d1Zjk3RlhBNXAxeEVJY1ZBaHZVRDJHb1pUT1ozLTk0Y3pURDVKVHdSUy1aZw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Brasil de Fato"
     }
   ]
 }
