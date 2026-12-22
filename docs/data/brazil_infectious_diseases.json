@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-12-22T00:23:53.331575+00:00",
+  "generated_at": "2026-12-22T08:10:54.521267+00:00",
   "date_range": {
-    "start": "2026-12-20T00:23:53.331575+00:00",
-    "end": "2026-12-22T00:23:53.331575+00:00"
+    "start": "2026-12-20T08:10:54.521267+00:00",
+    "end": "2026-12-22T08:10:54.521267+00:00"
   },
-  "total_articles": 38,
+  "total_articles": 37,
   "state_summary": {
     "Goiás": 4,
-    "Pará": 19,
+    "Pará": 17,
+    "Distrito Federal": 1,
     "Brasil (estado não identificado)": 10,
-    "Mato Grosso do Sul": 5,
-    "Mato Grosso": 4,
+    "Mato Grosso": 3,
+    "Mato Grosso do Sul": 4,
     "Amazonas": 1,
     "São Paulo": 1,
     "Amapá": 1,
@@ -20,23 +21,24 @@
   },
   "disease_summary": {
     "Doença infecciosa (não especificada)": 3,
-    "Dengue": 24,
-    "Measles": 6,
-    "Chikungunya": 9,
+    "Dengue": 22,
+    "Measles": 5,
+    "Meningitis": 1,
+    "Chikungunya": 7,
     "Mpox": 3,
-    "Leptospirosis": 1,
-    "Avian Influenza": 1,
-    "Influenza": 1
+    "Influenza": 2,
+    "Avian Influenza": 2,
+    "Leptospirosis": 1
   },
   "articles": [
     {
-      "articleId": "gnews_d5639bc28f0144a4",
+      "articleId": "gnews_0948d4df3e7fced9",
       "headline": "Monte Carmelo vence o Goiás Vôlei por 3 sets a 0 pela Superliga masculina - Surto Olímpico",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
       "publishedTimestamp": "2026-12-21T23:15:15+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV01BTUlBcmFJeXdJWXI0QS11Si05WExuZ0NieTRfcU5BOU0zQzZadnVkQWFub0hYbG1EcktjMHpwYzZFWWxCYVdtTWlzVHQ3eTlGb0NwcHRwRTdNWHhKMU1kbUh6cGpIb1lERjRlbDJScldBeXpCRWIweDMtRlJjQ2FFSGRXUkNOcjlGRG15aF9YMFdtMW5SMUJtdzdDdFpmZVpMRkNnLWZMN2wwZmNTTHRvYw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb09nN3RHdWJZS1hfaXNKalJjZW1aWXZSRE1tU01MdDNMcE9JblhBX1U3OHpzdy0tTEtZTWFSNDVCeWcwc2I0WGNoLXliYnk2bUZQMFJmM2xlQTNyV0pqdEtUa2pTcXUxc0N2cDlsQ04zNkxJOXNMYVpxRFp6SWd6bEZwZXVnWmtFNk8zN1UwWGZVRlpVQkE0WWdUM1dkbDhBOVNsV0psX09ya0VlTUE?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Doença infecciosa (não especificada)"
@@ -66,6 +68,44 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Diário do Pará"
+    },
+    {
+      "articleId": "gnews_688d000d301b0c89",
+      "headline": "SES-DF orienta população a atualizar vacinação contra sarampo antes de grandes eventos - PDNews",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-21T21:42:06+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZXZJNjJ4NWtJNWFYNTgxX0VxSnBGMTY2Q0VFSGJ6VmVhLWV2a3FNdHdkNXh1ZlBEbkFhbkN2NU5nYWZRa04weHo1MDlHejVtbnB1bnRELUdhRWo0Y3JNVXB6REpRNC01a1lMNkg2VXJubmFZN0xXVjN0bkxCYkRkM1dNRFNaRmhnUmxxVllHUkhEcEVoT0lwUUIwMVc1UGRRSnBndEtYUmlmM0U2TFVqR0JNZEIwd245QmVIcjZ4SnVBQQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Distrito Federal"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "PDNews"
+    },
+    {
+      "articleId": "gnews_486a2a7bec1872c0",
+      "headline": "Fundação Ezequiel Dias participa de ato simbólico contra a meningite - Agência Minas",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-21T19:47:40+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkR5YlNIVk8yeWYwN2FBTTlNYzhmTW43TGVHZlBKUGdTT0owSUk1eWl6V3RzRmhBR1BnUzVQM1hqOHJZVHFqMS1tSF9oTEhOUkNralZiUm1fUzN6ZjJvVDBWTkpYdWtBUDgxQmhUUExvX0pwTjM5NnFOWkU2SHY4a3JBVmVqU1hwa3hBZEczNmJYWDREdkU5WTVPanY5RUZvaTZ0TFNrbGwydVUyY1BDT3F0SHdOd0Zh?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Meningitis"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Agência Minas"
     },
     {
       "articleId": "gnews_abc9ac7931e8ed35",
@@ -179,8 +219,8 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso do Sul",
-        "Mato Grosso"
+        "Mato Grosso",
+        "Mato Grosso do Sul"
       ],
       "dataSource": "Google News",
       "sourceName": "Midiamax"
@@ -222,6 +262,45 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Senado Federal"
+    },
+    {
+      "articleId": "gnews_cf43aadc1ebcc737",
+      "headline": "Novo foco de gripe aviária detetado em Aveiro: número de casos sobe para 22 - SIC Notícias",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-21T15:36:43+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRU81U1JDQTdFcVM2MEFzUVRVNXFDNl9Na2FlNTd0RTFSSnJfbWFsTlJIOFd3ek1iSnMwSzExd0NYT1d2Z29ZVlB0RHltUTVPZWxzRnRIX18wU3VaR09GbVJEVVlZVzlHOVpERWc3TkYtS2dTdW5VbWhFdV9rN0RjOTFKeEtIZklIc00zUGNWUXh6RXc2VGJWZWVtUGl5R3ZjTjZLeW5HV1dzMm83X0JIODR0RWNiTlZtUHhHU0R6WQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Influenza",
+        "Avian Influenza"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "SIC Notícias"
+    },
+    {
+      "articleId": "gnews_1c6121bf3d013330",
+      "headline": "Secretaria de Saúde lança novidades do combate à Dengue nas redes sociais - Agência Minas",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-21T14:28:27+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTk5Hak94M0QtVUtlZ01SLVd6NHp6VkJxeU9pbEUzU0pIOG5aNTA5UHVHZ0poWXk0ZmRGTVZvcFk3LWd5eHNjRFpOdy1lZHVvXzhyenBSZkhVWDk3LS01d2dOa0txWFRNQW1BMVFJOGhQTzkxZlhKWlpOR0V3WGY0eUlpbTlCdnF4dmRlUUdZSWUyZU5RNDFLMV9fdE9neHNDMjAydzA0WUFQUnZ0c2ZsOHgzTklKbC1RUWhUbm91MA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Agência Minas"
     },
     {
       "articleId": "gnews_1b988336d1586f0f",
@@ -283,8 +362,8 @@
       "sourceName": "Portal do Marcos Santos"
     },
     {
-      "articleId": "gnews_c567ca9d7425a38e",
-      "headline": "Mato Grosso do Sul terá novo inseticida contra o mosquito da dengue - Capital News",
+      "articleId": "gnews_383209836a029494",
+      "headline": "Mato Grosso do Sul terá novo inseticida contra o mosquito da dengue | Notícias de Campo Grande e MS - Capital News",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
@@ -296,8 +375,8 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso do Sul",
-        "Mato Grosso"
+        "Mato Grosso",
+        "Mato Grosso do Sul"
       ],
       "dataSource": "Google News",
       "sourceName": "Capital News"
@@ -316,8 +395,8 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso do Sul",
-        "Mato Grosso"
+        "Mato Grosso",
+        "Mato Grosso do Sul"
       ],
       "dataSource": "Google News",
       "sourceName": "Capital News"
@@ -332,8 +411,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kTEZraG9IcXB3M3BfUEhqcnY5U2V0cFd1bkxlNUYwMEFFZ3VuVGk5LWRGbmFzVjdvNlRQNjNVbGRkdUM2dXc3T2pxMTBZX203ajBsM0ZQSTI4Skt0ckoxbW9fSklzUG5rMHc?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Avian Influenza",
-        "Influenza"
+        "Influenza",
+        "Avian Influenza"
       ],
       "locations": [],
       "states": [
@@ -343,13 +422,13 @@
       "sourceName": "Veterinaria Atual"
     },
     {
-      "articleId": "gnews_7ed0262d44ba4ab2",
-      "headline": "Programa de combate à dengue é apresentado na Agência Metropolitana - Agência Minas",
+      "articleId": "gnews_4ab33c1bc1714fb5",
+      "headline": "MG tem resultados positivos na mobilização contra dengue - Agência Minas",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T09:47:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHg2ZWRkNTRhb05WVXB5RHhFOFFtb2FicEI4MGxLMTQ3dzR4N1FiYnNMTGtnb3lndEtBUDVJc2xRZDBZQ0dtOVd0V2RQa3hpRWhCT3lIS2lHbWpYdkRTczlMY3dHUVQ5X1hpQy1lQVk5RXFEaHJwQ2hNaVh1aF9QbWFSUzFEYkxnMkVaNHp3OUtFOENRS2h4bnI3SUs3ekVsdlFsUnlza0hPR2pGM3BEemdEUm5YTkE?oc=5",
+      "publishedTimestamp": "2026-12-21T10:17:24+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX1R5LUlNTzdQM2dxcHlWUFJVRm9XS3BOZndZZUVYLXU3NU5Uc2tRZ05pblFTc19uRll0cm5xM3ZDa3BxMlhKVHBhM2hfYms4Um5qLVNqTVROelpBUVhHN2VGN0J0T3ZwNVBMbkRGdE9tdHNzYXFTakszS0VzVGJEX0J5c3FpXzNLQ3JZTUdfYVhXLUdGQU5hb0FhbEZwQjZteld0dV8zTW8?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue"
@@ -452,8 +531,8 @@
       ],
       "locations": [],
       "states": [
-        "Pará",
-        "Minas Gerais"
+        "Minas Gerais",
+        "Pará"
       ],
       "dataSource": "Google News",
       "sourceName": "Agência Minas"
@@ -596,26 +675,6 @@
       "sourceName": "Mais Goiás"
     },
     {
-      "articleId": "gnews_d6c42e956abde9ce",
-      "headline": "SES Organiza Força-tarefa Para Enfrentar Dengue E Chikungunya - folhadoms.com.br",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-20T15:59:56+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeTZOREZsWEFUYmtzcWY3MEdPZGhJakQ1YjVaMEIwd21CbU8yRU82SzRLWmxCU29PS2FkaXdmUEoyQUVwWS05Q2hyYnVFSjFoVlNaejN2c0k5bUpXZHNON0lFRm43eEVPVnlyWEF1N0trRG5Bc1h1OXZaMGFKUGFmRmV2cmF1OE9RclpETEgtODk?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue",
-        "Chikungunya"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "folhadoms.com.br"
-    },
-    {
       "articleId": "gnews_366f92fbf26888bb",
       "headline": "Avanço do sarampo nas Américas acende alerta para novos surtos no Brasil - Virgula",
       "headlineTranslated": "",
@@ -655,25 +714,6 @@
       "sourceName": "Diário Corumbaense"
     },
     {
-      "articleId": "gnews_b5400a0fa17d46f5",
-      "headline": "Idosos representam 40% dos atendimentos por dengue no Hospital do Servidor Público Estadual - O Mariliense",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-20T14:08:55+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWdVRHhHSGRyOFNlXzVoZDBUVElPaFkxa0ZHYWFTbzRIaVlFSkhoS3ppN0VSUDRISE9yMGRVWFNNMENvY2VVclNSV2VYNDg0aWFuMl8yREV3SjBRSFcwOFozdmx0T1dhMjZCSEFoM2lqMGdjS3BFbnl0WURWZFRIeU5IV0NXNS1aSGhNZDBJbG80RUkyME84YlpndEtYbENadUVyNnJ0ZF9BU3U0Y0hmMml3eXNnbjVXY2c?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "O Mariliense"
-    },
-    {
       "articleId": "gnews_d2d6fb806975961c",
       "headline": "Dengue no Paraná pode subir 155% em 2027 - Correio do Povo Penedo",
       "headlineTranslated": "",
@@ -711,66 +751,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Surto Olímpico"
-    },
-    {
-      "articleId": "gnews_e403d7de190c64a9",
-      "headline": "EUA perdem certificado do sarampo e Brasil soma 68 casos em 2026 - TV Sim Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-20T08:07:10+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbG1hT1JoN19wWndxbmoxNDhRb3NxQ3BuS0RZU2VhU1EwbU1xdWdSZE1SSU1QWGV1TzAwcjZsZzZhNUJiZDZZaEMzbFE4SFlSWUREMFV5TElYRlk3Y2U3Nmh0LTB6NVpMZHctTGxkYmhoM09mdENib2E3a1lYRTREVmVpb2xrUkVzYVdSdFpSTlRqcnF0YUlnLXVwRk5LR1dhc0U1T0JpWXk2aHdBZ2Nj?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "TV Sim Brasil"
-    },
-    {
-      "articleId": "gnews_7a021fac792a9c63",
-      "headline": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil - G1",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-20T07:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1VCeUZfRlZOQWxDUnFuenVsRTZVOXRFbzUyT29QLWZLTHd6Q3cyOVlBMlNoUHNMaFdIRlVHeVFCUHVVUl9sQzU5T1pvTkFpdzNjT2VMVUtpcWtuU0NLR0Y5cEw3eTgyMzNVa2dJbzdaSUJIeHJyakNTNUQ3VlJ0MEx0RU9RWVZsNmNGTTBMZUFka2ZQU25oaGdHamZKRzNUTXk4S250YV90VHJTSmJmTE5aVnNROVBOWTliTDFId1RyMWZlSmJzajNaZkNlV2RyTU5HczRWLXo5dw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "G1"
-    },
-    {
-      "articleId": "gnews_56ade32fc5ab87ca",
-      "headline": "Saúde de Mato Grosso do Sul organiza força-tarefa para enfrentar dengue e chikungunya - Nova News",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-20T04:50:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUpudmJ6QllpMUZxZVhfcWVfZGdtZ1liN1BlQTJNREZYTE0wQXIza25kRTJBNWlMbnFKYnQ0RlZJcWlHbXVGVkZXcWhKMDUtcFBRUnUzaUhqRW5LVnU1OW4xdlY0VVY5dUxRa2R1VklDYm1xMG5SVzdHWDhxTnJEMm54ek9FdVU4czlJamhtOVhyQTVWTjZSM25tT0U1bkE3blRQcTR2ejY0SFFjcEVqOVdnbDhxZENna2c?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue",
-        "Chikungunya"
-      ],
-      "locations": [],
-      "states": [
-        "Mato Grosso do Sul",
-        "Pará",
-        "Mato Grosso"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Nova News"
     }
   ]
 }
