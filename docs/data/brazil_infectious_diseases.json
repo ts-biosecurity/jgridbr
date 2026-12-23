@@ -1,38 +1,114 @@
 {
-  "generated_at": "2026-12-23T08:11:09.167231+00:00",
+  "generated_at": "2026-12-23T16:14:32.322920+00:00",
   "date_range": {
-    "start": "2026-12-21T08:11:09.167231+00:00",
-    "end": "2026-12-23T08:11:09.167231+00:00"
+    "start": "2026-12-21T16:14:32.322920+00:00",
+    "end": "2026-12-23T16:14:32.322920+00:00"
   },
-  "total_articles": 58,
+  "total_articles": 52,
   "state_summary": {
-    "Brasil (estado não identificado)": 23,
-    "Goiás": 5,
-    "Pará": 12,
-    "Amazonas": 8,
-    "Mato Grosso do Sul": 6,
+    "Brasil (estado não identificado)": 20,
+    "Mato Grosso": 4,
+    "Santa Catarina": 2,
+    "Goiás": 4,
+    "Pará": 11,
+    "Amazonas": 7,
+    "Sergipe": 2,
+    "Mato Grosso do Sul": 4,
     "Paraná": 2,
-    "Sergipe": 1,
-    "São Paulo": 2,
+    "São Paulo": 1,
     "Rio de Janeiro": 1,
-    "Mato Grosso": 5,
-    "Rio Grande do Sul": 1,
-    "Distrito Federal": 1,
-    "Bahia": 1,
-    "Amapá": 1
+    "Rio Grande do Sul": 1
   },
   "disease_summary": {
-    "Dengue": 27,
+    "Measles": 2,
+    "Dengue": 25,
+    "COVID-19": 1,
+    "Mpox": 16,
     "Malaria": 6,
-    "Mpox": 18,
-    "Chikungunya": 6,
+    "Chikungunya": 5,
+    "Leptospirosis": 1,
     "Doença infecciosa (não especificada)": 6,
     "Tuberculosis": 1,
-    "Measles": 4,
-    "Meningitis": 1,
-    "Leptospirosis": 1
+    "Meningitis": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_807e8669fe5727ab",
+      "headline": "Surto de sarampo atinge região de fronteira entre Suíça e Alemanha - Howl.link",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T15:24:58+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16TjhUZXVjb0dCdWdnYUgtcm4zXzd4aUFvN054NDJHU3dMSjJsdnptQUo4NTEydXRJbDcw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Howl.link"
+    },
+    {
+      "articleId": "gnews_c431d98e4234b8a9",
+      "headline": "Mato Grosso registra mais mortes por Covid do que por dengue em 2026 - G1",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T13:08:23+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZlluUktHTjdaQ2dOY1NzVEVtM0hXMFJfZ0pHRkRiS1JOaUUxVUw5Q3phSGdyai01QVFpUHd1U3JSWFAyY3Q4RjllbGl0dTExX1hHWnY2ODRSNkpvVjNjb1BKRkRRSzlzMGgzLVRPQjB4ay1lbFJtUlJWVEtBLW8xMmdhX2R6OGxfdmRuckVNdjE0bzB5MldneklhSzQzTWt4SUViXzRmQk91Tk9nWGR0bVJ0TzNzMDMxRnA0RW1qVDg1Q211WEU5V3BYMXFJY3ZESUtlak04a2pnZUXSAeoBQVVfeXFMTTB6Wms3TG1YYk92cmZCTFpDaGtlWTNFcXM5RW9rZlNDZkJqNERCdWxzWnhRWWV6N1EzZ3Z1b1ZRVnUtRS15b0pFdDNGVG5hVUZyYlVCaXBMUkdfVVA0LWpaSmQwV1lVSGliS2lZaWkyVGdHRVpJRndRb3NfSnJ6X2pCNHBod3Z0cXBtSHlld3l2RU5KekIwN0NGVmlXcVE2YjBGY1cyRlNZd0xkWmM1cXRNX1BUV3htNUVjN042Nk5DOUM0S1VHR1B0cUtxXzB1S2JoTWtxZkMzZ1NnMUFJVjFOQVduLTE3LURR?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue",
+        "COVID-19"
+      ],
+      "locations": [],
+      "states": [
+        "Mato Grosso"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1"
+    },
+    {
+      "articleId": "gnews_6b3b77a09748517e",
+      "headline": "Brasil registra 3.379 casos de mpox em 2026 e reforça campanha de vacinação - Jornal Agito",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T10:52:19+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYmFKdEJOc2tjWFpfVWVMTElaaVdGbUxEOEVETUV5eU8wbVMwd2FYYmxIbkRPc0loOUxlQ0xJTzRhLTJJejBsQ0lPM2NXQndETG9aYkEyS1BfM29HSGgyU1RDazNja1VsMm9JRDRibGx0Qkx1WWhQQnEzZmthOFRscmJWMFFobXhsRnRlZHhjZ2YzZXdsN25XQkFOWDJxZlZVNzhObU93?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Jornal Agito"
+    },
+    {
+      "articleId": "gnews_10068ef4f0d7a01b",
+      "headline": "Santa Catarina tem mais de 1.600 casos confirmados de dengue neste ano - G1",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T08:30:18+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcTIxX1NUZ2R4UzFhMldJVWI5WWlnNEVnNUE0aWRTNF8wUUVvZkJXOUNwd2pJWk5tekMyRmdkMVFwRU81Y0xGV1hmaDBlQ2xoZnlJY00wSkxCdXdLaVlVdE1yeHJHRy1lYm5qdmxRYmZKMXViaFRoUzN5MU9LSUpCRWVDbE5OdnhxQWhnWklVeVJVV1dOUlpEc2paRENJeVlYbG1uMVlXalJiRV9rdTU5YUc4YmVJQVVrM1QzYU0yTjhPMWVZT2xFdTJiOGNmTXBQSzluU1lEMGxfbDkwdHlCdFpFVdIB8gFBVV95cUxNWFIzckhVM2ZDWThReXJGY2xZWDlDazVoa3gxSHVrZFRLazZ0SEJpSDNjMlNuSnJkMDhFNW1VU3g5WGlTSVV2eDBTSEJ2UkJEenoyUTVXeFBZRnc4d1l2eFlWVVJ0dElzWEFYeEdkMFJEWTE2YzRna1lkUVY2Skk5Q0ZoeklIM0xVX1RRa3E4QVZDN3JqMDczUTBaZkhsOExkWi1uV044eTZFNThBN0JJREl5SkZWNUI5YWJDem1YbGRTRU1RUUw5NDB4d2o5ekd3UUQzN2tMNG5RX29kS0JBNkl0Y01wMkFNMXhGS2dvTFpqUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Santa Catarina"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1"
+    },
     {
       "articleId": "gnews_1ae4ef85cdafeb7e",
       "headline": "Férias sem dengue: veja quais cuidados ter com a casa antes de viajar - Tribuna Online",
@@ -151,6 +227,25 @@
       "sourceName": "Radar Amazônico"
     },
     {
+      "articleId": "gnews_65f5f91c4d97794b",
+      "headline": "Brigada Itinerante da Dengue reforça combate ao mosquito - Prefeitura de Aracaju",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-22T23:39:59+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uQkl6M1FfVndWWWRiSE5OY1BlaUFpZDhsSGtxZkswTnRvUzdubVl6VnNmS2hJaFZ0TVM4WU5CczRIN2dyNGpKZ0FNeHYzelRoS0lmYXVjTQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Sergipe"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Prefeitura de Aracaju"
+    },
+    {
       "articleId": "gnews_a622e2b49ea73545",
       "headline": "Cuidados com a Dengue - G1",
       "headlineTranslated": "",
@@ -198,8 +293,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVXh2N29RbW9IOWYxYUYxREN3NDkxSFE1NWotYm5RdmxNT1ZqMW5OOGE0RGhmWW9Kb3NhOWxSYVFBQTRmaEpCMXNYYnBNQ29vbHNOM29NMHYyYk5uOFBqMXFaTy1JdWhfV2UzVHVpVGpKb2FvZFVYOXhhY1RFRVhUb2hsZXlKQVVUYlVoeS1FWURuN1ZZbDE2RFhCMllkYVliNWkwc3BDaDhZSUpRX2xEU1ptTkpGTFpxMl9CWVBQV0Rpdw?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -276,8 +371,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbWMxVWRBTGJ5NG04VjZybXgzVUkwYm1vaUJweGJCcU53VkZGTldqS0szN3cyZlpRUDM4dDRfalNuQ2pGaVUwSVAxM2pLS1UxUEdoNHh3WHQ0YzVycFlMVVFzaFduTURiay04NkdWbVUxaGxnZHZTVlYwTmwtQU03THZCektuN0kzZWdDVmcxMXI4R0JINmNqYVNISldOZXh5X2dDMVNnX18xZjA1ZmJsRENJREZxSDJPMjZLWFBTckF1VkVZNmphbGdWa2RiYTVMUGhXQTZLYjEtVXVPMzVwU25fRWN1Y1BnQ1FfUnh3?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -285,6 +380,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "tempo.com"
+    },
+    {
+      "articleId": "gnews_f676bc5cfb969e2c",
+      "headline": "Prefeitura de Aracaju intensifica as atividades do combate à Dengue no município - Prefeitura de Aracaju",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-22T20:45:55+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUUdCaURydmNSTUFvOExMWXFwVno3MDRzQ1ZKTUNmOEhRdzNYeUhmVzhLWnBYMWllWDJWNkZobkJIc0t4OGloRGJQRWhfRm1jaWtOa0ZvTTRISFZ0QzhQdk1OQVlramhvUlhUSHJ5bjBaTTd1LWRJZzJBUWE3cUNLUkFTLXJ2Qlp1X1VIZnpCWFEtaWRhX3ZaTmxLZ1RidWxUTm5FcnBON0RNam5hSDg4X3Qwa1N3YWRoeEpkeE5FZVNZZw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Sergipe"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Prefeitura de Aracaju"
     },
     {
       "articleId": "gnews_5db92c3ecd2c5395",
@@ -395,11 +509,30 @@
       ],
       "locations": [],
       "states": [
-        "Pará",
-        "Paraná"
+        "Paraná",
+        "Pará"
       ],
       "dataSource": "Google News",
       "sourceName": "Tribuna do Paraná"
+    },
+    {
+      "articleId": "gnews_46ae7084e8c54974",
+      "headline": "HU-UFGD alerta para risco de leptospirose após chuvas e alagamentos em MS - www.gov.br",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-22T18:58:14+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQXJ0Y0pMeEdNOVZ6STYzU1NKOU1qdVRUdW5xcVVMOGpOSG0xX1VGLWtuVTlzOEV2OGh4YVg4djIzTTEwRVVkT1NFSnNHak9LRks0eGp4VVdOYV9qaE5GcE5NYVFBRklOcldoMDVqSVM0a0dtdC1PLXBhWWpfSXprOFlVM2daYksyeG4xdWcxZy1McUN1VFBCZXp2NjhGalQ5aFgwME9HVnFSS2tNMFpucmlETmQ1cGRzY18zWDFkQktWNEVib3Vhbm5KX2I5aEhUNWVxV01FTVVIVUg3Rlpwclc2b0NzdGx0Rk5VZDRURzlZTXV4ZHFmVDFYNXhPUGN0bWdMR1FHQkt6eUpLTWc?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Leptospirosis"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "www.gov.br"
     },
     {
       "articleId": "gnews_503940fbde8eed46",
@@ -419,6 +552,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "A Voz dos Municípios"
+    },
+    {
+      "articleId": "gnews_f00a0f854e108759",
+      "headline": "Casan reforça combate à dengue em obras de Florianópolis - Real News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-22T18:35:53+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVDBkYzdobGd6TkU3czFEQmk0ZzNpeUlLYlAtSVlpc1A4TGFwUHJPTkNueFViR19PbW5TOUs0UzNFeXllako5b3FBeEk3TlpEcWZ0WXVOR0VPazF3NmRGU3ZGUktwYkJqLW5XZVFCb3NjSGZsVVBYY1pERGM1VDI2bGhKSlhVa3MzZkI4bW14Q1JGb0hnU09CM3dEajJRb3dxVmpSVk5wQnZCZnpFTzloRGFsdEJJZw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Santa Catarina"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Real News"
     },
     {
       "articleId": "gnews_1c478365a89dfd1d",
@@ -453,8 +605,8 @@
       ],
       "locations": [],
       "states": [
-        "Pará",
-        "Paraná"
+        "Paraná",
+        "Pará"
       ],
       "dataSource": "Google News",
       "sourceName": "Tribuna do Paraná"
@@ -537,25 +689,6 @@
       "sourceName": "Agência Brasil"
     },
     {
-      "articleId": "gnews_953c7163296b5085",
-      "headline": "Prefeitura de Aracaju intensifica as atividades do combate à Dengue no município - Prefeitura de Aracaju",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-22T17:30:27+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pZjEzN1ZqdDRveExCUkRlR2RlVF9xRUk0WUxBdlpTUXNHLXpoaHFGTGdVWi1jMlB1ZldlNnBJUW90T0tuOEExMTRKQTNBR2FNd2s0eW9B?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Sergipe"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Prefeitura de Aracaju"
-    },
-    {
       "articleId": "gnews_eae1bf3eab26fad1",
       "headline": "Amazonas fecha 2026 com queda nos casos de malária e dengue - Portal do Marcos Santos",
       "headlineTranslated": "",
@@ -625,8 +758,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUy01elBpVXdXS1VCNXhsUnlrQy1GUy1wQnk4cUM1NzdhMThjUTEtODlNSDF6dkx5UWtEcnZNM0ZIRENmTUNiajhyQWR5dmNnUGF2ZGQtX05Pb04yVlMzdjl4c1hZT1d1UGdDcV9CMDktNTlnZVA3OER1Mk1VWXpJLWMwQmttbVhqSFkwWnIxWHF4V2trVzNqdXNPNFBDWVkybWZnMjVRblFlc3hJejNCeS1ldmhudjIza2dJcEFRTXJpemlZcTVtUWd2VVRhSDc2T21kdVZHNUlRYkswT1MwSXhB?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -669,8 +802,8 @@
       "locations": [],
       "states": [
         "Mato Grosso",
-        "Mato Grosso do Sul",
-        "Pará"
+        "Pará",
+        "Mato Grosso do Sul"
       ],
       "dataSource": "Google News",
       "sourceName": "JD1 Notícias"
@@ -790,25 +923,6 @@
       "sourceName": "Diário do Pará"
     },
     {
-      "articleId": "gnews_688d000d301b0c89",
-      "headline": "SES-DF orienta população a atualizar vacinação contra sarampo antes de grandes eventos - PDNews",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T21:42:06+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZXZJNjJ4NWtJNWFYNTgxX0VxSnBGMTY2Q0VFSGJ6VmVhLWV2a3FNdHdkNXh1ZlBEbkFhbkN2NU5nYWZRa04weHo1MDlHejVtbnB1bnRELUdhRWo0Y3JNVXB6REpRNC01a1lMNkg2VXJubmFZN0xXVjN0bkxCYkRkM1dNRFNaRmhnUmxxVllHUkhEcEVoT0lwUUIwMVc1UGRRSnBndEtYUmlmM0U2TFVqR0JNZEIwd245QmVIcjZ4SnVBQQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Distrito Federal"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "PDNews"
-    },
-    {
       "articleId": "gnews_486a2a7bec1872c0",
       "headline": "Fundação Ezequiel Dias participa de ato simbólico contra a meningite - Agência Minas",
       "headlineTranslated": "",
@@ -875,8 +989,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTd2enpDdG5oX2MyZHRpaWZNZWZlNDV1R3k4X1hNT3dPSEdwRFVlZzVHTENXWk1SbXY3ZDZEOFFIODMzTmtYVVlwQkZsMWRiaG96ekZhQmNPRTBYWVNaQnZOOWd4czZkODBKVGptd09UMld6c1RDUHU1U0s5Und4SXRTZkRjS3VrY24zalQ5QzNEbUd5N2w0OUxEcW9HUVZlNngxU2xsaVFILUlYOU9oMTkxR1lVV1Y2a1ln?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -895,8 +1009,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVmwzUi1iZ2ZkcUYwZVRoaFVIZUZfajdSNUJOaXVyRE0zYnhUZEhfbW9ZVXE2N1pDMW1ydXJSSkhBZkNpaDJsMFdlOE41SC1GT3VDLU51RGcwVGpkYlZ3ZDlaSFVJZ19TTEh0cnJXR3hJWExWUGlkajFlZmd6YmtURHl6aEc1T3ZVYjBycy1VUVhXNDZodHZmc2VHMnlDYmJZTXdZWnhJV0d6V1RVQkpRLVhrRDRXbW9uYnZ3Z0Q4NTNlbXYzM3gxSWwzUFVuN2xTYUtPcTBaSVZmWDQ?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Chikungunya",
-        "Dengue"
+        "Dengue",
+        "Chikungunya"
       ],
       "locations": [],
       "states": [
@@ -924,239 +1038,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Midiamax"
-    },
-    {
-      "articleId": "gnews_df9eea5f7f5308ce",
-      "headline": "Mpox ultrapassa 3 mil casos no Brasil, e vacina chega a grupos prioritários - Senado Federal",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T15:49:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjRtOUpNWEdrOTJYcnVEOHBwN3E3dVFndzhocXEtOXJhR1pCTmRvUllVSDJjckNqb0RLRkJURHhremN6eHE0UmlzNFRDbGNNV1lIRjN0SEQ3YVd2WGxqZXQzZEptSlUxOHR0TW53d1Bkb2pUdTVYUGdFVUk0VVBleE5IaGx2VHNhNWt1VHpzME9oTnJ1SEFHbzJib1JxMFlYMDdPOExKN0dTaDEyUDhFWkJJblRnZzA1Tlo2YlM4RUlCMmltRFRENA?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Senado Federal"
-    },
-    {
-      "articleId": "gnews_ee4047dfd5995639",
-      "headline": "MS recebe 350 doses da vacina contra a mpox e reforça estoque estadual - pontaporaemdia",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T15:40:09+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONVdOQVZxYTJaSF8wbFcyX1VqQmxjc19hbGZSN2ZCSDh1T3p5QnlyMHpRSjQ4aGpLTld1VVB2Y1NaTU9qckI3c0pfUWg4NWhkUmplQm9sTjBNU3hRTlF3SHk4MFlhcjlWdS02Nldld3hIU3hndDU0M3M2QVdGUmVQSWZFcy04dEpHaDNSQ2dHaHpBUVRzaW05S0JpaUc0QUpPQkpxQ0JFb3FKeG1yQWhtbGF2RG9nLTAwWnc?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "pontaporaemdia"
-    },
-    {
-      "articleId": "gnews_1c6121bf3d013330",
-      "headline": "Secretaria de Saúde lança novidades do combate à Dengue nas redes sociais - Agência Minas",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T14:28:27+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTk5Hak94M0QtVUtlZ01SLVd6NHp6VkJxeU9pbEUzU0pIOG5aNTA5UHVHZ0poWXk0ZmRGTVZvcFk3LWd5eHNjRFpOdy1lZHVvXzhyenBSZkhVWDk3LS01d2dOa0txWFRNQW1BMVFJOGhQTzkxZlhKWlpOR0V3WGY0eUlpbTlCdnF4dmRlUUdZSWUyZU5RNDFLMV9fdE9neHNDMjAydzA0WUFQUnZ0c2ZsOHgzTklKbC1RUWhUbm91MA?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Minas"
-    },
-    {
-      "articleId": "gnews_1b988336d1586f0f",
-      "headline": "Maricá adotará método Wolbachia para reduzir casos de dengue e chikungunya - Brasil de Fato",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T14:23:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmk5OXIwZnhpSXlUY1FjUG1IX2YzOUxtMF94ZFVuT3BrMWhMZXhyTDBYd3pXeUM2aENkZEQ1WjZwX3ExWEtvcS0zUURXTnR0QUZqWXV4ZklzdFBYQTJXWGtBVjBKd0lnWHVnR0JneGUzY0RHc3BBSHlVU2cyNlRrTVpLNExXeElISDhjLVpVNXBZT0pCUnRXS3hhTmxrTVpUYjgyRWdSOXEySG40M3lCVHJhX3I4enJkRkE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Chikungunya",
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Brasil de Fato"
-    },
-    {
-      "articleId": "gnews_3aecec9a30d8c787",
-      "headline": "Casos de dengue em Goiás já superam em 28% os do ano passado! - R7",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T14:10:38+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV0FvcklpODdldzgxWFBTTUNzRWZLNnpNVFJObzBqaEY1VGpVWlRCUzFxeFJnN3Nqa3JFRFhmYm1Fak94THRPZFZMZE91T1U2MUh5QmdfT2V4Um5vY1VXLW1BSkdPaFV2MDVyd0p2SmJ3V0dZT1B2NzBMOE9sM3N0eDhDaU5obGFTenU3WFdmaFJXYjVUVDVkS3NkVnNNWVNr?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "R7"
-    },
-    {
-      "articleId": "gnews_ccfd7efea8e376e6",
-      "headline": "Sarampo: ação leva vacinação a áreas isoladas do Amazonas - Portal do Marcos Santos",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T14:00:39+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkVOcFBiTlo5QXZtZjhOdEFheVdxWUxmNWtjTERMblYtR3QxRDB4Q0lvNi03UnZVRVQwYkpvNzVRTm94ajNIRGc1eFlaeld6dVY0UnlFdGlld2dDZkFJb3Rvby1ZUTFPYWRoMExKUGtXZW9ScUd6NTV5Q01VRTZyMXRBYkpRWVlMRm12d2dCaE1RMmlyQkZFQ0ItZXZYLW1aZFE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas",
-        "São Paulo"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal do Marcos Santos"
-    },
-    {
-      "articleId": "gnews_44484968028d6847",
-      "headline": "FVS-RCP reforça prevenção e controle ao sarampo em zona de difícil acesso de Santo Antônio do Içá, no Alto Solimões - reconcavobahia.com.br",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T13:43:06+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOb3hLeXZVZ0xRWnNJNm8zNWtQa1ZuT3QwMlRKQkxrMGJMdm1oMG50ZFF3cHV1djNTeFlHU0pQcm91SkxSNEFROFRiVG5lMEdBU2dhVU9PeExjMzN5Mm41TnlzODZ1c1FvRko4RThQLUVmWDEybkQ4ZHNhb29KY25oMDlKdFF5NXVJeHBIS3pqbkt3ODNDaFd1RDZMRml2VUxzVlotR3ZFajE2MmI0MV9wX3FleE01d0M2TUFKRFlqSjdSWF95UHZJVlR3dEpSU0czbDliVW9fbFQ3Z24yM1NRR0YzdElSTlFaUkJmY2NoRQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Bahia"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "reconcavobahia.com.br"
-    },
-    {
-      "articleId": "gnews_383209836a029494",
-      "headline": "Mato Grosso do Sul terá novo inseticida contra o mosquito da dengue | Notícias de Campo Grande e MS - Capital News",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T13:41:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOczZZVDRLaXBMRlNfbGN2SGUyMzl3Y290cGl0MHdaSWpQVFZvcmJ3N3JaaTBIUVVqUUxyTUItSlhxY0EzZUZfQk5XQklMMWxHMTlIdk05RkR1UU9wNWtJUjBpOXRwLXZUbTJFU3FIYUFPcWZ0bUFxcF9vWXVXZ3JBY0NlQXZZR1FMMUJUMU8zb3FJR3FtNEFhQVEzcEhCeW81b19TbVl1NXdmNjVCRk9IaWMwRm5QNUp6d3pUbGRlYmNkYndXY1UtWjNubmlIQQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Mato Grosso",
-        "Mato Grosso do Sul"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Capital News"
-    },
-    {
-      "articleId": "gnews_437e441f841cc80f",
-      "headline": "Enchentes elevam risco de leptospirose e acendem alerta em todo o Mato Grosso do Sul - Capital News",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T13:02:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbml6SkptSlhDeHhTaDRseTFmakxuWFdkOHNrSjJ0VjNHVmE3NEpZZmlLeWtYU0I2aW1rXzdfUkFOcWt6TkhSRFhQSDk5d2Q3YUl4UC1RSjhOMVJIMlFVOXJ3c0NWUXpfOFpTWVdFcC00NnYwMGNudUE5WVNUNEZBUl9TdHdlN3NCeHNLdExmLXk3STNpWFJkVkU3aXlvazJybjBqWFhmQXpmdlJ3NTV2UDdmVEJXT0xhNGlST0M5NWVOUnhLa1NQNXlhZDJxUUR0Mk41LWpJeWMtb1RXeTBZb1gzWVE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Leptospirosis"
-      ],
-      "locations": [],
-      "states": [
-        "Mato Grosso",
-        "Mato Grosso do Sul"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Capital News"
-    },
-    {
-      "articleId": "gnews_4ab33c1bc1714fb5",
-      "headline": "MG tem resultados positivos na mobilização contra dengue - Agência Minas",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T10:17:24+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX1R5LUlNTzdQM2dxcHlWUFJVRm9XS3BOZndZZUVYLXU3NU5Uc2tRZ05pblFTc19uRll0cm5xM3ZDa3BxMlhKVHBhM2hfYms4Um5qLVNqTVROelpBUVhHN2VGN0J0T3ZwNVBMbkRGdE9tdHNzYXFTakszS0VzVGJEX0J5c3FpXzNLQ3JZTUdfYVhXLUdGQU5hb0FhbEZwQjZteld0dV8zTW8?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Minas"
-    },
-    {
-      "articleId": "gnews_7ed0262d44ba4ab2",
-      "headline": "Programa de combate à dengue é apresentado na Agência Metropolitana - Agência Minas",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T09:47:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHg2ZWRkNTRhb05WVXB5RHhFOFFtb2FicEI4MGxLMTQ3dzR4N1FiYnNMTGtnb3lndEtBUDVJc2xRZDBZQ0dtOVd0V2RQa3hpRWhCT3lIS2lHbWpYdkRTczlMY3dHUVQ5X1hpQy1lQVk5RXFEaHJwQ2hNaVh1aF9QbWFSUzFEYkxnMkVaNHp3OUtFOENRS2h4bnI3SUs3ekVsdlFsUnlza0hPR2pGM3BEemdEUm5YTkE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Minas"
-    },
-    {
-      "articleId": "gnews_9cf3edae32d6c2e8",
-      "headline": "Amapá confirma primeiro caso de mpox em 2026, vindo de Belém - TV Sim Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T08:09:33+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU1JMdUJzTUpqblZtU3BVTW5lTDg5Um5hVlA3a1RjREF1YVJXREJQbXFaT2Z0VnVLS19WVlh6UUpMWUVQU3E4ZWh1ejhBUFd3aGRTX3NYamdNeVI2bmpIOEUwTTBXSmN6VHhLRkhnY2xjM1lRWW1vMFhVaW04TERrMThFTjRmcXlKVlRzYzdUdzZuZmI0UUZjTTdmbWFjWGhXT2paT3BfcmJ0TXd3M3d2SzF3?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Mpox"
-      ],
-      "locations": [],
-      "states": [
-        "Pará",
-        "Amapá"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "TV Sim Brasil"
     }
   ]
 }
