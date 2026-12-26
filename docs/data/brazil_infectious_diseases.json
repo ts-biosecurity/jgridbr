@@ -1,30 +1,127 @@
 {
-  "generated_at": "2026-12-25T16:12:58.964696+00:00",
+  "generated_at": "2026-12-26T00:24:20.703233+00:00",
   "date_range": {
-    "start": "2026-12-23T16:12:58.964696+00:00",
-    "end": "2026-12-25T16:12:58.964696+00:00"
+    "start": "2026-12-24T00:24:20.703233+00:00",
+    "end": "2026-12-26T00:24:20.703233+00:00"
   },
-  "total_articles": 30,
+  "total_articles": 31,
   "state_summary": {
-    "Goiás": 9,
-    "Brasil (estado não identificado)": 13,
+    "Brasil (estado não identificado)": 10,
+    "Amazonas": 11,
+    "Sergipe": 1,
+    "Bahia": 1,
+    "Goiás": 4,
     "Minas Gerais": 1,
-    "Rio Grande do Sul": 2,
     "Pará": 3,
     "Espírito Santo": 1,
-    "Santa Catarina": 1,
-    "Amazonas": 2
+    "Santa Catarina": 1
   },
   "disease_summary": {
-    "Dengue": 18,
-    "Avian Influenza": 4,
-    "Influenza": 4,
-    "Mpox": 1,
-    "Leptospirosis": 3,
     "Doença infecciosa (não especificada)": 2,
-    "Measles": 2
+    "Measles": 11,
+    "Dengue": 14,
+    "Mpox": 2,
+    "Avian Influenza": 3,
+    "Influenza": 3,
+    "Leptospirosis": 1,
+    "Malaria": 2
   },
   "articles": [
+    {
+      "articleId": "gnews_26adbde62c9d1ee0",
+      "headline": "- Jornal Panorama - Jornal Panorama Minas",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-25T21:14:28+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOblU4ODh1SWFoQ0hOU0hSSGlFTVV2TWlTMnpfcUNnM3ZEOHBrWXJyT2hRUk9xcDhvLXlnTnI0Snk1bVlUTV9KcVUzb0RqbGQxcUZvLWo1cUlFaVZJbElVTFJnTU9lZ2dNTmFOVEl5VnExdFFZanhLMXJZdzdvcXFseUphQUhUYkxB?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Jornal Panorama Minas"
+    },
+    {
+      "articleId": "gnews_408854423f84bf44",
+      "headline": "Amazonas chega a 48 casos confirmados de sarampo, com registros em cinco municípios - Portal - Rios de Notícias",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-25T18:00:55+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOE1lYnRJSmdDbmVESkdhYndyZE4wTU1INnlFeW9xUndnZUdyYVdWZjlwX1lJMktmOUlUczNDSGxtMm9ndTFZeWlfLWx6blBiNWVQd3dYUW9JTGJjRE0tRTl3SWM1UE0yWDh5WnV4UFZJZlJ5b2xRbEc4aDNuajkxZE5ZLXdHenBIWEl1WFlSeDBlSjJ4QXJUdkhGTWIzTk0tSWlOZFlwYVVaTEp4ZThlSGtRSl96d2tp?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal - Rios de Notícias"
+    },
+    {
+      "articleId": "gnews_7a90ed431e8dea36",
+      "headline": "Agentes reforçam combate à dengue na Zona de Expansão de Aracaju - Prefeitura de Aracaju",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-25T14:59:05+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlVVFaTjZvS0EyWGIxTnNWelJRVEhOSEpCT3VlMGtJTEdrck9oLUQtVFFWaHdMb3Y5bTY5OEZrVEtnZWpWM0ZvX0xtVjQ5NVY0dzBUTUxHSQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Sergipe"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Prefeitura de Aracaju"
+    },
+    {
+      "articleId": "gnews_817bc3309c274a06",
+      "headline": "Mpox: Bahia está entre estados com aumento de casos; veja como se proteger - A TARDE",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-25T14:19:19+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2dBeHlzZGFNakF0QVJaMHc4MDVfWGE4a3NxZkhtWm9DZG5WdVd1WEpzbXRpUERLTUNZV0F0Zy11c0tKLU4wc3p4cjBBWTVyQ2FNMERpZVN4T2JjdWNHQWtKSTBqYXlGOGF5TTBILU9oaXZlS2FGeHJuY0RVYnI4b3dwN1NCbnBoNDJ5TE1FVjhGR1VTamRBMmxVdFlqS080eTJBRTNZZjJMMldZ0gG0AUFVX3lxTFB6eWU0VWtJRTdsT3g5R1RGcHFTYVNDd3M5dmNTejBfT3pNS3pxMTdicjFfdGJkbVN1NW84aXJZN29xRVB2UWN6ZXNlcUtZWmkxVy1yZDczSXRKbWZwcmRhdG1LOUhacjk3ZFU4ZEs4VFhJZUc3NWVqaEE2UmgzZWg5M1drLW50YUdwUVpneUtYR0hkdF9Ick13TE5JVjZzSUwtOVRrbjVVakFZczVlTmx5ekc2Nw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Bahia"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "A TARDE"
+    },
+    {
+      "articleId": "gnews_5618961696a5f5d8",
+      "headline": "Amazonas confirma 48 casos de sarampo na região do Alto Solimões - Portal Mário Adolfo",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-25T12:59:05+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObDM2T0dYSWtYY2ducWtXY1pheGxRSmFHOU01VVhQNGE1UW9MRWF2N1R1cTRKMGdJbXhyWTFTR1hOVTNnd2xQZUtTOXRUXzUxdnFxM0xPdnZ0RDlxYzhMcE9WM2VpWi1XZDNfSnJJZkJYQjF2ZjNPYl9Rc1JzVlY0c2lELXZxaThUQ1J2MVVmVmNvbVk?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Portal Mário Adolfo"
+    },
     {
       "articleId": "gnews_98aa89f3fddbc8e8",
       "headline": "Goiânia retoma uso de fumacê diante de alta de 30% nas notificações de dengue - Jornal Metropolitan",
@@ -62,6 +159,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Mais Goiás"
+    },
+    {
+      "articleId": "gnews_46a574f7c84b5fe9",
+      "headline": "Combate à dengue: Ministério Público do Rio recomenda ações em 18 municípios - Diário da Guanabara",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-25T09:01:02+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3RPT1VXMm9tLXVWdkFEdDk4ei1fVzV0UkQzVXJXNi1nZGgxNEtZQ3dWTFBNOVNqZm9XU0hIMzJHODRTVkMwS0lJVXRUcHpFT0hRX1dQRmJSeTBTTTNJZ0ExZ3k3X1FIQTNRazhKSlhRLXQ3Y29NQmhKdjFkVzA3MGdzVER4ZGhRdDFGSlgwNG5mZDZicW12STJ2aXFrdzJFX0lOSGRR?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Diário da Guanabara"
     },
     {
       "articleId": "gnews_71e5da32e66dee5d",
@@ -102,24 +218,42 @@
       "sourceName": "Diário da Guanabara"
     },
     {
-      "articleId": "gnews_2a766f7341254aa0",
-      "headline": "Organização Mundial de Saúde Animal considera como resolvido caso de gripe aviária em granja no Rio Grande do Sul - Politica Livre",
+      "articleId": "gnews_8c537a2e863395dc",
+      "headline": "Amazonas chega a 48 casos de sarampo no Alto Solimões - Portal Você Online",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-24T22:15:33+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONzIyNjFTY2JCcUdCdzRSQW9YWGg1MEw4VGhxWENGMW1kU2MzdkFZWDdXSVgxRWVJd2gyN0lQR19Xd2lwUWJFYWM2Q2hkSEdoeDB4SFpoOUZPa3NpSjdISExQUUQ3c0cxWFczb0pZcHZ3ZGNkeHVrNWdDVUpvSnVlNUNqY0w4cVgyczBTSnlHbnZtM2FZTURGNmx4UXNaOERlaGszQmtNMmhiY213amtaTkUyWnRPd2ZmcXdCR3FtSWJFM3FsQkxiSlN3Z1RrWG5k?oc=5",
+      "publishedTimestamp": "2026-12-25T04:52:07+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTJwMVpfQnliR1ppUjBTNlZ6azJ2X09ENEdQY01fcWRjU2o0TkppNUJHZzdDS3ducks5RkpPUFZGNGdIYWdyUW9kTnhVSGlOQVRmSU4xUzVZdHdKUG9DRGdRR0xCcmpaX1hZeTdjMnZISWhXQWJ1UHcxNmp1Q2JoVEZuWQ?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Avian Influenza",
-        "Influenza"
+        "Measles"
       ],
       "locations": [],
       "states": [
-        "Rio Grande do Sul"
+        "Amazonas"
       ],
       "dataSource": "Google News",
-      "sourceName": "Politica Livre"
+      "sourceName": "Portal Você Online"
+    },
+    {
+      "articleId": "gnews_29151c605fc07e24",
+      "headline": "Amazonas registra 48 casos de sarampo - G1",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T23:46:18+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeElzRkxXRHdDUWJzLXAtV2YtODdrUlNNX1FUV1VYNGY2YlZpZUJQMnAwbXo5SmJFTmxhcm1FYWNUSlV1TjZGRkhvWF9HU3NIb3lqNkhEX2M5dmp5SVplYzY0aDhFd3JSX1Z5QWkzLUw3bTNPd1NxclpraF9fRkQzd1RydUxrN0pTYS00OHdWNTRrRFdYRWF5Y0dDN215U3ZIT1lTMFlYM0FNZDVVWlFOctIBvwFBVV95cUxNME9TSjg0ZXhVQ3drNHd5dGhKRFIxR19EQWpnTW5RbHBPRXgzcGlNUUQzUFVESERDZ0g0MV9TRGhmM1pIY2ZMRV9vVWZxcFFmVDNiZ2U3aVQ4by03MDBqQlNLMmV0S3I1RVJzYzhrYlNVQlU1bmRxc1hUY3F4SWl5MDlmd05JVVlRd19NWkVlZEhQeEh2eTQ0ZEdjcVRJRUVrZm8yR2t2N1dueFFZVUs4RGYwVG5Ialk3YllpYUk1VQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1"
     },
     {
       "articleId": "gnews_4154a78b03878477",
@@ -141,23 +275,23 @@
       "sourceName": "Tribuna do Sertão"
     },
     {
-      "articleId": "gnews_0905937dbd4f0f63",
-      "headline": "7 pessoas são diagnosticadas com leptospirose após corrida na lama em SP - SBT News",
+      "articleId": "gnews_804ab9d1221f50c7",
+      "headline": "Sarampo chega a 48 casos no Amazonas, todos no Alto Solimões - O Chefão da Notícia",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-24T21:02:17+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0ZUVUwtUGlFd1BzeHhHZjBiWll2MDZaWkYxMW1MUUNNOFNDYUJVdjZvR1MzUUcyd081R1hpUURkVUpnQXlGMVhpRG1DOUFVanJvY0xxeEtrbTl2M3JpTGJMejJOd0RtNTdYUlNJTEZtYnpmQU96clVGWHVuRlR5Q2hpOXpxX2RkWlZWM0VOOXFhMHhsRjJJNzhWdV9ZSHVFRlpzbHZZU203a0JjTy1ZVUlHMGY?oc=5",
+      "publishedTimestamp": "2026-12-24T19:35:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnNmVhMGlHbU5nSURRUFVEU0kxQkNsRy1KVS00aVRRbHVXMzQ3OTdxSUhsNDU4S2tOYWRfY2ZlOURQMnZsV3o2YXF4UUhuMk9sUUpyLUVoQ0hTcVY4OFZlU0ZqcFdYX19GUlNRRTgyTjNfUQ?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Leptospirosis"
+        "Measles"
       ],
       "locations": [],
       "states": [
-        "Brasil (estado não identificado)"
+        "Amazonas"
       ],
       "dataSource": "Google News",
-      "sourceName": "SBT News"
+      "sourceName": "O Chefão da Notícia"
     },
     {
       "articleId": "gnews_ae329e529d89a408",
@@ -213,8 +347,8 @@
       ],
       "locations": [],
       "states": [
-        "Goiás",
-        "Pará"
+        "Pará",
+        "Goiás"
       ],
       "dataSource": "Google News",
       "sourceName": "Jornal Metropolitan"
@@ -239,6 +373,25 @@
       "sourceName": "TNH1"
     },
     {
+      "articleId": "gnews_2155e8c736f62a99",
+      "headline": "Amazonas chega a 48 casos de sarampo e reforça vacinação - Correio do Povo Penedo",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T16:33:03+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2tZNE1yTWVYWEVWRi1rWWVDWWJkVTh6SDJ6aDZjN2xjckZJRDJva1B5T2tiVXNyV0h0dUlTZjlCOFZkV2FVMUpaSmZHa3I4bGwzbmlLYzdXZFBKSDhpb0M2Q2FmVFFid0d3VTlxdEpjZ2JESnJrNjdBS0FHWG56enV1R3hWa2xZQTFHd0hWWUtaRXNGMVB5OWI1VDVlZUJ4TlJtcTE5TjRBN28?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Correio do Povo Penedo"
+    },
+    {
       "articleId": "gnews_c5e9f3e0f119b09b",
       "headline": "Dengue no Espírito Santo: mais de 20 mil casos em 2026 - Tribuna Online",
       "headlineTranslated": "",
@@ -256,6 +409,44 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Tribuna Online"
+    },
+    {
+      "articleId": "gnews_d8459d03f68c3d3d",
+      "headline": "Dengue: casos em SC mais que dobram em novembro, e verão acende alerta - uaaau.com.br",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T14:05:59+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMlh3OVJ6WmV2SlhJblduRU42enVuWUdBX29zbVlBMklGd3lXT3RSeW1tcVZpNWFRWnd4Uk95TFpoNzVBQzNIczYzVGxVMkFvZXlXRzFkb2ozalhlU3NTb3RDTndwY1ZnOVZQWmZLa2x6Rm1Ya1hBb0xLLXFQUXBndExreE84TmxQVE9wcWhPYUM4YWQ3aVduc0FOZzBsUlEw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "uaaau.com.br"
+    },
+    {
+      "articleId": "gnews_7122fb63c2903097",
+      "headline": "Sarampo no Amazonas: veja quem deve se vacinar e onde encontrar doses - Rede Onda Digital",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T13:41:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXdETkcySldnbW9CRFVwMHgzblNTQ0JQRHgzNEh4a2E4WlhHaEZ6ZzhTT2EwWEc0U0k0bkRfOTkwMXEtRlRoemJfVV9uaXZzN3doVlRVNm5aeTV2VkdhT1VvUlNPdmhrZ1o2c2dVaTdFd2xVWjdhOHZocTBhdDRhZlcxSThkSjFNc284Q3ZFcnhnYWRJTldCRy1Pa0NXbTZya0FQWFhPVElWMDNv?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Rede Onda Digital"
     },
     {
       "articleId": "gnews_d8a35513b3e493cb",
@@ -277,23 +468,82 @@
       "sourceName": "Diário Goianiense"
     },
     {
-      "articleId": "gnews_626f62cc934cc6ba",
-      "headline": "Dengue: casos em SC mais que dobram em novembro, e verão acende alerta - Uaaau",
+      "articleId": "gnews_4f306abf0a8b660c",
+      "headline": "Novo caso de sarampo é confirmado em Santo Antônio do Içá; Amazonas soma 48 - Toda Hora",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-24T13:28:26+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWpYLWR5YVo2YWVqTEYwc0N4MmpIN2hTM3VINXU3SGx4YzNCc2V2RGl6X0g0QXFQbGdSMnZtODR1Y2Y1ZXp4WGgxZ0t6bUEwTndoUFl3c3ZLbGZMSy03aVZWblhCNXh5ZkhnVEpvVmlnWjg2Y0I2bnpVVDJNbVdMNlhUb1lZNGQ0bGJ3QnZnZ3VhbDBZQXVSMkE3ekdFTXZPX2dRbGE0T2xPeS1z?oc=5",
+      "publishedTimestamp": "2026-12-24T13:28:54+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaDRYd092d01tT3prOUdWZXVRRUo3ejBhbWFfYzJ2ajlDTndFVUphVVlKaGtNYWRyanNsbzFOeWZGaUVHUy1HMkVJdTdVTEJEaWpSQmdTemdydWxPQzdDMlNPcXNJb2hhd3UyQW5XR0FIWkNHMm4tZWZCdWhPUnUxWHhvSWRpSktBTkFGVjRQUk1wdm5nT1N2VWpFUGg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Toda Hora"
+    },
+    {
+      "articleId": "gnews_fa2c985f5c14989b",
+      "headline": "Amazonas registra 48 casos de sarampo; quase 90% dos infectados não estavam vacinados - G1",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T11:56:50+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRzktYm9GYUNmd2lVSTFGOUZrTXgtX2Z5QkNfRlZNNkxtODNXRmYwMW1RdmRXVkxUejViZW8xRE56T0c3RldCU1J0Y1FpY2kyNVlGWWFFQUlmTnBiUjBza2VtRE45YmVETjNUZExPTXBRczRES1ozRnVEV2lGdHV0Tk5jS0NuUlRHbXZoNTJ2VldqOG0tWGdyRVcxR2w0VnZoRmdvR0tKd2xMTDg0d3AxQXVqQV9LVkNNWVVEWUw2SHdxYzA0TnpkZ1BBdXF4dkFlQl92N21heDdQSWJXZzRNOXln0gHwAUFVX3lxTE5RMHY2RGRfb2JhY0ZjbVNRMjFCUm02eFJNNFE2TFBlVUFZUTMxaG84TEVaWlpwMksyMG1pSjJpS0FyeW1nVWNiVVo1R254WVZ2WlZLSjBqZFN4UDVTdV9mZkZweW42cjk2UmlUSEJZalB1UWpyS3ZkT3hLZEhiVEozTm81Q01CdVU2ai1FSnVjVVdaZUIyQlpzMTJvM2ZOaGdkbGMtcWpLUVNmRGVRSTl6NVY5bWYwa0tkeEhkWW45NEx2S29Ka1l5d2k1MkozUVRnbG8yRkVpTVRheGcxR2VHOTNjcUFzcm1YSVd0am5tNA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1"
+    },
+    {
+      "articleId": "gnews_48a9abe92cb9b7f8",
+      "headline": "Por que a dengue tipo 3 é uma preocupação para 2027 - Sulinfoco",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T11:21:40+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc0lxallfeEw1TXJ6S1ctVzJHeGtURi1PNmRpTGdYcDE5Z2xRUHVZUjFYeUtZdFZ3aVQ2ZFRkeEpVamd3M1Exa200SkRJYlBpOW5YU2FJUFV3eGI3ZjU0Ym1jaUo4ZG4tMldXUFA0S18yZWctNWxhZXpiV3VvM01BSHRiVVRhWjZp?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
         "Dengue"
       ],
       "locations": [],
       "states": [
-        "Brasil (estado não identificado)"
+        "Pará"
       ],
       "dataSource": "Google News",
-      "sourceName": "Uaaau"
+      "sourceName": "Sulinfoco"
+    },
+    {
+      "articleId": "gnews_70ddd4125c61b2f3",
+      "headline": "Amazonas reduz casos de dengue e malária, mas sarampo preocupa - BNC Amazonas",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T11:07:17+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQam5tMlR4T1pyV0VtSDlYaklCNmxjV3BTanR0QmlsdVdhbWljVkZkcXhuVWtlQVlBbmppd0h3bldnYnR6eXptbGg2c3hSdGFabXVxczhtbGp6Z1FJRGEyUnlfbklYQ3FSVGN5YzV2WF9kQUNrYk9OczBFNk5iTGlKdjJNS05NLWNoQUVacjFDWTVUdE8ycThQQ0NOZHNkcDQ0OEE?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Measles",
+        "Dengue",
+        "Malaria"
+      ],
+      "locations": [],
+      "states": [
+        "Amazonas"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "BNC Amazonas"
     },
     {
       "articleId": "gnews_eddf3f922b929a17",
@@ -348,258 +598,32 @@
       ],
       "locations": [],
       "states": [
-        "Pará",
-        "Santa Catarina"
+        "Santa Catarina",
+        "Pará"
       ],
       "dataSource": "Google News",
       "sourceName": "ND Mais"
     },
     {
-      "articleId": "gnews_8a280cc7d671abc3",
-      "headline": "Governo de SP confirma sete casos de leptospirose em Atibaia - Jovem Pan",
+      "articleId": "gnews_a8a8e358c4f34188",
+      "headline": "Com queda da malária e dengue, Amazonas amplia vacinação e enfrenta seca e sarampo na fronteira em 2026 - G1",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-24T00:12:42+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNWdNaGltOTlUbnlEcFFwYUxiLUlJWlJpQmhtcklaT0ZfNjl4VEJ5aHVmSDJES3ZwcVFrMmpucks2MWsxX2M1S1lXbWZjM3FiVjZMbzdkVG9JUlAxNVMyRVhPTjlPQ01jV09BV3Q1OWR6bEFQc3RleE1qbW1teDRIUndhMFhfVWQ2dDl6VkVsV0pHWHpHTGVr?oc=5",
+      "publishedTimestamp": "2026-12-24T01:00:41+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbGdFX0xfbmVtdFhXZFBTS3NaSk9yaENvTzRJZ1lSeWp2dmwyX0Nrby1LMTNKNGtYenloSGJZSElOUVpOQkhsejliOFRGUTlmMFF5WHBkNkdvbzJHdXpyOTVEUmVHYklMeUVSZFk0ekpKZEFjTWUtb1VEQWxtcXpPU2pfRGlfdFNYaEZ1NkhnZG9CdFkxUXpSZ0lxQ214Vm5NQzlfUmFfZ2JqV2VTUm5JbTVpWGRBb1pZM2daTDVjWm1QWXJDazBvY2NqQ21NM1VhMWR5T1BGVGRVdl9EWDJjdkJTYWZPY09uRmdGV1RiN2p1Z9IBgAJBVV95cUxOUU1zWVo2ai15Rk9ZNVRGN3kzZTdleU1pdVRweVVZMFBjN05VZm9WWnVua2txdVNPbGFWUzIwUUhLMzhfcFhpT29KQzk3d3N4ZDdFOWZIc2tvNEJlRXhhc0o4aEhaNDBOZlpJOFp2NmFUMTNLUDR2SnRBeFRWMkNzMGtzS3ZkTFZQQTdhQVlQUnhKWDJSYmU2a1ZDUkl1ZDA3ZXZCRktoQ2h5NF9mWW55WGczRW95SV8xVjUzQi1GN1kzdXlSTmMtLXFVQTVNTDhFWXJWc0NVT3JsT2dUTzVROHFCMkNvV0Z1VDRxV19zTlhsaGk2VlJvODNWSnNibHVX?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Leptospirosis"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Jovem Pan"
-    },
-    {
-      "articleId": "gnews_cc3eb3ad4deaff5a",
-      "headline": "Por que a dengue tipo 3 é uma preocupação para 2027 - Nexo Jornal",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T22:52:33+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlBWekRNTzg2UzlaUzlSbEZ6WFFIMzVOVnpjMEpSMVdJbDZWa2NFSS1uWkVnUFlTZ2d2cUxhMEUtV1pmR3lqUldCQldMbUhUUGJuNnJNQ0FlTjJ0RjBvT2F3ZnB5cy1LLTlwcDEyZEIwU1pFajB6dF8wc05mMEwwbzQxaWtldw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Nexo Jornal"
-    },
-    {
-      "articleId": "gnews_ff8ed2496e7372c9",
-      "headline": "Fumacê volta às ruas de Goiânia contra a dengue, que já soma 40,5 mil casos no ano - Enquanto isso em Goias",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T22:25:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTzYwNC10UlBpU2JGV1I4S296WW1yVXJWeGhlcnRyT0E3X3EtTFBpSkljVzBqWk8zV2RDSVhJbkhaR1BiZUg4ekxtYkN4QTcwSTdEeklNa2p5bVNxMF9ERFdLSVZKdVBfOGJucnpBSG9FN1lURFhKbkhTY0E0ZHVJRDlPS1JrQUVIX1pEZ0JhTHhTOFZvS2RoVUFFTERTd3IzenZjcXBKYzlMUHludmRvM09PekhHZ051eXJpUFlzQlBUOWM3R3M5T200WWNxLXZIMUNyZml0Z3FZdFR4eGtyaDd6T2dyUQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Enquanto isso em Goias"
-    },
-    {
-      "articleId": "gnews_51ea3dcc7bc53940",
-      "headline": "Viagens de férias exigem atenção redobrada contra a dengue, alerta Saúde de Porto Alegre - Terra",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T21:41:49+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNX2dva0E4UUNJTkVwbS1aTHRhSXVIbXRaUFlTbVZ4c0J2V1c5Mng1UktCSzFjX3hvQ3B1cUU4c2gtNHM3aW5CUk9KeThLSmNVb1dXT0JtRklVcUJUd3h1NTRkWFdFdE9OY0tUSXlieGJQZ1VWcVpkQXFheVRKRGc2MEJLcUZpMnZldmRUVy1udlN3RW9mRVR3WElMSXlPTnlwSFhjVTBpZDUyV0J0YlZ0M3JFRWdjSkd4WkFpa2MtdmxkTFgtUm02aXUyTzhCcVljOVY4eGdWcEI0QzBoQ0RTZks1R2NvNnNCLURXZWFzU0dNblprQjV2U1BZQlBHdkdFMlJxSg?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Rio Grande do Sul"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Terra"
-    },
-    {
-      "articleId": "gnews_51e3327e59f8d750",
-      "headline": "FVS-RCP atualiza cenário do sarampo no Amazonas e reforça a vacinação - REDE BRASIL DE TELEVISÃO",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T20:44:20+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2JkRFR3TmZFU2x5SC1nbzBJZmZuTWREbVF6OE9vOVpLR1lZcjh4bkREQ1ZGWExTVmdBOEpfYW1zUlpKWnNoTHZzUWtJLWJDc2ZPakhNWXl0MU9CdEg5Nk45R2VKSm5POTg5cGhkb2pPc09UVmNBNjA5SEZnaGkxUUZsVUh1OHFYdmE5cV9oWGRadHpUclRwNHplT0tUZklUcTU2TmFB?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
+        "Measles",
+        "Dengue",
+        "Malaria"
       ],
       "locations": [],
       "states": [
         "Amazonas"
       ],
       "dataSource": "Google News",
-      "sourceName": "REDE BRASIL DE TELEVISÃO"
-    },
-    {
-      "articleId": "gnews_834f4e7fcbaf142d",
-      "headline": "Prefeitura de Goiânia inicia fumacê em bairros da capital contra a dengue - estadomaior.com.br",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T20:31:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYXZFeU83V2ZoRko1WFJ3a0NWYW92bFNWNkRON2ZUdExwTWNZbzY2eHNrb2ZCNzJXSzRESUppZVU0SG1KZlNXT29pYjF4cW8zcmgwVFdqdk1GM2VLVkRUMXMwUkk5QkU0V2VkdEN0TDBZbEs1b215dHlUMHZsQXhkeHhpWHRObkQyWThDTm9XXzNNblVyOExKcnJaN2Z2TWhhTjc4YXFCYjBmX0huODloeDZldnRhUQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "estadomaior.com.br"
-    },
-    {
-      "articleId": "gnews_4a29dd3d84f560f7",
-      "headline": "FVS-RCP atualiza cenário do sarampo no Amazonas e reforça a vacinação - vamos adiante",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T19:48:20+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTnFva1FTcm9Za2g2Wnh4dFhZVEgweU9YR1kycWVxUndSaUZzZWx4QnVXNno0LU9xM01RNllrem1zV1AtejY0c1hNLVRXS2tiVVVmb2FlNEItLWFVOFhBWVZZeHgxdGluRXBpazJ4bVpoRHhiOWFyN2NFSER4T1FPdktPa0hmVmRUM0tyOVJkWFY2TDhrTnVNWUlQRVpKVGx5UlF6bkhYVDBjREV6VXRvaXNn?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "vamos adiante"
-    },
-    {
-      "articleId": "gnews_a17ba469276561e6",
-      "headline": "Brasil pode registrar 860 mil casos de dengue em 2027; El Niño preocupa autoridades - Rádio Metrópole",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T19:44:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQemYyMVAyV1FOcXRtLTNTY0tPZEpFMVBmRzlLSHFLSVdDNnhPbGs1V2NrQm9zNG0wUlRHNjVyWGs5NUxXLTF3SVUxWlZSUzRqeDFJelNxc2RMcklhV2syV2RnQjBzRDRTM3NIWFBybzlBNUNBSlA0LWRPUnY4WFVtLWpOOTdVTEF6RlctaHhYZ2hRVlVKSkw4dHB3MURhVTNnbVJ0bmdTcXQ3Q1Q1M2xJcnQ1LVBIaEJzZXBCTEpKekR5emp4NlJwcm9R?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Rádio Metrópole"
-    },
-    {
-      "articleId": "gnews_25da3bdd88e222db",
-      "headline": "Goiânia aplica fumacê nas regiões Leste e Norte contra a dengue - O Hoje",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T19:33:33+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2RYRi1mdmV2d3FyR2xWeVdyeFBxSWRIc3NhZnkzWDk3WU5nRmhUMTRZRFU1VDJLWF9JdjhPNU1IdGExNFdfeEQxY1ZMSms5UjRUNVZJZmxoYjA3d3A2MDVVTzZocDkxLXBqSVZyZ0ZEM05oX01oTDdNeEpvU3k0TDBFSi1hbzQzcE5ac05HUnFfZ3dxRTQteg?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "O Hoje"
-    },
-    {
-      "articleId": "gnews_facc9ed02a618b16",
-      "headline": "El Niño aumenta risco de dengue no verão de 2027; Brasil pode registrar 860 mil casos - Fala Você Notícias",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T19:31:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWFJEX04yREtuVWxEemR1dTIzTFNjSWxJMjh6bWRFVk94NDNwWWFhbDNlcGpod09ObmF6YW92aXgtR0FaSFB1dDhZeG9yN21Gd080NjBjTzdhM0k0bzVvWjBKYmZQQVl0NEJXUUlvM0pRaGFBMUpHRHlyTDNDYUlmQVVIS0s2bkMydmVyV1ZYS3hDNW1vdjdKU1Bjc0hHSFl6Snd6ZXR6b1RjNjZTc2xVT3R1ZmFxNlNtN2tQVy11anB3cWRxM2JLa0RCNVRwWUVnTkpsbg?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Fala Você Notícias"
-    },
-    {
-      "articleId": "gnews_9206796222358258",
-      "headline": "El Niño aumenta risco de dengue durante o verão no Brasil - A TARDE",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T18:04:52+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSlVkRHNQYnp4SWxkNWsxS0VmYXNoazZHMml5WTlsaDZUZC00WHh4WlR2WnNPeVBzN2VpOFhyTWZoeWh5M2Q2cWNxcTc4eVNtTElFdnpOcEFqTmRHSTFTVlg3MWtpV001UWpjWkhVZmpVcU5udGxaRmoxYm9aNUx3RTR2RlEtSm1QWnlHVVFwMVRMTlJFdDBaQ9IBoAFBVV95cUxQaTdtYk5uaHhNclJjMUlNVk5SZkVyWENKQXZhVFkzMDBmdE9MS0dfLWVTU3R4X0lsN1BUZTBZU2tmUldzRnRaa1h6em1OZXRqeU5CU0F0VWM0OG9kcm5uSTBGTmUxMVdRZnVvM1g5SFdranNpYkpERFczd1BqbTlfZ3RCNkxIQkFSOXVUQm5GTlZ6S09HLVZHWDFFOERucHBQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "A TARDE"
-    },
-    {
-      "articleId": "gnews_f21a2fa0757875d4",
-      "headline": "Goiânia retoma aplicação de fumacê em bairros com alta incidência de dengue - Jornal Metropolitan",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T17:08:51+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWZG1sMG9ndUVtR3ZqMHNITndyLVVzVXB0TWZYMmVxbUN0TTc2SHIzWlFUOFVBek1UOUM3R01wbDlDbkZST0YyVWw2dUpNa3BMc3NWMV9CZ0Z0cmlZZ1pDMko3c2tSRG44ZmEzalEzVlp3bUxFN0tVdWVIYw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Jornal Metropolitan"
-    },
-    {
-      "articleId": "gnews_4e72c6960719a9a0",
-      "headline": "Prefeitura de Goiânia inicia aplicação de fumacê em bairros da capital - goiania.go.gov.br",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T17:04:07+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXl5SUtRUlQzTlNtdkE2Q2FMUmxvS3lzMk5lYXdVZTNnNmEwSWNQZkg4enplUFQ2MC1RdTh4SWVnejNTZW42WVFMTGZ2NTRKQnJsdVJTZGJLZ0ZhamMydTFUNVVsZFQxM0VaUXEyVmd6TnpQNm1WQXJEVVczS3pmNjNIdzBEN1YxaVB1Ulp6aVFwUmpKbXY5akMycWNQM1JJZWNDdUFYblpqUQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "goiania.go.gov.br"
+      "sourceName": "G1"
     }
   ]
 }
