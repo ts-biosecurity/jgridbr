@@ -1,32 +1,71 @@
 {
-  "generated_at": "2026-12-27T00:25:28.902033+00:00",
+  "generated_at": "2026-12-27T08:09:43.336828+00:00",
   "date_range": {
-    "start": "2026-12-25T00:25:28.902033+00:00",
-    "end": "2026-12-27T00:25:28.902033+00:00"
+    "start": "2026-12-25T08:09:43.336828+00:00",
+    "end": "2026-12-27T08:09:43.336828+00:00"
   },
   "total_articles": 20,
   "state_summary": {
-    "Pernambuco": 1,
-    "Rondônia": 1,
-    "Pará": 3,
     "Brasil (estado não identificado)": 6,
+    "Sergipe": 2,
+    "Pernambuco": 1,
+    "Pará": 4,
+    "Paraná": 1,
+    "Rondônia": 1,
     "Mato Grosso do Sul": 1,
-    "São Paulo": 2,
-    "Amazonas": 3,
+    "São Paulo": 1,
+    "Amazonas": 2,
     "Bahia": 2,
-    "Sergipe": 1,
     "Goiás": 1
   },
   "disease_summary": {
-    "Dengue": 9,
+    "Dengue": 10,
+    "Mpox": 5,
     "Doença infecciosa (não especificada)": 3,
-    "Mpox": 4,
-    "Leptospirosis": 2,
+    "Leptospirosis": 1,
     "Malaria": 1,
     "COVID-19": 1,
-    "Measles": 2
+    "Measles": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_93b40631c2a830b6",
+      "headline": "Dengue cresce 12 vezes no mundo desde 1990, e Brasil tem 45% dos casos - TV Sim Brasil",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-27T05:43:49+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWRodWFVcGdRV3RtdVNEcW1wUUNWTEh2aVJpanZSRXZETW9SODkwM1hBVU9IWm4zZTlMdU5BX2hhMXpmYXdJaE9YNjE1Ukk0dlhMcjhfUUZtd3ZWbm5mVUFTWlFnVGQ0MVNndkpnMzUtbHZTdnY1MVBfUjRMN0Z6UDFLSjlwWUZ0MEpyRzdDX3VlQlpzWGNLM1dnNkQtZjB1QnVzMEVYNzRWYVJfUktaTWRRUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TV Sim Brasil"
+    },
+    {
+      "articleId": "gnews_83f40de19f8b2d0f",
+      "headline": "Médicos e enfermeiros recebem capacitação sobre dengue - Prefeitura de Aracaju",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-26T22:05:50+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd282UG0yNjF0U1F1eUl6QWR2eG9lbjQ4a255aTB5cFJrLVlaeWNCNFVwN196aFQyTHg4WW9fb2t1Rk9tOGc2TmIzSnduMjE4anpJWUpLVlBxTEVxRFB6MWdWUktjQ0h3Tk03ZU5TMUdYbmJMY2xLOGEtY1hpWUpYYjl5eE84OTRXTU1odEFEWkxVQ1g4cEE5QTQ4M3ZWTU9l?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Sergipe"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Prefeitura de Aracaju"
+    },
     {
       "articleId": "gnews_2d8ce0e4185a007a",
       "headline": "Piscina abandonada com foco de dengue ativo preocupa moradores na Zona Norte do Recife - Blog do Ricardo Antunes",
@@ -47,6 +86,26 @@
       "sourceName": "Blog do Ricardo Antunes"
     },
     {
+      "articleId": "gnews_3de4e04284b97523",
+      "headline": "Ministério da Saúde reforça prevenção à mpox antes do Réveillon e do Carnaval - Gazeta do Paraná",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-26T20:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXN4d2hOLVlXb1JvZ1NyVVZIVDdUaXJiLWpiT3A3OE5aNFM5WWpVUEhKSl9TdmNqTHd4bThhQ0N4VXptdkJRSTVtdlRSVXF3ckF3OW9vUXo3ZUFmejBESU81VmFOaFJkc2JvYm01cVhYcXNVNGlySzdJUWh4NVBYb3Z2bTE2M2IzQlMxSFRSMkZKRFpNZUZVN25SVk9fZ0o0NmlGMklxZDZmQVc0cWFoRW8yYnBCZw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Pará",
+        "Paraná"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Gazeta do Paraná"
+    },
+    {
       "articleId": "gnews_cc95feecb1776539",
       "headline": "Chuvas frequentes reforçam alerta para prevenção contra a dengue - Tudo Rondônia",
       "headlineTranslated": "",
@@ -60,8 +119,8 @@
       ],
       "locations": [],
       "states": [
-        "Rondônia",
-        "Pará"
+        "Pará",
+        "Rondônia"
       ],
       "dataSource": "Google News",
       "sourceName": "Tudo Rondônia"
@@ -95,8 +154,8 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa1pDRmdfSmhLNmp1Zk5ZSWR0R050NDl6b0lLNFFteWRSbHI4b1dEbE9EaWk2T09SajVQVG5BTjhCOF9yVDRmMmhLa1VEaU5iRWw2Tng5aWd6UGVFWmNHQTdwVDRVZENSTmY4SlFtdmhGQ3F4Q2dWY0NNVUVlMHVtbW80TU5XZF9HdUVSVGVEQVhlNlZzRGFPYk9RVmJFZElJaDJSdnpURTJKblFNTlR0ZzNDQURtMjlRVnpGNDFVcUFHVUU?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Dengue",
-        "Mpox"
+        "Mpox",
+        "Dengue"
       ],
       "locations": [],
       "states": [
@@ -352,63 +411,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Mais Goiás"
-    },
-    {
-      "articleId": "gnews_71e5da32e66dee5d",
-      "headline": "Casos prováveis de dengue ultrapassam 400 mil, diz Ministério da Saúde - Diário da Guanabara",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T09:00:49+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUlhtdnZNYVJLVlRsNUd0R3dKcXlpaWE2MEZfLWM0VllkZ2t2MUhoTXBfd1QzUElaTTl1bE43ZnlJZ3g2SWFzdkQ4cnF4VWNiVUE1NUJ3WFdCWGw3VWhmSE41aUFSYk1UVTJTcnRxTnJvS0FQeldBTVl2bkFhVUx0VFFINWtnYkFWQmRwdndjTkJCVnNpd3JJRmhVTmtnQQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Diário da Guanabara"
-    },
-    {
-      "articleId": "gnews_8c537a2e863395dc",
-      "headline": "Amazonas chega a 48 casos de sarampo no Alto Solimões - Portal Você Online",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T04:52:07+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTJwMVpfQnliR1ppUjBTNlZ6azJ2X09ENEdQY01fcWRjU2o0TkppNUJHZzdDS3ducks5RkpPUFZGNGdIYWdyUW9kTnhVSGlOQVRmSU4xUzVZdHdKUG9DRGdRR0xCcmpaX1hZeTdjMnZISWhXQWJ1UHcxNmp1Q2JoVEZuWQ?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Amazonas"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Portal Você Online"
-    },
-    {
-      "articleId": "gnews_fe9683e8d8143b97",
-      "headline": "Governo de São Paulo confirma 7 casos de leptospirose após corrida na lama em Atibaia - Notícias ao Minuto Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-25T01:40:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWmktbXpaZ2t6cG1HRUczd3Iyb0YzZ1NvSU43WDVQSWhBREt5TnhwLW5WOVdGQ2VUTUNHR01yd2RmZ3BhTlgyencwa0pPQ3VoOC02VlJhNzFoVm1WZVpheWEyMl9GOS0zdURaTU5PVHpMR2kzeVMtZFd5dTY0TjVwVV92UGRjNzRoQVozRHpYM2hNdDhfMlNkQzRxbk1FRTQ2cXVlWlQ0aG4zZjd0LTVOM3B6X3RPNldCVDZ3eGZRbkhpRWxMeXREX01QU2NVSkdBelE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Leptospirosis"
-      ],
-      "locations": [],
-      "states": [
-        "São Paulo"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Notícias ao Minuto Brasil"
     }
   ]
 }
