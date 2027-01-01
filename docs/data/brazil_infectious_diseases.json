@@ -1,37 +1,56 @@
 {
-  "generated_at": "2027-01-01T00:26:59.189952+00:00",
+  "generated_at": "2027-01-01T08:10:39.601435+00:00",
   "date_range": {
-    "start": "2026-12-30T00:26:59.189952+00:00",
-    "end": "2027-01-01T00:26:59.189952+00:00"
+    "start": "2026-12-30T08:10:39.601435+00:00",
+    "end": "2027-01-01T08:10:39.601435+00:00"
   },
   "total_articles": 30,
   "state_summary": {
-    "Brasil (estado não identificado)": 10,
+    "Roraima": 2,
+    "Brasil (estado não identificado)": 9,
     "Bahia": 1,
-    "Santa Catarina": 2,
     "Pará": 7,
-    "Goiás": 2,
-    "Sergipe": 3,
+    "Santa Catarina": 2,
+    "Goiás": 3,
+    "Sergipe": 2,
     "Mato Grosso do Sul": 2,
-    "Roraima": 1,
     "Mato Grosso": 1,
     "Pernambuco": 3,
     "Acre": 1,
     "Amazonas": 1
   },
   "disease_summary": {
-    "Dengue": 21,
+    "Dengue": 20,
     "Measles": 1,
-    "Doença infecciosa (não especificada)": 4,
+    "Doença infecciosa (não especificada)": 5,
     "Avian Influenza": 1,
     "Influenza": 1,
-    "Zika": 3,
-    "Chikungunya": 3,
+    "Zika": 2,
+    "Chikungunya": 2,
     "Whooping Cough": 1,
     "Mpox": 1,
     "Yellow Fever": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_6465e72a0a25bc92",
+      "headline": "Casos de dengue mais que dobram em Roraima e chegam a 816 confirmações - G1",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-31T23:39:11+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSmN6VU1lNG9vS2N2UWllcVMteXZmX1NHLXk4MjhmcXFRcUV5WnRIWmFuLWpPOVp6NF82dFVkT3JDOTNQUUx3MHRGUDlTMmFWdEhKRE8yTzExdTlSYk50S3JvS2hqajl5ajBCUnBHd29TN1JjZ1l0d3hPY2p1NEs4UmNEYVFvdjhGR2NpNTQtdTVLYUstaUhDZEJXU1hTWTVONDRucE5GZ2Q5S2dFeXNtRTdmNTFZaVlkVWtVenl1VGdzWlN5RGtzenlrbzVLRFh4UHRUMXYzekN4Z2JYSW1HTUFVX0Fudm5XUGgwcU1B0gH8AUFVX3lxTE1HdV9OWEozQW1xdUtfS3JYMDhGckxiM004ZTlsV3FENnBFUHhYLVNaR2VyMjFaVXRhWjNpZkY5cG1NS1ZGX05ZRFJxZjRRTGg5d05McjNMYnA4ZGRnSi1LVGJhdlhQXzlsdmtsVlhJZEluWm5Bcm1HV3V5Nkp1YnJWMnQ0XzFXTHJoTE83VHc3ZFkzTGliTFFSM1pTTnhsbklJR1I5TGRXV3FIOEx2T1lZWVBXYVE2ZU5Sd3dKbVN1NjNIYlgwY3FMM2pmZmxCNzNvak9NVWVibjJWcW82M0k4cTNLSGpYVlVLdk9HcGlvSEo0T0hwNUQ0V1NXcQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Roraima"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1"
+    },
     {
       "articleId": "gnews_01d39798d178740f",
       "headline": "SC identifica mais de 65 mil focos do mosquito da dengue em 2026 - ND Mais",
@@ -84,8 +103,8 @@
       ],
       "locations": [],
       "states": [
-        "Santa Catarina",
-        "Pará"
+        "Pará",
+        "Santa Catarina"
       ],
       "dataSource": "Google News",
       "sourceName": "Santa Catarina em Pauta"
@@ -216,9 +235,9 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRmhxTFgxb21hWjZtQjRSSWEyOU5icWVNYmM5VDFyZUZ5RDItQklTLVRpSTBzelA5OEpSOURqTkxsdlVpRGhPdV80TjFoWE1iZXo0cXMtWlNLeE5JcEZ0dUtzc3JMR2pvSXNWTTJYTXZwZnRKeHFMVkVrVGlMU29KWHJscVJ6YkdCOWpacm9RMTFKSTZmU2NFdGJuc2x6VEpjaFNrb2Zqb2NETTVIMjNlWkQtdmpFQjZMVUdpNDlmdmtuaVk?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Dengue",
         "Zika",
-        "Chikungunya"
+        "Chikungunya",
+        "Dengue"
       ],
       "locations": [],
       "states": [
@@ -275,9 +294,9 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMDFVeXVNWXBwWU1QWnVmTDhuZzM5NVJELUVJLTN1aVdCQ0ZBSUUtV0RsZVlzTjBXdU44cFJleW9NaTRnN0oxWnZPOW8tRGlMQlJlc3kwQjJld1pfSmVsTlBIZV9RVjQwRTU5ZElNYUxFTnV3anJRNFFkZ1ZkREM5WFA4QlJSQzVYd2N6cFp5WXRzUGpoUXp3RFk3N3VLaUJVMHJtMF8zdnhtc21IZ09vRkFrU3gwR0ROelRrWS00TmVpVDdsYVJ5NHRoeUlYZ3dWVHZUaTJHVDBxN3c?oc=5",
       "originalLanguage": "PORTUGUESE",
       "diseases": [
-        "Dengue",
         "Zika",
-        "Chikungunya"
+        "Chikungunya",
+        "Dengue"
       ],
       "locations": [],
       "states": [
@@ -342,6 +361,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "folhaestado.com.br"
+    },
+    {
+      "articleId": "gnews_d19cd58f182fac4b",
+      "headline": "Goiás emite alerta sanitário a unidades de saúde após mortes de bebês que receberam alimentação parenteral - G1",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-30T22:55:48+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWF94THZoUWV5WkVWUlpBT2tXOVRlV2hSVkEzUDhBc1k4ZFZPVzJBczUwOW1GbnNiT2tYNlpBRlVWU0dNcXJoMmQ2QTMzaDRrNnZ4dldrVWxxckZzdFBkb1JFQkFya2ZsVlFJQXk4dWxlT2Nndkh5d1hUcEdSbm1GaXNJMHZRSHp4eUtrYUtWeWhWVDk1YUN4MXJXY0g4bDh2UzB3bFJvaGpST0lSakZRNF9mVTI2T1kyTkU4U09uczRoQdIB0AFBVV95cUxOYU9GQ01JTGs2eEtiUUtkb280eVFWTGl4aXJsY2w2ZGFhM29rNmdFZkRpUWJzUnFKOFhWX0Fxamt0SDZzMThqVW9SaExPZ3hBRGZTUE96NEJBRWItbU9vb01KZ2lsNmRUQkhXeGl6dENmNk5DOFZqa1QxMU1ocnBRWTFFazB3SzZlck5pclFjWmFRdFcyUVhoRTZmNWdqNDRmVmlqRmdTUzBtMFhRR0NmVjRvNk10dmxWa294NWtaTTl1b0t2RVpJcjdjazhJSEx3?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "G1"
     },
     {
       "articleId": "gnews_f088ffda56829267",
@@ -433,8 +471,8 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso",
-        "Mato Grosso do Sul"
+        "Mato Grosso do Sul",
+        "Mato Grosso"
       ],
       "dataSource": "Google News",
       "sourceName": "Capital News"
@@ -535,27 +573,6 @@
       "sourceName": "CBN Recife"
     },
     {
-      "articleId": "gnews_7f235f4cfd6b663b",
-      "headline": "NCZ define datas dos mutirões de verão contra a Dengue, Zika e Chikungunya em SJB - Rede Hits Fm",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-30T13:10:59+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOajBPemE2eEQ2VUZabmVHZDUxVzU1SDkwMTZOd1hwcnpFRUdKNHBhUWMyQ3g1S05VZzZQTkdtQlE4UHlieWhtLXlXVl9vaUd2YV9abkt5TGt4RkU4cFdxRWtCTmRndWpBZmsxUWp6NmwwOFJtYTJ0QWJXc3p2azdDMDVHYnJEa09NNXc2Z2t0TW04MzJjN3hMeGE2ZHBqRlctOXpN?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue",
-        "Zika",
-        "Chikungunya"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Rede Hits Fm"
-    },
-    {
       "articleId": "gnews_0dc9c4cff5fbf0bc",
       "headline": "Dengue em Pernambuco sobe 28,9%; calor e El Niño favorecem mosquito - Edenevaldo Alves",
       "headlineTranslated": "",
@@ -593,25 +610,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Mais Goiás"
-    },
-    {
-      "articleId": "gnews_a4f4611ee1a36bc7",
-      "headline": "Infestação de dengue é a menor em 4 anos - Prefeitura de Aracaju",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-30T07:01:49+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zOUJoWDlxS3kxb2s1c1lxUGQtaWVXaGppUWY1V005UXluN3BxbVZpazY2WU94WnZjRzFqSU5hTWVqZm1XNmVKOFNBYy0xd2loYmpaSVRudw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Sergipe"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Prefeitura de Aracaju"
     }
   ]
 }
