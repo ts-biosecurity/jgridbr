@@ -1,27 +1,147 @@
 {
-  "generated_at": "2027-01-02T08:09:11.518200+00:00",
+  "generated_at": "2027-01-02T16:11:59.798091+00:00",
   "date_range": {
-    "start": "2026-12-31T08:09:11.518200+00:00",
-    "end": "2027-01-02T08:09:11.518200+00:00"
+    "start": "2026-12-31T16:11:59.798091+00:00",
+    "end": "2027-01-02T16:11:59.798091+00:00"
   },
-  "total_articles": 20,
+  "total_articles": 23,
   "state_summary": {
+    "Pará": 9,
+    "São Paulo": 3,
+    "Brasil (estado não identificado)": 4,
     "Goiás": 5,
-    "Pará": 7,
     "Santa Catarina": 2,
+    "Mato Grosso do Sul": 4,
     "Mato Grosso": 2,
-    "Mato Grosso do Sul": 3,
-    "Brasil (estado não identificado)": 5,
-    "São Paulo": 1,
-    "Roraima": 1
+    "Roraima": 1,
+    "Bahia": 1
   },
   "disease_summary": {
+    "Chagas": 2,
+    "Dengue": 11,
     "Doença infecciosa (não especificada)": 8,
-    "Dengue": 9,
-    "Measles": 2,
-    "Chagas": 1
+    "Measles": 1,
+    "COVID-19": 1,
+    "Chikungunya": 1,
+    "Mpox": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_8b1bbae50aa9d6d0",
+      "headline": "Município no Pará registra surto de doença de Chagas e quatro mortes | HiperNotícias - Você bem informado - HiperNotícias - Você bem informado",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2027-01-02T14:04:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0poWTY3RGFWdGllTHVwdWVGTUdCdnVWRGVnLUNlN3pzMFhzSDFFM0ktaVJtbFc1NDhMWC1HLURrVFh6MlotZW01QWN2c3N6eDI2ZnhBNElOTnpmUzlHZWFwY3U2aHdqVXd3M3ZZMjNaXzM3TDJ3TFhtUjg5YWloZFFtRktBbkVPdVE0bkk3MHdUSXJwT25GNGxwbUN4SFdDeWhJU1YyMlZGR0M0Y1E?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Chagas"
+      ],
+      "locations": [],
+      "states": [
+        "Pará"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "HiperNotícias - Você bem informado"
+    },
+    {
+      "articleId": "gnews_4018c448178bc519",
+      "headline": "Calor e chuvas frequentes reforçam alerta para prevenção da dengue em São Paulo - Inteligência Brasil Imprensa",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2027-01-02T13:51:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQREx1WVJCX0xOUXo5QnpCdmRPMjltVkE0bVVTZFNScE85UVdLd0h0cUVIc2VTODZUenI4T2E4SS1PSTdvZlo5ZWFJd1ZJbUFiTDc2dmNBcXhoVmFrUTRrZFRHbU1lY0k5ZVlEc3NqZ0U2ek5hZFNTbkt6VzI4OGsyY2Nhcm5xZFFnTFNrNnhNOXNjYkRPaDA5NzhzOTRZVmNhbFdIcWdBOEhBMkVGZnotZzBHNA?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará",
+        "São Paulo"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Inteligência Brasil Imprensa"
+    },
+    {
+      "articleId": "gnews_820918eb7cd70aae",
+      "headline": "Calor e chuvas frequentes reforçam alerta para prevenção da dengue em São Paulo - vamos adiante",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2027-01-02T13:43:12+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2RDVmxFYUxjbzJtekZCbElHZFRvYUd5cW1SMjFEeElnNkxOUDUwc0RfdV9xTU42ZTlGRWtKV0djUmlFb3I4czU5c05ldmZxek15RVZDaG55Y2doVmhBMG9XRHA2N2JneFF4ak9KNm54Y3ZMNlY5OC1KeXN2OVV2ZThNNTFLTFdDZU12a3NZZUpyaGlaTnZWUTZKT1pxOElxV1ZjN20xMG04M2hDWVBUNmxySjFJUHRRZFNtRFRQdw?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Pará",
+        "São Paulo"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "vamos adiante"
+    },
+    {
+      "articleId": "gnews_cca9cb9d2b957032",
+      "headline": "Piracicaba confirma 97 casos de dengue em 2026, queda de 98,3% em um ano - TODODIA",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2027-01-02T10:00:05+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUF92TGRfNGcwREQtREJVNFZfVmdhWmMzMFF3OVAwSXhmb3ctdFh1SEFrTmhrOEJpVUJCcFlxVnY5MlR4ZHBIVDcydm1CVldTRVpZdUpsby1fbTE5VDg3a29ucnlGbTRUMV9JQWxJUjNsNVotWFhCUTNrYmhpRmI2LV9xZ29zTWpueDJFcGxJQUdSakVSSF9zalAwTXpoWFZmQk9HSHdJbWthQ3hDbGtpeERR?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TODODIA"
+    },
+    {
+      "articleId": "gnews_5402915d11064638",
+      "headline": "SUS retoma vacina da dengue do Butantan, mas sem concluir inquérito - TV Sim Brasil",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2027-01-02T09:20:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcHNxUWhScURySDdoY3doSDc5WVNDWEhweE9DNFhjSTRQU3hDT3BCLUtTOUloNXVxcEFIOU5pVW1LejQ2RWhsVFFsaERiNlZRdGhMdDZDeFJwRHZxWFNXUDJKTWdGN0NTWXYzY0FpbUZLUS1CWnQ2Q21jMVMxYTFwblRkS0w4XzR0dVQ5dkdOenVIRmhJa25wN2ZidlcyQ2NRcnBXNGlFY3ZFTXZhZEhRcVdyTktsUQ?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Brasil (estado não identificado)"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TV Sim Brasil"
+    },
+    {
+      "articleId": "gnews_0123644a6b72f8a6",
+      "headline": "Goiás investiga surto de bactéria em oito hospitais após 14 mortes - Diário da Manhã",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2027-01-02T09:01:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWVl0NE9xQWV6VnkwT25MaGxBbTBUX0NubkpTUm03blpNNUxMNGd4aWtWZjBMNWNpWkZ3cUNlQnpJWTNSalRhdUJWS2IxalRzV1cydVppb3llVDVJTGlaZ3ZiczlDWnZfOV9tZ1kxX3lST3ZNcTlNSWVRaC1nemhhbXNjcE5JYXNWdEhEX2xrTTN2UUZGdUZYMjBBbUotX19i?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Doença infecciosa (não especificada)"
+      ],
+      "locations": [],
+      "states": [
+        "Goiás"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Diário da Manhã"
+    },
     {
       "articleId": "gnews_eb8589126f64f20a",
       "headline": "Goiás investiga 14 mortes de bebês e crianças após suspeita de surto de bactéria - O Tempo",
@@ -74,8 +194,8 @@
       ],
       "locations": [],
       "states": [
-        "Pará",
-        "Goiás"
+        "Goiás",
+        "Pará"
       ],
       "dataSource": "Google News",
       "sourceName": "rioverdeagora.com.br"
@@ -132,8 +252,8 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso",
-        "Mato Grosso do Sul"
+        "Mato Grosso do Sul",
+        "Mato Grosso"
       ],
       "dataSource": "Google News",
       "sourceName": "Capital News"
@@ -171,30 +291,11 @@
       ],
       "locations": [],
       "states": [
-        "Mato Grosso",
-        "Mato Grosso do Sul"
+        "Mato Grosso do Sul",
+        "Mato Grosso"
       ],
       "dataSource": "Google News",
       "sourceName": "Capital News"
-    },
-    {
-      "articleId": "gnews_6fceb20e2ac4dd57",
-      "headline": "Dengue pode voltar a subir no verão e projeção chega a 866 mil casos no país - Ultima Hora Online",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2027-01-01T15:11:34+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWVzaVVmd0Z5SEdJbkhtZ2tNWFZkY1JQdTdrbFJ1SkFPT3E0WEI1TUdfWE5MNGxHNTFqa2xPeWtoR3JJM2xhY09tZUs5c19FNW9kUWF3STlWRThJajhRal9xd01nb0lHOGFZdDhaeFlyemJHVWppSFFnM09GeEhic0otUVVUaDVFbkp3aExiV1VyQXJZUnE3VTFYX3RxLWl4bVcxaU0wbVhBdFVPRzlQLVdoU3NsZ1VjajJqRg?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Ultima Hora Online"
     },
     {
       "articleId": "gnews_f4142a7820d89dc1",
@@ -214,25 +315,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Band"
-    },
-    {
-      "articleId": "gnews_faa1627a750bb631",
-      "headline": "Alerta na saúde: Mortes por dengue no Brasil foi recorde em 2023 - Diário da Guanabara",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2027-01-01T11:52:17+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV1dEV2RLUFg2YUVOYmNlb1U2NlpsVHF4YmdEZW5CZW5yNDVfbzlIdnBxeXNNT05Sa0dsRW1IM2kxX0dRZG5UODNLdjF5dW9kNGFpajAydGhYSzV0ajRWOTU0eV9wVi1SRXJzZEhZTWx5QmRoOEttVXRWaEU4OGt6OWJqa1I4WnY5a1dRSHVOTW9Dd2FHU1E?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Diário da Guanabara"
     },
     {
       "articleId": "gnews_8244d6ea01fa3168",
@@ -325,11 +407,51 @@
       ],
       "locations": [],
       "states": [
-        "Pará",
-        "Mato Grosso do Sul"
+        "Mato Grosso do Sul",
+        "Pará"
       ],
       "dataSource": "Google News",
       "sourceName": "Folha de Dourados"
+    },
+    {
+      "articleId": "gnews_ee649a6f0d18f4e6",
+      "headline": "INFODENGUE PREVÊ 866 MIL CASOS DE DENGUE NO INÍCIO DE 2027 - Bahia Econômica",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-31T17:45:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQejRFNGFfenN1M0RGTmR4VmFMSWRPbnlvYXIwTmMzRFpwUzJqRWNPNUwwX2NJUktqRGtYa0REd3R6Y3pyTUVUU0RXRUY4bktfOGlVSHRrU1JqdEtBbkJ3cnVmUDMxME15eUphV1FONmc5YURmRlBpeEZQRHdOODRWMnhrY0c1MGRGN0ttX3p0LVRrMnJTWVo2VGszU21NZjhXR2Y2YmhqaXE5WHFyelN3?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "Dengue"
+      ],
+      "locations": [],
+      "states": [
+        "Bahia"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Bahia Econômica"
+    },
+    {
+      "articleId": "gnews_ca8c2b491fc65215",
+      "headline": "Surtos de sarna, mpox, chikungunya e covid fecham ano como alerta da saúde - Campo Grande News",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-31T17:35:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPenAzcE1FM3F3Qk9BdjFjYmRLRmFLbWxOalRCaTVQeWY2WjVhQmFDakx0Vm1FZzE0MTlXYzVJQ01TWGdDelliSURfa2JFSTBERlpFSkJwRnBod3FwaVI2UUYyb3dQci1SdUo1cEhFdk9yRy1zbG80TkNka0c2eUJpQzVrNUQ4X0VZN0dVZFVoSFNtUF9Eb0J1eXg3UVlmaU9mRktMUGtXM1BZZlB6Ym92d0w5SUpuZTJ3ZDNPcUMxV19XRkk3ODVMSg?oc=5",
+      "originalLanguage": "PORTUGUESE",
+      "diseases": [
+        "COVID-19",
+        "Chikungunya",
+        "Mpox"
+      ],
+      "locations": [],
+      "states": [
+        "Mato Grosso do Sul"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Campo Grande News"
     },
     {
       "articleId": "gnews_8aa1788811c16485",
@@ -350,63 +472,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Santa Catarina em Pauta"
-    },
-    {
-      "articleId": "gnews_81324c9df7da3b21",
-      "headline": "Infodengue prevê 866 mil casos de dengue no início de 2027 - Agência Brasil",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-31T15:52:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYjZwM0FUdFEzdkVqcE1jbVI4dUFyTjFrWHJFd3dqWDBDdTYyLXpEdldTUWtNMFJKSS0xZUlUaDcxRXd1ZzN3cmx3NVdFT3JIekZPcm9HNG1xeDFoTDFTdzZRRHRvb0VmY2I0ZE85TTh5ZTdSWEdqTFhnVGFZMUp3Rml5dVlHZDRUQl9weVhONE9RbS1YMU9ZRjZWNDdjSS1pQWFBZ0FMYVYydWxjdGJPNElmQWVuMnFJdWdkdWs1UWpvemU2VndpenRmV3JBZw?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Dengue"
-      ],
-      "locations": [],
-      "states": [
-        "Brasil (estado não identificado)"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Agência Brasil"
-    },
-    {
-      "articleId": "gnews_30ae6a84644a0ceb",
-      "headline": "Bebê venezuelano morre de sarampo em Belém - Terra",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-31T14:16:06+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYjIwaEV2Vml5Q1FiaDcxUnRHdW1yOGdwNC1UWkdxNzFMQ05SZnM2MTB1eHJSQzVXSF80XzNpMnNLNWdtZW0yaFRCVUtGTUNwcXFZVFVvaXQxR0FqQVFfamVTTlF0NHdVb3RNYy1ibGJHdkc5bGdlSmNwN1M1TkZDUERQdDF1eEZkeVliLTlWVHQ4WjRXYXBxVlE4OFA2ekVEN0VRZE1rR29JUHB1SEF2VXkwUVd6RDVuN2xIdFIyTFF1ODNjbllzREVUV3VMRTc3Z1habHZ1R0tDQ2tG?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "states": [
-        "Pará"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Terra"
-    },
-    {
-      "articleId": "gnews_ad90f101f25df939",
-      "headline": "Goiás apura possível surto de bactéria que deixou 11 crianças mortas - O Hoje",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-31T12:01:41+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1Ayb2NoUHlwOGVGVVpWQ0tRMjYtQWI1Q09abFoxWTdsUVdpLWhXdkVvd0N5VmdOTHpPX0FibVdKZWU5WG04eXRJbDY2Tng2WER6bkg0SU5aSUl3VW9ZR0JhZW5JalRGWEZlMktrcDZMeENlY3RUU3dGYm1vZFlVdHljZkwwS1RyaVRoVGJhb1hyR3BQdnVFQzdkaG1MLUE?oc=5",
-      "originalLanguage": "PORTUGUESE",
-      "diseases": [
-        "Doença infecciosa (não especificada)"
-      ],
-      "locations": [],
-      "states": [
-        "Goiás"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "O Hoje"
     }
   ]
 }
